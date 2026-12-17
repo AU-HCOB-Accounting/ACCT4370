@@ -74,12 +74,8 @@
   .notes a:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13);}
   .notes i{font-style:normal;font-size:.875rem;color:var(--soft);white-space:nowrap;}
   .notes em{grid-column:2/-1;font-style:normal;font-size:.925rem;color:var(--soft);}
-  .read{margin-top:8px;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 24px;}
+  .read{margin-top:8px;display:flex;}
   .read a{padding:5px 0;text-underline-offset:3px;}
-  .ask{font:400 1.2rem/1.45 var(--book);color:var(--soft);margin-top:4px;}
-  .toc{columns:2;column-gap:40px;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 20px;}
-  .toc a{display:block;padding:6px 0;break-inside:avoid;text-decoration:none;}
-  .toc a:hover{text-decoration:underline;text-underline-offset:3px;}
   .how{display:grid;gap:10px;margin-top:16px;max-width:52rem;}
 
   footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem;}
@@ -103,7 +99,6 @@
     .entries li>*{padding:14px 0;}
     .entries li>*>span{font-size:.875rem;}
     .chapters,footer .in{grid-template-columns:1fr;}
-    .toc{columns:1;padding:10px 16px;}
     .notes a{grid-template-columns:minmax(0,1fr) auto;}
     .notes a>span,.notes em{grid-column:1/-1;}
     .notes i{grid-row:1;grid-column:2;}
@@ -118,7 +113,7 @@
 <header class="hero"><div class="in">
   <div class="title"><h1>Advanced Accounting</h1><p>Fall 2027</p></div>
   <div class="t">
-    <nav class="left" aria-label="Course"><ul class="entries" role="list"><li><a href="textbook.html"><b>Interactive <span class="keep">Textbook<span class="go" aria-hidden="true">&rarr;</span></span></b><span>6 chapters, with 114 Quick Checks and tools to try</span></a></li><li><a href="lecture-notes.html"><b>Lecture <span class="keep">Notes<span class="go" aria-hidden="true">&rarr;</span></span></b><span>26 lectures, with practice questions and solved problems</span></a></li><li><div class="soon"><b>D2L</b><span>Not open yet</span></div></li><li><div class="soon"><b>Syllabus</b><span>Not posted yet</span></div></li></ul></nav>
+    <nav class="left" aria-label="Course"><ul class="entries" role="list"><li><a href="textbook/ch01.html"><b>Interactive <span class="keep">Textbook<span class="go" aria-hidden="true">&rarr;</span></span></b><span>6 chapters, with 114 Quick Checks and tools to try</span></a></li><li><a href="lecture-notes.html"><b>Lecture <span class="keep">Notes<span class="go" aria-hidden="true">&rarr;</span></span></b><span>26 lectures, with practice questions and solved problems</span></a></li><li><div class="soon"><b>D2L</b><span>Not open yet</span></div></li><li><div class="soon"><b>Syllabus</b><span>Not posted yet</span></div></li></ul></nav>
     <section class="right" aria-labelledby="schedule-h"><h2 id="schedule-h">Schedule</h2><p>Not posted yet.</p></section>
   </div>
 </div></header>
