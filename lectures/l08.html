@@ -58,10 +58,10 @@
   <div>
   <h3>Foreign currency translation</h3>
   <div class="box key"><span class="lbl">A whole set of statements</span>Our subsidiary in Mexico does its business in <b>pesos</b> and keeps its books in pesos. At the end of the period, we turn its statements into dollars, to put them together with ours.</div>
-  <div class="box term"><span class="lbl">When?</span>At the end of the period.</div>
+  <div class="box term"><span class="lbl">When?</span>At the end of the period. Lecture 9 shows the two possible steps, <b>remeasurement</b> and <b>translation</b>.</div>
   </div>
   </div>
-  <div class="box emph"><span class="lbl">And a department or a branch in Mexico?</span>It depends on the currency in which it really does business (its <b>functional currency</b>, Lecture 9). If this is the dollar, its sale in pesos is a transaction like the one on the left. If it is the peso, a sale in pesos is not a foreign one for this branch.</div>
+  <div class="box emph"><span class="lbl">And a department or a branch in Mexico?</span>It depends on the currency in which it really does business (its <b>functional currency</b>, Lecture 9). If this is the dollar, its sale in pesos is a transaction like the one on the left (and books in pesos have to be remeasured, too). If it is the peso, a sale in pesos is not a foreign one for this branch.</div>
 </section>
 
 <section class="slide">
@@ -166,11 +166,11 @@
   <div class="cols">
   <div>
   <h3>Import: we buy</h3>
-  <div class="box key"><span class="lbl">Accounts payable in euros</span>We have to pay euros later. Nobody knows today how many dollars we need for them.</div>
+  <div class="box key"><span class="lbl">Accounts payable in euros</span>We have to pay euros later. If we do nothing about it, nobody knows today how many dollars we need for them.</div>
   </div>
   <div>
   <h3>Export: we sell</h3>
-  <div class="box key"><span class="lbl">Accounts receivable in euros</span>We receive euros later. Nobody knows today how many dollars we get for them.</div>
+  <div class="box key"><span class="lbl">Accounts receivable in euros</span>We receive euros later. If we do nothing about it, nobody knows today how many dollars we get for them.</div>
   </div>
   </div>
   <div class="box emph"><span class="lbl">Two conditions</span>We do our business in dollars. We have an exchange risk if the price is fixed in <b>another</b> currency and is <b>not paid yet</b>. Then each change of the rate brings a gain or a loss. If the price is in dollars, only a company for which the dollar is foreign has this risk.</div>
@@ -508,7 +508,7 @@
 <section class="slide">
   <p class="kicker">Part 3 · A hedge</p>
   <h2>Forward contract and option</h2>
-  <p class="sub">Both fix an exchange rate today for an exchange later</p>
+  <p class="sub">A forward contract fixes the rate. An option gives us the right to a rate</p>
   <table class="sm">
     <caption>Two derivatives</caption>
     <thead><tr><th scope="col"></th><th scope="col">Forward contract</th><th scope="col">Option</th></tr></thead>
@@ -584,21 +584,21 @@
 <section class="slide">
   <p class="kicker">Part 3 · A hedge</p>
   <h2>What is a hedge?</h2>
-  <p class="sub">A second position that moves the other way</p>
+  <p class="sub">A second position that we take to make our risk smaller</p>
   <div class="cols">
   <div>
   <h3>We import</h3>
   <div class="box warn"><span class="lbl">We have</span>A <b>payable</b> in euros. If the euro goes up, we lose.</div>
-  <div class="box term"><span class="lbl">We add</span>A contract to <b>buy</b> euros. This is a <b>receivable</b> in euros from the broker. If the forward rate goes up, we win.</div>
+  <div class="box term"><span class="lbl">We add</span>A contract to <b>buy</b> euros. This works like a <b>receivable</b> in euros. If the market's forward rate is <b>above</b> our rate, the contract is worth something.</div>
   </div>
   <div>
   <h3>We export</h3>
   <div class="box warn"><span class="lbl">We have</span>A <b>receivable</b> in euros. If the euro goes down, we lose.</div>
-  <div class="box term"><span class="lbl">We add</span>A contract to <b>sell</b> euros. This is a <b>payable</b> in euros to the broker. If the forward rate goes down, we win.</div>
+  <div class="box term"><span class="lbl">We add</span>A contract to <b>sell</b> euros. This works like a <b>payable</b> in euros. If the market's forward rate is <b>below</b> our rate, the contract is worth something.</div>
   </div>
   </div>
   <div class="box key"><span class="lbl">Two names</span>The payable to the supplier is the <b>hedged item</b>. The contract with the broker is the <b>hedging instrument</b>. The first follows the spot rate, the second the forward rate. So, before the last day, they may not cancel exactly.</div>
-  <div class="box emph"><span class="lbl">The purpose</span>Not to earn money. We want to make a possible loss small, and to know our price today.</div>
+  <div class="box emph"><span class="lbl">The purpose</span>Not to earn money. We want to make a possible loss small, and to know our price today. Would we have been better off without the contract? This we only know at the end.</div>
 </section>
 
 <section class="slide">
@@ -782,7 +782,7 @@
   <div class="box key frag" data-step="3"><span class="lbl">With the contract</span>A loss of <b>0.10</b>. We paid 2.10 for goods that we recorded at 2.00.</div>
   </div>
   </div>
-  <div class="box emph frag" data-step="3"><span class="lbl">Where do the ten cents come from?</span>Forward rate 2.10 − spot rate 2.00 on the first day. We knew this loss on November 2.</div>
+  <div class="box emph frag" data-step="3"><span class="lbl">Where do the ten cents come from?</span>Forward rate 2.10 − spot rate 2.00 on the first day. We knew this loss on November 2, but we record the changes only at year-end and on January 31.</div>
 </section>
 
 <section class="slide">
@@ -826,7 +826,7 @@
   <h2>What the balance sheet shows</h2>
   <p class="sub">One contract, one number: its fair value</p>
   <table class="sm">
-    <caption>The contract with the broker</caption>
+    <caption>The contract with the broker, without the present value</caption>
     <thead><tr><th scope="col">Date</th><th scope="col" class="n">Receivable (€)</th><th scope="col" class="n">Payable ($)</th><th scope="col" class="n">Fair value</th></tr></thead>
     <tbody>
       <tr class="frag" data-step="1"><th scope="row">November 2</th><td class="n">2.10</td><td class="n">2.10</td><td class="n"><b>0</b></td></tr>
@@ -899,7 +899,7 @@
   <button class="solbtn">Show answer</button>
   <div class="sol">
     <span class="lbl">Answer</span>
-    <p><b>B.</b> The company will have 200,000 kroner and wants to know today what it gets for them. The contract is a payable in kroner, against the receivable in kroner.</p>
+    <p><b>B.</b> The company will have 200,000 kroner and wants to know today what it gets for them. The contract works like a payable in kroner, against the receivable in kroner.</p>
     <p>A and C are for a company that has to <b>pay</b> kroner. (The right option would be a put, the right to sell.) D is wrong: a receivable brings a loss when the krone falls.</p>
   </div>
   </div>
@@ -932,10 +932,10 @@
   <ol class="steps">
     <li>A <b>direct quote</b> is the price of one foreign unit in <b>our own</b> currency. If we count in dollars, up means: the dollar is weaker.</li>
     <li><b>Quote up:</b> gain on a receivable, loss on a payable. <b>Quote down:</b> the other way around.</li>
-    <li><b>Three dates</b>, and each time the spot rate. The difference goes to net income, also before the money moves.</li>
+    <li><b>Three kinds of dates</b> for a purchase or a sale, and each time the spot rate. The difference goes to net income, also before the money moves.</li>
     <li>Only the receivable or payable in the <b>foreign currency</b> moves. The goods and the sale stay as recorded.</li>
-    <li>A <b>hedge</b> adds a position that moves the other way. The hedged item uses the spot rate, the forward contract the forward rate.</li>
-    <li>A matching forward contract <b>fixes the dollars</b> that we pay or receive. If the amount and the date match, we know the <b>combined</b> gain or loss on the first day. What the contract has saved, we know only at the end.</li>
+    <li>A <b>hedge</b> is a second position that makes our risk smaller. The receivable or payable uses the spot rate, the forward contract the market's forward rate.</li>
+    <li>A matching forward contract <b>fixes the dollars</b> that we pay or receive. If we make it on the day of the purchase or sale, for the same amount and the same payment date, we know the <b>combined</b> gain or loss on this first day. What the contract has saved, we know only at the end.</li>
     <li><b>Next lecture:</b> a whole set of statements in a foreign currency.</li>
   </ol>
 </section>
