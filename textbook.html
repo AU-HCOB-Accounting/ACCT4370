@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Textbook - ACCT 4370 Advanced Accounting</title>
+  <meta name="description" content="The interactive textbook of ACCT 4370 at Augusta University: 6 chapters with Quick Checks and small tools.">
+  <style>
+  :root{--ink:#10233b;--navy:#1a3a5c;--blue:#2b579a;--gold:#d9ac4c;--paper:#f5f7fa;--text:#22303f;--soft:#526272;--line:#d7dee7;
+    --ui:system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;--book:Georgia,"Times New Roman",serif;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{font:400 1rem/1.55 var(--ui);color:var(--text);background:var(--paper);}
+  ul,ol{list-style:none;}
+  img{display:block;max-width:100%;height:auto;}
+  a{color:var(--blue);}
+  a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px;}
+  .hero a:focus-visible,footer a:focus-visible{outline-color:var(--gold);}
+  .in{max-width:1200px;margin:0 auto;padding:0 32px;}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:.6rem 1rem;}
+  .keep{white-space:nowrap;}
+  .go{display:inline-block;margin-left:.45em;font-weight:400;transition:transform .15s;}
+  a:hover .go{transform:translateX(3px);}
+  h2,h1.plain{font:700 1.75rem/1.2 var(--book);color:var(--navy);text-wrap:balance;}
+  p{text-wrap:pretty;}
+
+  .school{background:#fff;}
+  .school .in{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:14px;padding-bottom:14px;}
+  .school img{width:282px;}
+  .school span{font:700 1.05rem/1 var(--ui);color:var(--navy);white-space:nowrap;}
+
+  /* the T-account: the course on the bar, where to go on the left, the schedule on the right */
+  .hero{color:#fff;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 34px),var(--ink);}
+  .hero .in{padding-top:26px;padding-bottom:34px;}
+  .title{display:flex;justify-content:space-between;align-items:baseline;gap:.2rem 2rem;flex-wrap:wrap;
+    margin-top:4px;padding-bottom:16px;border-bottom:4px solid var(--gold);}
+  .title h1{font:700 clamp(2.1rem,4.7vw,3.7rem)/1.05 var(--book);letter-spacing:-.01em;text-wrap:balance;}
+  .title p{font:400 clamp(1.5rem,2.9vw,2.3rem)/1.1 var(--book);color:var(--gold);white-space:nowrap;}
+  .t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .left{border-right:4px solid var(--gold);padding:10px 36px 26px 0;}
+  .right{padding:26px 0 26px 36px;min-width:0;}
+  .right h2{color:#fff;font-size:1.55rem;margin-bottom:8px;}
+  .right p{color:#dfe7f0;max-width:34rem;}
+  .entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;}
+  .entries li>*{display:block;height:100%;padding:19px 0 18px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.17);}
+  .entries b{display:block;font:700 1.22rem/1.3 var(--ui);}
+  .entries li>*>span{font-size:.95rem;color:#c3d0df;}
+  .entries a:hover b{color:var(--gold);}
+  .entries .soon b{font-weight:600;color:#c3d0df;}
+
+  main>section.in{padding-top:52px;padding-bottom:8px;}
+  .chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px;}
+  .chapters li{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 14px;}
+  .chapters h3{font:700 1.2rem/1.35 var(--ui);color:var(--navy);margin-bottom:10px;text-wrap:balance;}
+  .chapters h3 b{display:block;font:600 1rem/1.55 var(--ui);color:var(--soft);}
+  .chapters p{margin-top:auto;display:flex;flex-wrap:wrap;gap:0 22px;}
+  .chapters p a{padding:5px 0;text-underline-offset:3px;}
+
+  .back{margin-bottom:10px;}
+  .back a{color:#fff;font-weight:600;text-decoration:none;}
+  .back a:hover{color:var(--gold);}
+  .small .in{padding-top:18px;padding-bottom:30px;}
+  .small .title{border-bottom:0;padding-bottom:0;}
+  .jump{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;}
+  .jump a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:3px;}
+  .ch h2 b{display:block;font:600 1rem/1.4 var(--ui);color:var(--soft);}
+  .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;margin-top:18px;}
+  .notes a{display:grid;grid-template-columns:6.2rem minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;height:100%;align-content:start;background:#fff;
+    border:1px solid var(--line);border-radius:10px;padding:15px 18px;text-decoration:none;color:var(--text);}
+  .notes b{font-weight:600;color:var(--soft);}
+  .notes a>span{font:700 1.08rem/1.35 var(--ui);color:var(--navy);}
+  .notes a:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13);}
+  .notes i{font-style:normal;font-size:.875rem;color:var(--soft);white-space:nowrap;}
+  .notes em{grid-column:2/-1;font-style:normal;font-size:.925rem;color:var(--soft);}
+  .read{margin-top:8px;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 24px;}
+  .read a{padding:5px 0;text-underline-offset:3px;}
+  .ask{font:400 1.2rem/1.45 var(--book);color:var(--soft);margin-top:4px;}
+  .toc{columns:2;column-gap:40px;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 20px;}
+  .toc a{display:block;padding:6px 0;break-inside:avoid;text-decoration:none;}
+  .toc a:hover{text-decoration:underline;text-underline-offset:3px;}
+  .how{display:grid;gap:10px;margin-top:16px;max-width:52rem;}
+
+  footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem;}
+  footer .in{display:grid;grid-template-columns:repeat(2,auto);justify-content:space-between;gap:20px 30px;padding-top:30px;padding-bottom:34px;}
+  footer b{color:#fff;font-size:1rem;}
+  footer a{color:#fff;text-underline-offset:3px;}
+
+  @media (max-width:960px){
+    .t{grid-template-columns:1fr;}
+    .right{padding:22px 0 0;border-top:4px solid var(--gold);}
+    .left{border-right:0;padding:4px 0 22px;}
+    .chapters{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .notes{grid-template-columns:1fr;}
+  }
+  @media (max-width:560px){
+    .in{padding:0 18px;}
+    .school .in{padding-top:11px;padding-bottom:11px;}
+    .school img{width:212px;}
+    .entries{column-gap:18px;}
+    .entries b{font-size:1.08rem;}
+    .entries li>*{padding:14px 0;}
+    .entries li>*>span{font-size:.875rem;}
+    .chapters,footer .in{grid-template-columns:1fr;}
+    .toc{columns:1;padding:10px 16px;}
+    .notes a{grid-template-columns:minmax(0,1fr) auto;}
+    .notes a>span,.notes em{grid-column:1/-1;}
+    .notes i{grid-row:1;grid-column:2;}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.go{transition:none;}}
+  @media print{.hero,.hero *,footer,footer *{background:none!important;color:#000!important;}}
+</style>
+</head>
+<body>
+<a class="skip" href="#ch1">Skip to the chapters</a>
+<div class="school"><div class="in"><img src="images/hull-logo.png" alt="Augusta University, James M. Hull College of Business" width="923" height="170"><span>ACCT 4370</span></div></div>
+<header class="hero small"><div class="in">
+  <p class="back"><a href="index.html"><span aria-hidden="true">&larr; </span>ACCT 4370 Home</a></p>
+  <div class="title"><h1>Interactive Textbook</h1><p>6 chapters</p></div>
+  <nav aria-label="Chapters"><ul class="jump" role="list"><li><a href="#ch1">Chapter 1</a></li><li><a href="#ch2">Chapter 2</a></li><li><a href="#ch3">Chapter 3</a></li><li><a href="#ch4">Chapter 4</a></li><li><a href="#ch5">Chapter 5</a></li><li><a href="#ch6">Chapter 6</a></li></ul></nav>
+</div></header>
+<main>
+  <section class="in ch" id="ch1" aria-labelledby="ch1-h">
+    <h2 id="ch1-h"><b>Chapter 1</b> Statement of Cash Flows</h2>
+    <p class="ask">The Company Made a Profit. So Where Is the Cash?</p>
+    <p class="read"><a href="textbook/ch01.html"><b>Read Chapter <span class="keep">1<span class="go" aria-hidden="true">&rarr;</span></span></b></a><span>18 Quick Checks</span><a href="lecture-notes.html#ch1">Lectures 1 to <span class="keep">5<span class="go" aria-hidden="true">&rarr;</span></span></a></p>
+    <ol class="toc" role="list"><li><a href="textbook/ch01.html#sec-why">1. Why Do We Need a Fourth Statement?</a></li><li><a href="textbook/ch01.html#sec-bridge">2. What the Statement Explains</a></li><li><a href="textbook/ch01.html#sec-cash">3. What Counts as Cash?</a></li><li><a href="textbook/ch01.html#sec-sort">4. Sort First</a></li><li><a href="textbook/ch01.html#sec-indirect">5. The Indirect Method: Start with Net Income</a></li><li><a href="textbook/ch01.html#sec-direct">6. The Direct Method: Where Did the Cash Come From?</a></li><li><a href="textbook/ch01.html#sec-investing">7. Investing Activities</a></li><li><a href="textbook/ch01.html#sec-financing">8. Financing Activities</a></li><li><a href="textbook/ch01.html#sec-problem">9. How to Work a Long Problem</a></li><li><a href="textbook/ch01.html#sec-practice">10. Practice Problems in the Lecture Slides</a></li></ol>
+  </section>
+  <section class="in ch" id="ch2" aria-labelledby="ch2-h">
+    <h2 id="ch2-h"><b>Chapter 2</b> Accounting Changes and Error Corrections</h2>
+    <p class="ask">When Something Changes, Do We Go Back to the Earlier Years?</p>
+    <p class="read"><a href="textbook/ch02.html"><b>Read Chapter <span class="keep">2<span class="go" aria-hidden="true">&rarr;</span></span></b></a><span>17 Quick Checks</span><a href="lecture-notes.html#ch2">Lectures 6 and <span class="keep">7<span class="go" aria-hidden="true">&rarr;</span></span></a></p>
+    <ol class="toc" role="list"><li><a href="textbook/ch02.html#sec-back">1. One Question: Do We Go Back?</a></li><li><a href="textbook/ch02.html#sec-estimate">2. A New Estimate: Only Forward</a></li><li><a href="textbook/ch02.html#sec-principle">3. A New Principle: From One Accepted Method to Another</a></li><li><a href="textbook/ch02.html#sec-steps">4. Going Back, Step by Step</a></li><li><a href="textbook/ch02.html#sec-cannot">5. When We Cannot Go Back</a></li><li><a href="textbook/ch02.html#sec-entity">6. A Different Reporting Entity</a></li><li><a href="textbook/ch02.html#sec-error">7. The Correction of an Error</a></li><li><a href="textbook/ch02.html#sec-problem">8. How to Work a Problem</a></li><li><a href="textbook/ch02.html#sec-practice">9. Practice Problems in the Lecture Slides</a></li></ol>
+  </section>
+  <section class="in ch" id="ch3" aria-labelledby="ch3-h">
+    <h2 id="ch3-h"><b>Chapter 3</b> Foreign Currency</h2>
+    <p class="ask">Which Rate Do We Use, and Where Does the Difference Go?</p>
+    <p class="read"><a href="textbook/ch03.html"><b>Read Chapter <span class="keep">3<span class="go" aria-hidden="true">&rarr;</span></span></b></a><span>17 Quick Checks</span><a href="lecture-notes.html#ch3">Lectures 8 and <span class="keep">9<span class="go" aria-hidden="true">&rarr;</span></span></a></p>
+    <ol class="toc" role="list"><li><a href="textbook/ch03.html#sec-two">1. Two Problems, One Chapter</a></li><li><a href="textbook/ch03.html#sec-quote">2. Reading an Exchange Rate</a></li><li><a href="textbook/ch03.html#sec-trans">3. A Purchase and a Sale in a Foreign Currency</a></li><li><a href="textbook/ch03.html#sec-hedge">4. A Hedge: We Do Not Want to Wait and Hope</a></li><li><a href="textbook/ch03.html#sec-functional">5. Which Currency Counts?</a></li><li><a href="textbook/ch03.html#sec-rates">6. Which Rate for Which Account?</a></li><li><a href="textbook/ch03.html#sec-both">7. One Company, Both Ways</a></li><li><a href="textbook/ch03.html#sec-problem">8. How to Work a Problem</a></li><li><a href="textbook/ch03.html#sec-practice">9. Practice Problems in the Lecture Slides</a></li></ol>
+  </section>
+  <section class="in ch" id="ch4" aria-labelledby="ch4-h">
+    <h2 id="ch4-h"><b>Chapter 4</b> Revenue Recognition: Long-Term Contracts</h2>
+    <p class="ask">When a Building Takes Three Years, Which Year Gets the Revenue?</p>
+    <p class="read"><a href="textbook/ch04.html"><b>Read Chapter <span class="keep">4<span class="go" aria-hidden="true">&rarr;</span></span></b></a><span>14 Quick Checks</span><a href="lecture-notes.html#ch4">Lectures 10 to <span class="keep">12<span class="go" aria-hidden="true">&rarr;</span></span></a></p>
+    <ol class="toc" role="list"><li><a href="textbook/ch04.html#sec-why">1. Why Is Construction Different?</a></li><li><a href="textbook/ch04.html#sec-when">2. Over Time, or at a Point in Time?</a></li><li><a href="textbook/ch04.html#sec-percent">3. The Percentage of Completion</a></li><li><a href="textbook/ch04.html#sec-entries">4. Five Journal Entries</a></li><li><a href="textbook/ch04.html#sec-whole">5. One Contract from Start to Finish</a></li><li><a href="textbook/ch04.html#sec-wait">6. When the Profit Has to Wait</a></li><li><a href="textbook/ch04.html#sec-loss">7. When the Estimate Gets Worse</a></li><li><a href="textbook/ch04.html#sec-problem">8. How to Work a Long Problem</a></li><li><a href="textbook/ch04.html#sec-practice">9. Practice Problems in the Lecture Slides</a></li></ol>
+  </section>
+  <section class="in ch" id="ch5" aria-labelledby="ch5-h">
+    <h2 id="ch5-h"><b>Chapter 5</b> Business Combinations</h2>
+    <p class="ask">One Company Gets Control of Another. What Do the Statements Show?</p>
+    <p class="read"><a href="textbook/ch05.html"><b>Read Chapter <span class="keep">5<span class="go" aria-hidden="true">&rarr;</span></span></b></a><span>18 Quick Checks</span><a href="lecture-notes.html#ch5">Lectures 13 to <span class="keep">17<span class="go" aria-hidden="true">&rarr;</span></span></a></p>
+    <ol class="toc" role="list"><li><a href="textbook/ch05.html#sec-what">1. What Did We Buy?</a></li><li><a href="textbook/ch05.html#sec-forms">2. Three Legal Forms</a></li><li><a href="textbook/ch05.html#sec-control">3. Who Has Control?</a></li><li><a href="textbook/ch05.html#sec-picture">4. The Picture Behind Every Eliminating Entry</a></li><li><a href="textbook/ch05.html#sec-method">5. The Acquisition Method: Who, When, and for How Much?</a></li><li><a href="textbook/ch05.html#sec-car">6. CAR IN BIG</a></li><li><a href="textbook/ch05.html#sec-whole">7. From a Part to the Whole: N, B, I, and G</a></li><li><a href="textbook/ch05.html#sec-finish">8. A Low Price, a Merger, and One Year to Finish</a></li><li><a href="textbook/ch05.html#sec-problem">9. How to Work a Problem</a></li><li><a href="textbook/ch05.html#sec-practice">10. Practice Problems in the Lecture Slides</a></li></ol>
+  </section>
+  <section class="in ch" id="ch6" aria-labelledby="ch6-h">
+    <h2 id="ch6-h"><b>Chapter 6</b> Consolidated Financial Statements</h2>
+    <p class="ask">Two Companies, One Group, Year after Year. What Goes Out, and What Stays?</p>
+    <p class="read"><a href="textbook/ch06.html"><b>Read Chapter <span class="keep">6<span class="go" aria-hidden="true">&rarr;</span></span></b></a><span>30 Quick Checks</span><a href="lecture-notes.html#ch6">Lectures 18 to <span class="keep">26<span class="go" aria-hidden="true">&rarr;</span></span></a></p>
+    <ol class="toc" role="list"><li><a href="textbook/ch06.html#sec-sheet">1. The Worksheet</a></li><li><a href="textbook/ch06.html#sec-dayone">2. The Group on the First Day</a></li><li><a href="textbook/ch06.html#sec-invest">3. The Investment in the Parent’s Books</a></li><li><a href="textbook/ch06.html#sec-steps">4. Four Steps, Every Year</a></li><li><a href="textbook/ch06.html#sec-diff">5. What Happens to the Differences?</a></li><li><a href="textbook/ch06.html#sec-nci">6. The Other Owners after the First Day</a></li><li><a href="textbook/ch06.html#sec-goods">7. Nobody Sells to Itself: Goods inside the Group</a></li><li><a href="textbook/ch06.html#sec-bonds">8. Bonds and Land inside the Group</a></li><li><a href="textbook/ch06.html#sec-equip">9. Equipment inside the Group</a></li><li><a href="textbook/ch06.html#sec-problem">10. How to Work a Problem</a></li><li><a href="textbook/ch06.html#sec-practice">11. Practice Problems in the Lecture Slides</a></li></ol>
+  </section>
+  <section class="in" aria-labelledby="how-h">
+    <h2 id="how-h">How to use the book</h2>
+    <ul class="how" role="list">
+      <li><b>Quick Check:</b> click a choice, and you see at once whether it is right, and why. Nothing is graded.</li>
+      <li><b>Try It:</b> move a slider or choose from a list, and see the result.</li>
+      <li><b>Slides:</b> the small link next to a heading opens the slides of the lecture at that topic, in a new tab.</li>
+    </ul>
+  </section>
+</main>
+<footer><div class="in"><p><a href="index.html">ACCT 4370 Home</a></p></div></footer>
+</body>
+</html>

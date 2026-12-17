@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 3 – Foreign Currency</title>
+<link rel="stylesheet" href="shared.css">
+<script src="nav.js" defer></script>
+<script src="quiz.js" defer></script>
+</head>
+<body class="has-sidebar">
+<div class="chapter-container">
+
+<header class="chapter-header">
+<div class="chapter-label">Chapter 3</div>
+<h1 class="chapter-title">Foreign Currency</h1>
+<p class="chapter-subtitle">Which Rate Do We Use, and Where Does the Difference Go?</p>
+</header>
+
+<div class="learning-objectives">
+<h2>Learning Objectives</h2>
+<ol>
+<li>Tell a foreign currency transaction from the translation of a whole set of statements.</li>
+<li>Read a direct and an indirect quote, and say if the dollar became stronger or weaker.</li>
+<li>Record a purchase and a sale in a foreign currency on three dates.</li>
+<li>Explain a forward contract and an option, and compute what a hedge leaves over.</li>
+<li>Find the functional currency, and decide: remeasure, translate, or both.</li>
+<li>Choose the exchange rate for each account under both methods.</li>
+<li>Turn a whole set of statements into dollars in both ways, find the difference, and put it in the right place.</li>
+</ol>
+</div>
+
+<h2 class="section-title" id="sec-two">1. Two Problems, One Chapter<span class="vlinks"><a class="slink" href="../lectures/l08.html#4" target="_blank" rel="noopener" title="Lecture 8, slide 4: Two problems, one chapter">Slides: Lecture 8</a></span></h2>
+<p>Winslow Kayaks is a U.S. company. In October, it sells kayaks to a shop in Mexico for <strong>240,000 pesos</strong>. The shop pays in January. How many dollars is this sale? That depends on the exchange rate. And what if the rate is a different one in January?</p>
+<p>This is the first problem of the chapter: <em>one</em> sale, a price in foreign money, and a rate that moves before the money does.</p>
+<p>Now the second problem. Winslow also owns a whole company in Mexico. This company makes paddles, sells them to Mexican shops, pays its workers in pesos, and keeps its books in pesos. At the end of the year, Winslow needs consolidated statements in dollars. So now it is not one sale. A <em>whole set of statements</em> has to go from pesos into dollars.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Two different things"><table class="data"><caption>Two different things</caption>
+<thead><tr><th scope="col"></th><th scope="col">Foreign currency <strong>transaction</strong></th><th scope="col">Foreign currency <strong>translation</strong></th></tr></thead><tbody>
+<tr><td>What is it?</td><td>One purchase or one sale. The price is fixed in a foreign currency</td><td>The whole set of statements of a foreign company</td></tr>
+<tr><td>When do we work on it?</td><td>Each time we have such a transaction, and as long as it is not paid</td><td>At the end of the period</td></tr>
+<tr><td>Where in this chapter?</td><td>Sections 2 to 4</td><td>Sections 5 to 7</td></tr>
+</tbody></table></div>
+<p>Do not mix them up. They use different rates, and the differences can land in different places.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>What if Winslow has no company in Mexico, but only a sales <em>department</em> there, and this department sells kayaks in pesos? Is this the left column or the right one? It depends on the currency in which the department really does its business. This is its <strong>functional currency</strong> (Section 5). If the department is just a part of the parent and lives from the dollar, then each sale in pesos is a foreign currency transaction, and it is measured in dollars: the left column. If it works largely on its own and lives from the peso, then a sale in pesos is not a foreign one for this department at all. But its statements have to be translated into dollars: the right column.</p>
+</div>
+<p>In Sections 2 to 4, “we” are always a U.S. company that does its business in dollars. Our year ends on December 31, and we leave out income taxes.</p>
+
+<h2 class="section-title" id="sec-quote">2. Reading an Exchange Rate<span class="vlinks"><a class="slink" href="../lectures/l08.html#3" target="_blank" rel="noopener" title="Lecture 8, slide 3: Reading an exchange rate">Slides: Lecture 8</a></span></h2>
+<h3 class="subsection-title">2.1 Direct and Indirect Quote<span class="vlinks"><a class="slink" href="../lectures/l08.html#5" target="_blank" rel="noopener" title="Lecture 8, slide 5: Direct and indirect quote">Slides: Lecture 8</a></span></h3>
+<p>You can write the same exchange rate in two ways: <strong>$0.05 = 1 peso</strong>, or <strong>20 pesos = $1</strong>.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Direct quote</strong> – The price of <em>one unit of the foreign currency</em>, in our own currency: $0.05 = 1 peso.</p>
+<p><strong>Indirect quote</strong> – The price of <em>one unit of our own currency</em>, in the foreign currency: 20 pesos = $1.</p>
+</div>
+<p>Do not try to remember both. Remember one thing, and one thing only: <strong>the direct quote is the price of ONE foreign unit.</strong> If you see “= 1 peso,” you have the direct quote. The other one is the indirect quote, and it is nothing but the reciprocal: 1 ÷ 0.05 = 20.</p>
+<p>Why do we like the direct quote more? Because it tells us directly how many dollars one peso costs. One peso costs $0.05, so 240,000 pesos cost 240,000 times as much. You only multiply.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Winslow’s sale of 240,000 pesos"><table class="data"><caption>Winslow’s sale of 240,000 pesos</caption>
+<thead><tr><th scope="col">The quote</th><th scope="col">What you do</th><th class="n" scope="col">Dollars</th></tr></thead><tbody>
+<tr><td>Direct: $0.05 = 1 peso</td><td>240,000 × 0.05</td><td class="n">12,000</td></tr>
+<tr><td>Indirect: 20 pesos = $1</td><td>240,000 ÷ 20</td><td class="n">12,000</td></tr>
+</tbody></table></div>
+<p>So if a problem gives you an indirect quote, you have two ways. Divide by it, or turn it around first and then multiply. The answer is the same. (If you turn it around, keep all the decimals.)</p>
+<h3 class="subsection-title">2.2 Is the Dollar Stronger or Weaker?<span class="vlinks"><a class="slink" href="../lectures/l08.html#6" target="_blank" rel="noopener" title="Lecture 8, slide 6: Is the dollar stronger or weaker?">Slides: Lecture 8</a></span></h3>
+<p>Now the rate moves. Look at the <em>direct</em> quote and ask one question: do I need more dollars for one peso, or fewer?</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Both examples start at $0.05 = 1 peso"><table class="data"><caption>Both examples start at $0.05 = 1 peso</caption>
+<thead><tr><th scope="col"></th><th scope="col">Direct quote</th><th scope="col">Indirect quote</th><th scope="col">One peso costs</th><th scope="col">The dollar is</th></tr></thead><tbody>
+<tr><td>The direct quote goes <strong>up</strong></td><td>0.05 → 0.0625</td><td>20 → 16</td><td>more dollars</td><td><strong>weaker</strong> (it depreciates)</td></tr>
+<tr><td>The direct quote goes <strong>down</strong></td><td>0.05 → 0.04</td><td>20 → 25</td><td>fewer dollars</td><td><strong>stronger</strong> (it appreciates)</td></tr>
+</tbody></table></div>
+<p>Here many people make a mistake. The number goes up, so the dollar goes up, right? No. The number is the price of the <em>peso</em>. If you have to pay more dollars for the same peso, your dollar has become weaker.</p>
+<p>And the indirect quote? It always moves the other way. This is one more reason to stay with the direct quote.</p>
+<h3 class="subsection-title">2.3 Direct for Whom?<span class="vlinks"><a class="slink" href="../lectures/l08.html#8" target="_blank" rel="noopener" title="Lecture 8, slide 8: Practice — the same from the other side of the ocean">Slides: Lecture 8</a></span></h3>
+<p>“Direct” always means: in <em>my own</em> currency. For Winslow, $0.05 = 1 peso is a direct quote. But the shop in Mexico counts in pesos. For the shop, the dollar is the foreign currency. So its direct quote is 20 pesos = $1. The same two numbers, but the names are exchanged. When a problem talks about a European company, stop for a moment and ask: whose home currency?</p>
+<div class="callout quick-check" id="qc-3-01" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 1</div>
+<p class="qc-q">Today, 1 U.S. dollar is worth <strong>1,250 Korean won</strong>. Which rate is a <em>direct</em> quote for a U.S. company and shows an <em>appreciation</em> of the U.S. dollar?</p>
+<ul class="choices">
+  <li><b>A.</b> 1,180 won = $1</li>
+  <li><b>B.</b> 1,320 won = $1</li>
+  <li class="correct"><b>C.</b> $0.00074 = 1 won</li>
+  <li><b>D.</b> $0.00086 = 1 won</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $0.00074 = 1 won.</b> Today’s direct quote is 1 ÷ 1,250 = $0.00080. Appreciation means that the dollar is stronger, so we need fewer dollars for one won: the quote has to be lower than 0.00080.</p>
+<ul class="why">
+  <li><b>A.</b> This is an indirect quote. It also shows a weaker dollar: you get fewer won for it.</li>
+  <li><b>B.</b> This does show a stronger dollar, but it is an indirect quote.</li>
+  <li><b>D.</b> This is a direct quote, but one won costs more dollars now. The dollar is weaker.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-3-02" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 2</div>
+<p class="qc-q">A <strong>Swiss</strong> company counts in francs. Today, 1 franc = $1.10. Which rate is a <em>direct</em> quote for this company and shows an <em>appreciation</em> of the U.S. dollar?</p>
+<ul class="choices">
+  <li><b>A.</b> $1.05 = 1 franc</li>
+  <li><b>B.</b> $1.18 = 1 franc</li>
+  <li><b>C.</b> 0.87 franc = $1</li>
+  <li class="correct"><b>D.</b> 0.94 franc = $1</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. 0.94 franc = $1.</b> For the Swiss company, the dollar is the foreign currency. So its direct quote is the price of one dollar in francs. Today, this is 1 ÷ 1.10, about 0.909 franc. A stronger dollar costs more francs: 0.94.</p>
+<ul class="why">
+  <li><b>A.</b> The dollar is stronger here, but this is the price of one <em>franc</em>. For the Swiss company, it is an indirect quote.</li>
+  <li><b>B.</b> This is an indirect quote for the company, and it shows a weaker dollar.</li>
+  <li><b>C.</b> This is a direct quote, but one dollar costs fewer francs than today. The dollar is weaker.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-trans">3. A Purchase and a Sale in a Foreign Currency<span class="vlinks"><a class="slink" href="../lectures/l08.html#9" target="_blank" rel="noopener" title="Lecture 8, slide 9: A purchase and a sale in a foreign currency">Slides: Lecture 8</a></span></h2>
+<h3 class="subsection-title">3.1 Who Has the Problem?<span class="vlinks"><a class="slink" href="../lectures/l08.html#10" target="_blank" rel="noopener" title="Lecture 8, slide 10: Who has the problem?">Slides: Lecture 8</a></span></h3>
+<p>First the words. If we <strong>import</strong>, we buy. If we <strong>export</strong>, we sell. On account, a purchase gives us something to <em>pay</em>, accounts payable. And a sale gives us something to <em>receive</em>, accounts receivable.</p>
+<p>Now the exchange rate moves. Whose problem is this? Our payable or receivable is a problem for us under two conditions:</p>
+<ul>
+  <li>The amount is fixed in a currency that is <em>foreign for us</em>.</li>
+  <li>It is <em>not paid yet</em>.</li>
+</ul>
+<p>Then nobody knows today how many dollars it will be in the end. But say that Winslow sells its kayaks to Mexico for a price in <em>dollars</em>. Then Winslow has no problem at all. It will receive exactly the dollars that it recorded. Now the shop in Mexico has the problem.</p>
+<div class="callout quick-check" id="qc-3-03" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 3</div>
+<p class="qc-q">A U.S. company buys tiles from a company in Italy. The price is <strong>$80,000</strong>, to be paid in 60 days. The U.S. company does its business in dollars, the Italian company in euros. Before the payment, the <em>dollar rises</em> against the euro. Who has a gain or a loss from this?</p>
+<ul class="choices">
+  <li><b>A.</b> The U.S. company: a loss</li>
+  <li><b>B.</b> The U.S. company: a gain</li>
+  <li class="correct"><b>C.</b> Only the Italian company: a gain</li>
+  <li><b>D.</b> Only the Italian company: a loss</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. Only the Italian company: a gain.</b> The Italian company will receive a foreign currency, and one dollar now brings more euros. The U.S. company pays 80,000 dollars, as recorded.</p>
+<ul class="why">
+  <li><b>A.</b> The U.S. company has no foreign currency here. Its payable is in dollars.</li>
+  <li><b>B.</b> With a price in euros, a stronger dollar would be good for the U.S. company. But the price is in dollars, so nothing changes for it.</li>
+  <li><b>D.</b> The Italian company has the problem, yes. But it has a <em>receivable</em> in dollars, and the dollar went up. This is a gain.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">3.2 Gain or Loss? One Small Table<span class="vlinks"><a class="slink" href="../lectures/l08.html#12" target="_blank" rel="noopener" title="Lecture 8, slide 12: Gain or loss? One small table">Slides: Lecture 8</a></span></h3>
+<p>We sold goods, and we will receive one euro. On the day of the sale, one euro was $1.50. On the day when the customer pays, it is $1.70. We recorded 1.50, and we get 1.70. Gain or loss? A gain.</p>
+<p>Now turn it around. We <em>bought</em> goods, and we have to pay one euro. We recorded 1.50, and now we need 1.70. Gain or loss? A loss.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The only table that you need to remember"><table class="data"><caption>The only table that you need to remember</caption>
+<thead><tr><th scope="col"></th><th scope="col">Receivable in foreign currency (+)</th><th scope="col">Payable in foreign currency (−)</th></tr></thead><tbody>
+<tr><td>The direct quote goes <strong>up</strong> (+)</td><td><strong>gain</strong> (+)</td><td><strong>loss</strong> (−)</td></tr>
+<tr><td>The direct quote goes <strong>down</strong> (−)</td><td><strong>loss</strong> (−)</td><td><strong>gain</strong> (+)</td></tr>
+</tbody></table></div>
+<p>Do you see what this is? It is a multiplication table. Up is plus, and down is minus. A receivable is an asset, so it is plus. A payable is a liability, so it is minus. Now multiply: plus times plus is plus. Plus times minus is minus. And minus times minus is plus: the quote goes down, we have a payable, so it is a gain.</p>
+<p>You do not have to learn four cases. Write down two signs, and multiply. But be careful with two things: the table is made for the <em>direct</em> quote, and the receivable or payable has to be in the <em>foreign</em> currency.</p>
+<h3 class="subsection-title">3.3 Three Dates<span class="vlinks"><a class="slink" href="../lectures/l08.html#13" target="_blank" rel="noopener" title="Lecture 8, slide 13: Three dates">Slides: Lecture 8</a></span></h3>
+<p>There is the day of the transaction, and there is the day of the settlement, when the money moves. It would be nice if both were in the same year. But often the year ends between them. Nobody has paid yet, and still we have to prepare our statements. So there are three dates.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 3-1 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 176" role="img" aria-label="A time line with three dates. Transaction: foreign amount times spot rate, record the purchase or the sale. Year-end, if it is not paid: foreign amount times new spot rate, adjust the receivable or payable, gain or loss of this year. Settlement: foreign amount times new spot rate, gain or loss since the last rate, then pay or receive.">
+<path class="ax" d="M24 44 H696"/>
+<circle cx="126" cy="44" r="7" fill="#1a3a5c"/><circle cx="360" cy="44" r="7" fill="#1a3a5c"/><circle cx="594" cy="44" r="7" fill="#1a3a5c"/>
+<text class="b m" x="126" y="24">Transaction</text><text class="b m" x="360" y="24">Year-end (if not paid)</text><text class="b m" x="594" y="24">Settlement</text>
+<rect class="grey" x="16" y="66" width="220" height="98"/><rect class="grey" x="250" y="66" width="220" height="98"/><rect class="grey" x="484" y="66" width="220" height="98"/>
+<text class="m" x="126" y="92">foreign amount × spot rate</text><text class="m" x="126" y="120">Record the purchase</text><text class="m" x="126" y="140">or the sale</text>
+<text class="m" x="360" y="92">foreign amount × new rate</text><text class="m" x="360" y="120">Adjust receivable or payable:</text><text class="b m" x="360" y="140">gain or loss of this year</text>
+<text class="m" x="594" y="92">foreign amount × new rate</text><text class="b m" x="594" y="120">Gain or loss since the last rate</text><text class="m" x="594" y="140">Then pay or receive</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 3-1. Three dates, and what we do on each one</figcaption></figure>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Spot rate</strong> – The exchange rate for an exchange of currencies <em>now</em>. For a purchase or a sale in a foreign currency, we use the spot rate of each date.</p>
+</div>
+<p>Three rules go with the picture.</p>
+<ol>
+  <li>The amount in foreign currency that we have to pay or receive <strong>does not change</strong>. Only its value in dollars changes.</li>
+  <li>Only the <strong>receivable or payable</strong> is adjusted. The goods that we bought and the sale that we made keep the rate of the first day.</li>
+  <li>The gain or loss goes into <strong>net income</strong> (income from continuing operations), in the year in which the rate moves. A loss, yes, but also a <em>gain</em>, and also if the money has not come yet.</li>
+</ol>
+<p>(There is an exception for a balance between companies of one group that nobody plans or expects to settle in the foreseeable future. In the consolidated statements, its gain or loss goes to other comprehensive income. We do not need it here.)</p>
+<h3 class="subsection-title">3.4 One Euro, from November to January<span class="vlinks"><a class="slink" href="../lectures/l08.html#14" target="_blank" rel="noopener" title="Lecture 8, slide 14: An import of 1 FC">Slides: Lecture 8</a></span></h3>
+<p>Let us make it as easy as possible. We buy goods for <strong>one euro</strong>. We buy them on November 1, our year ends on December 31, and we pay on January 31. The rates are not realistic, but you can see every step: one euro costs <strong>$3.00</strong>, then <strong>$2.00</strong>, then <strong>$2.60</strong>.</p>
+<table class="je"><caption>We buy goods for one euro</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">November 1: we record the purchase at the spot rate, $3.00</td></tr>
+<tr class="dr"><td>Inventory</td><td class="n">3.00</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Payable <small>(euro)</small></td><td class="n"></td><td class="n">3.00</td></tr>
+<tr class="why"><td colspan="3">December 31: the quote goes down to $2.00, and we have a payable. Minus times minus: a gain</td></tr>
+<tr class="dr"><td>Accounts Payable <small>(euro)</small></td><td class="n">1.00</td><td class="n"></td></tr>
+<tr class="cr"><td>Transaction Gain</td><td class="n"></td><td class="n">1.00</td></tr>
+<tr class="why"><td colspan="3">January 31: the quote goes up to $2.60. Plus times minus: a loss</td></tr>
+<tr class="dr"><td>Transaction Loss</td><td class="n">0.60</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Payable <small>(euro)</small></td><td class="n"></td><td class="n">0.60</td></tr>
+<tr class="why"><td colspan="3">January 31: we buy one euro at the bank</td></tr>
+<tr class="dr"><td>Foreign Currency <small>(1 euro)</small></td><td class="n">2.60</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">2.60</td></tr>
+<tr class="why"><td colspan="3">January 31: we pay with this euro</td></tr>
+<tr class="dr"><td>Accounts Payable <small>(euro)</small></td><td class="n">2.60</td><td class="n"></td></tr>
+<tr class="cr"><td>Foreign Currency <small>(1 euro)</small></td><td class="n"></td><td class="n">2.60</td></tr>
+</tbody></table>
+<p>Look at the loss in January. We compare 2.60 with <strong>2.00</strong>, the last rate that we used. We do not compare it with 3.00. The step from 3.00 to 2.00 is already in the books, and it belongs to last year.</p>
+<p>And why are there two entries for the payment? Could we not just credit Cash? Picture this. We have only dollars, and the seller does not accept dollars. How do we settle? We go to the bank, we give 2.60 dollars, and we get one euro. Then we give the euro to the seller. The account <em>Foreign Currency</em> is nothing but cash in euros.</p>
+<p>Check it: we recorded 3.00, and we paid 2.60. So over the whole time, we have a gain of <strong>0.40</strong>. And this is what the entries say: gain 1.00 − loss 0.60 = 0.40. The inventory is still at 3.00.</p>
+<p>What if we <em>sell</em> goods for one euro? The same dates, the same rates. Now we have a receivable, and everything turns around. (The cost of the goods is a separate entry. We leave it out.)</p>
+<table class="je"><caption>We sell goods for one euro</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">November 1: we record the sale at the spot rate, $3.00</td></tr>
+<tr class="dr"><td>Accounts Receivable <small>(euro)</small></td><td class="n">3.00</td><td class="n"></td></tr>
+<tr class="cr"><td>Sales</td><td class="n"></td><td class="n">3.00</td></tr>
+<tr class="why"><td colspan="3">December 31: the quote goes down, and we have a receivable. Minus times plus: a loss</td></tr>
+<tr class="dr"><td>Transaction Loss</td><td class="n">1.00</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Receivable <small>(euro)</small></td><td class="n"></td><td class="n">1.00</td></tr>
+<tr class="why"><td colspan="3">January 31: the quote goes up. Plus times plus: a gain</td></tr>
+<tr class="dr"><td>Accounts Receivable <small>(euro)</small></td><td class="n">0.60</td><td class="n"></td></tr>
+<tr class="cr"><td>Transaction Gain</td><td class="n"></td><td class="n">0.60</td></tr>
+<tr class="why"><td colspan="3">January 31: first we receive the euro</td></tr>
+<tr class="dr"><td>Foreign Currency <small>(1 euro)</small></td><td class="n">2.60</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Receivable <small>(euro)</small></td><td class="n"></td><td class="n">2.60</td></tr>
+<tr class="why"><td colspan="3">January 31: then we change it into dollars at the bank</td></tr>
+<tr class="dr"><td>Cash</td><td class="n">2.60</td><td class="n"></td></tr>
+<tr class="cr"><td>Foreign Currency <small>(1 euro)</small></td><td class="n"></td><td class="n">2.60</td></tr>
+</tbody></table>
+<p>Together, we have a transaction loss of <strong>0.40</strong>: we recorded 3.00, and we got 2.60. The sale is still at 3.00.</p>
+<h3 class="subsection-title">3.5 A Machine for 400,000 Swiss Francs<span class="vlinks"><a class="slink" href="../lectures/l08.html#16" target="_blank" rel="noopener" title="Lecture 8, slide 16: Equipment for 500,000 FC: the facts">Slides: Lecture 8</a></span></h3>
+<p>Now the same with real numbers.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Rowcliffe Dairy buys a bottling machine</div>
+<p>Rowcliffe is a U.S. company and does its business in dollars. On <strong>November 20, 2028</strong>, it buys a bottling machine from a Swiss company for <strong>400,000 Swiss francs</strong> (CHF), to be paid on <strong>February 10, 2029</strong>. Its year ends on December 31.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The payable in dollars"><table class="data"><caption>The payable in dollars</caption>
+<thead><tr><th scope="col">Date</th><th class="n" scope="col">1 franc costs</th><th class="n" scope="col">400,000 × spot rate</th><th class="n" scope="col">Gain or (loss)</th></tr></thead><tbody>
+<tr><td>November 20, 2028</td><td class="n">$1.15</td><td class="n">460,000</td><td class="n"></td></tr>
+<tr><td>December 31, 2028</td><td class="n">$1.12</td><td class="n">448,000</td><td class="n">12,000</td></tr>
+<tr><td>February 10, 2029</td><td class="n">$1.17</td><td class="n">468,000</td><td class="n">(20,000)</td></tr>
+<tr class="tot"><td>Together</td><td class="n"></td><td class="n"></td><td class="n">(8,000)</td></tr>
+</tbody></table></div>
+</div>
+<p>Before you look at the last column, cover it and guess the signs. It is a payable: minus. From November to December, the quote goes down: minus times minus, a gain. Then it goes up: a loss. Only then compute: 400,000 × 0.03 = 12,000, and 400,000 × 0.05 = 20,000.</p>
+<table class="je"><caption>Rowcliffe Dairy</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">November 20, 2028</td></tr>
+<tr class="dr"><td>Equipment</td><td class="n">460,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Payable <small>(CHF)</small></td><td class="n"></td><td class="n">460,000</td></tr>
+<tr class="why"><td colspan="3">December 31, 2028</td></tr>
+<tr class="dr"><td>Accounts Payable <small>(CHF)</small></td><td class="n">12,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Transaction Gain</td><td class="n"></td><td class="n">12,000</td></tr>
+<tr class="why"><td colspan="3">February 10, 2029: the last adjustment</td></tr>
+<tr class="dr"><td>Transaction Loss</td><td class="n">20,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Payable <small>(CHF)</small></td><td class="n"></td><td class="n">20,000</td></tr>
+<tr class="why"><td colspan="3">February 10, 2029: Rowcliffe buys 400,000 francs at the bank</td></tr>
+<tr class="dr"><td>Foreign Currency <small>(CHF)</small></td><td class="n">468,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">468,000</td></tr>
+<tr class="why"><td colspan="3">February 10, 2029: it pays the Swiss company</td></tr>
+<tr class="dr"><td>Accounts Payable <small>(CHF)</small></td><td class="n">468,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Foreign Currency <small>(CHF)</small></td><td class="n"></td><td class="n">468,000</td></tr>
+</tbody></table>
+<p>Let us verify it with the account. After the last adjustment, the payable has to be the amount that Rowcliffe really pays. And after the payment, it has to be zero.</p>
+<div class="tacct" role="group" aria-label="T-account: Accounts Payable (CHF)"><div class="tname">Accounts Payable (CHF)</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>Dec 31</span><span>12,000</span></div><div class="trow"><span>paid</span><span>468,000</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>Nov 20</span><span>460,000</span></div><div class="trow"><span>Feb 10</span><span>20,000</span></div><div class="trow bal"><span>ending</span><span>0</span></div></div></div></div>
+<p>Each side of the account adds up to 480,000. Is this what Rowcliffe paid? No. It only shows that the debits are equal to the credits. Rowcliffe paid 468,000. This is 8,000 more than it recorded in November, and it is exactly the net loss: 12,000 − 20,000 = <strong>(8,000)</strong>.</p>
+<p>And the machine? It stays at <strong>$460,000</strong>. Rowcliffe bought it once, on one day, at one price. What happens to the franc later is a story about the <em>debt</em>, not about the machine. So the depreciation starts from 460,000, too.</p>
+<p>What if the problem gives indirect quotes, for example <strong>0.869565 franc = $1</strong> on November 20? Then divide: 400,000 ÷ 0.869565, rounded to whole dollars, is again 460,000. The dollars are the same, so all the entries are the same.</p>
+<div class="tryit" id="try-dates">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Move the two rates</div>
+<p>A U.S. company buys or sells goods for <strong>100,000 British pounds</strong> on November 15, 2028, when one pound costs $1.30. The money moves on January 15, 2029. Guess the signs first, and then look at the table.</p>
+<div class="ctl"><label for="td-k">The company</label><select id="td-k"><option value="-1">buys goods (payable)</option><option value="1">sells goods (receivable)</option></select></div>
+<div class="ctl"><label for="td-y">Rate on December 31</label><input type="range" id="td-y" min="110" max="150" step="1" value="124"><output id="td-yo" for="td-y">$1.24</output></div>
+<div class="ctl"><label for="td-s">Rate on January 15</label><input type="range" id="td-s" min="110" max="150" step="1" value="135"><output id="td-so" for="td-s">$1.35</output></div>
+<table><thead><tr><th scope="col">Date</th><th class="n" scope="col">Rate</th><th class="n" scope="col" id="td-h">Payable</th><th class="n" scope="col">Gain or (loss)</th></tr></thead>
+<tbody><tr><td>November 15</td><td class="n">1.30</td><td class="n">130,000</td><td class="n"></td></tr>
+<tr><td>December 31</td><td class="n" id="td-r1">1.24</td><td class="n" id="td-v1">124,000</td><td class="n" id="td-g1">6,000</td></tr>
+<tr><td>January 15</td><td class="n" id="td-r2">1.35</td><td class="n" id="td-v2">135,000</td><td class="n" id="td-g2">(11,000)</td></tr>
+<tr class="tot"><td>Together</td><td class="n"></td><td class="n"></td><td class="n" id="td-g">(5,000)</td></tr></tbody></table>
+<p class="say" id="td-t" aria-live="polite"></p>
+</div>
+<div class="callout quick-check" id="qc-3-04" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 4</div>
+<p class="qc-q">On December 10, 2028, a U.S. company buys goods for <strong>50,000 euros</strong> on account. The spot rate is <strong>$1.08</strong>. On December 31, it is <strong>$1.11</strong>. The goods are not sold yet, and nothing is paid. What does the balance sheet of December 31 show?</p>
+<ul class="choices two">
+  <li><b>A.</b> Inventory $54,000, payable $54,000</li>
+  <li class="correct"><b>B.</b> Inventory $54,000, payable $55,500</li>
+  <li><b>C.</b> Inventory $55,500, payable $55,500</li>
+  <li><b>D.</b> Inventory $55,500, payable $54,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. Inventory $54,000, payable $55,500.</b> The goods keep the rate of the first day: 50,000 × 1.08. The payable gets the rate of the balance sheet date: 50,000 × 1.11. The difference of 1,500 is a loss in net income.</p>
+<ul class="why">
+  <li><b>A.</b> This waits for the payment. But an open payable in a foreign currency is adjusted on every balance sheet date.</li>
+  <li><b>C.</b> The payable is right. But the goods were bought at 1.08, and a later rate does not change their cost.</li>
+  <li><b>D.</b> This moves the wrong one. The debt is in euros, not the goods.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-3-05" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 5</div>
+<p class="qc-q">On December 5, 2028, Dunmore Guitars, a U.S. company, sells guitars to Canada for <strong>300,000 Canadian dollars</strong>. It receives the money on January 20, 2029. One Canadian dollar costs <strong>$0.74</strong> on December 5, <strong>$0.77</strong> on December 31, and <strong>$0.75</strong> on January 20. What does Dunmore report besides the sale?</p>
+<ul class="choices">
+  <li><b>A.</b> 2028: nothing. 2029: a gain of $3,000</li>
+  <li class="correct"><b>B.</b> 2028: a gain of $9,000. 2029: a loss of $6,000</li>
+  <li><b>C.</b> 2028: a loss of $9,000. 2029: a gain of $6,000</li>
+  <li><b>D.</b> 2028: a gain of $9,000. 2029: a gain of $3,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. 2028: a gain of $9,000. 2029: a loss of $6,000.</b> A receivable, and the quote goes up: 300,000 × 0.03 = 9,000 gain. Then it goes down: 300,000 × 0.02 = 6,000 loss. Together a gain of 3,000: received 225,000, recorded 222,000.</p>
+<ul class="why">
+  <li><b>A.</b> The total is right, but this waits for the money. The gain of December belongs to 2028.</li>
+  <li><b>C.</b> These are the signs of a payable. Dunmore sold something, so it has a receivable.</li>
+  <li><b>D.</b> 2028 is right. For 2029, this compares January 20 with the first day. But the last rate in the books is 0.77.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-hedge">4. A Hedge: We Do Not Want to Wait and Hope<span class="vlinks"><a class="slink" href="../lectures/l08.html#21" target="_blank" rel="noopener" title="Lecture 8, slide 21: A hedge">Slides: Lecture 8</a></span></h2>
+<p>Rowcliffe paid $8,000 more than it recorded in November, because the franc went up. Could it have done something about that in November? Yes. It could have fixed the rate on the first day.</p>
+<h3 class="subsection-title">4.1 Forward Contract and Option<span class="vlinks"><a class="slink" href="../lectures/l08.html#22" target="_blank" rel="noopener" title="Lecture 8, slide 22: Forward contract and option">Slides: Lecture 8</a></span></h3>
+<p>Two people talk about the euro. One thinks that it will go up. The other one thinks that it will go down, or simply wants to be sure. So they agree <em>today</em> on a rate, and they will exchange the money in January. In January, the market rate will probably be a different one. So one of the two will be a little sad. It does not matter. They both agreed, and they both have to do it.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Forward contract</strong> – An agreement to exchange a fixed amount of a foreign currency on a fixed date in the future, at a rate that is fixed today. This rate is the <strong>forward rate</strong>. Both sides <em>have to</em> do it.</p>
+<p><strong>Option</strong> – The <em>right</em>, but not the duty, to buy (<strong>call option</strong>) or to sell (<strong>put option</strong>) a fixed amount of a foreign currency at a fixed rate, on or until a fixed date. The buyer pays a price for this right, the <strong>premium</strong>.</p>
+<p><strong>Derivative</strong> – A contract like these two. Its value comes from something else, here from an exchange rate.</p>
+</div>
+<p>Why the name <em>derivative</em>? Because it cannot live on its own. Without the euro, there is no contract about the euro.</p>
+<p>So what is the big difference? A forward contract cannot be cancelled just because we do not like it any more. With an option, the buyer can say no. At the end, we use the option only if its rate is better for us than the rate of the market. If not, we lose only the premium. (On the first day, the premium is not a loss yet. We paid for a right, so we have an asset: the option.)</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: A right that costs $2,000</div>
+<p>We pay a premium of <strong>$2,000</strong> for the right to buy <strong>100,000 pounds</strong> at <strong>$1.30</strong> on January 31.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="January 31: do we use our right?"><table class="data"><caption>January 31: do we use our right?</caption>
+<thead><tr><th class="n" scope="col">Spot rate</th><th scope="col">Do we use it?</th><th class="n" scope="col">What we save</th><th class="n" scope="col">Premium</th><th class="n" scope="col">Result</th></tr></thead><tbody>
+<tr><td class="n">$1.25</td><td>No. We buy at 1.25</td><td class="n">0</td><td class="n">(2,000)</td><td class="n">(2,000)</td></tr>
+<tr><td class="n">$1.31</td><td><strong>Yes</strong></td><td class="n">1,000</td><td class="n">(2,000)</td><td class="n">(1,000)</td></tr>
+<tr><td class="n">$1.32</td><td>Yes</td><td class="n">2,000</td><td class="n">(2,000)</td><td class="n">0</td></tr>
+<tr><td class="n">$1.35</td><td>Yes</td><td class="n">5,000</td><td class="n">(2,000)</td><td class="n">3,000</td></tr>
+</tbody></table></div>
+</div>
+<p>Look at the second line. The result is a loss, and still we use the option. Why? The premium is paid, and we do not get it back, if we use the option or not. But if we use it, we save 1,000. So there are two different questions. <em>Do we use it?</em> Yes, if the spot rate is above 1.30. <em>Have we won something?</em> Only if we save more than the premium, so above 1.32.</p>
+<h3 class="subsection-title">4.2 What Is a Hedge?<span class="vlinks"><a class="slink" href="../lectures/l08.html#25" target="_blank" rel="noopener" title="Lecture 8, slide 25: What is a hedge?">Slides: Lecture 8</a></span></h3>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Hedge</strong> – A second position that moves in the opposite direction, so that the gains and losses offset each other, completely or in part.</p>
+<p><strong>Hedged item</strong> – The position that we want to protect, for example our payable in euros.</p>
+<p><strong>Hedging instrument</strong> – The contract that protects it.</p>
+</div>
+<p>Say that we import goods on account at a price in euros. So we have a payable in euros. What are we afraid of? That the euro goes up. Then we lose. Now go back to the small table in Section 3.2. What would bring us a <em>gain</em> when the euro goes up? A <strong>receivable</strong> in euros. How do we get one? We make a contract with a broker to <em>buy</em> euros. Now the broker has to give us euros in January, and this is a receivable in euros.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Which contract do we need?"><table class="data"><caption>Which contract do we need?</caption>
+<thead><tr><th scope="col"></th><th scope="col">What we have: the hedged item</th><th scope="col">We are afraid that</th><th scope="col">What we add: the hedging instrument</th></tr></thead><tbody>
+<tr><td><strong>Import</strong></td><td>A payable in euros</td><td>the euro goes up</td><td>A contract to <strong>buy</strong> euros. This is a <em>receivable</em> in euros from the broker</td></tr>
+<tr><td><strong>Export</strong></td><td>A receivable in euros</td><td>the euro goes down</td><td>A contract to <strong>sell</strong> euros. This is a <em>payable</em> in euros to the broker</td></tr>
+</tbody></table></div>
+<p>Be clear about the purpose. A hedge is not there to earn money. It is there to make a possible loss <em>small</em>. Sometimes a little gain is left over. But this is not why we do it. With a forward contract for the same amount and the same day, we know <em>today</em> how many dollars it will be. If we have saved money, we only know at the end.</p>
+<h3 class="subsection-title">4.3 One Euro with a Hedge<span class="vlinks"><a class="slink" href="../lectures/l08.html#26" target="_blank" rel="noopener" title="Lecture 8, slide 26: One euro: two exchange rates">Slides: Lecture 8</a></span></h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: One euro, one contract</div>
+<p>On November 1, 2028, we buy goods for <strong>one euro</strong>, to be paid on January 31, 2029. On the same day, we agree with a broker to <strong>buy one euro at $1.60</strong> on January 31. Our year ends on December 31. To keep it simple, we do not discount anything to the present value, and we do not use special hedge accounting.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Two rates"><table class="data"><caption>Two rates</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">November 1</th><th class="n" scope="col">December 31</th><th class="n" scope="col">January 31</th></tr></thead><tbody>
+<tr><td>Spot rate</td><td class="n">1.50</td><td class="n">2.30</td><td class="n">2.00</td></tr>
+<tr><td>Market’s forward rate for January 31</td><td class="n">1.60</td><td class="n">2.45</td><td class="n">2.00</td></tr>
+</tbody></table></div>
+</div>
+<p>There are two rates now. Which one do we use for what?</p>
+<ul>
+  <li><strong>The payable to the supplier: the spot rate.</strong> How many dollars do we need for one euro <em>now</em>?</li>
+  <li><strong>The contract with the broker: the forward rate.</strong> At what rate could we agree <em>now</em> to buy one euro on January 31?</li>
+</ul>
+<p>So a payable is measured at the spot rate, and a receivable at the forward rate? Always? Not always! Think of an export. Now the customer owes us a euro, and this <em>receivable</em> follows the spot rate. And we owe a euro to the broker, so this <em>payable</em> follows the forward rate. The question is not receivable or payable. The question is: the sale or purchase itself, or the contract?</p>
+<p>Read the second line of the table carefully. Does our own rate change to 2.45? No. We agreed on <strong>1.60</strong>, and this stays. The 2.45 is what <em>other people</em> have to agree to on December 31. We only use it to see how good our old contract is.</p>
+<p>And why are the two rates equal on January 31? On November 1, January 31 was the future. On January 31, the future is now. A forward rate for today is nothing but the spot rate.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 3-2 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 250" role="img" aria-label="Two lines over three dates. The spot rate is 1.50 on November 1, 2.30 on December 31, and 2.00 on January 31. The market forward rate for January 31 is 1.60, then 2.45, then 2.00. Both lines meet on January 31.">
+<path class="ax" d="M60 218 H680"/>
+<text class="s m" x="130" y="240">November 1</text><text class="s m" x="360" y="240">December 31</text><text class="s m" x="590" y="240">January 31</text>
+<path class="lblue" d="M130 187 L360 83 L590 122"/><path class="lorange" d="M130 174 L360 63 L590 122"/>
+<circle cx="130" cy="187" r="5" fill="#1f5fa8"/><circle cx="360" cy="83" r="5" fill="#1f5fa8"/><circle cx="130" cy="174" r="5" fill="#c9501f"/><circle cx="360" cy="63" r="5" fill="#c9501f"/><circle cx="590" cy="122" r="5" fill="#1a3a5c"/>
+<text class="b m" x="130" y="208">1.50</text><text class="b m" x="130" y="162">1.60</text><text class="b m" x="360" y="106">2.30</text><text class="b m" x="360" y="50">2.45</text><text class="b" x="602" y="127">2.00</text>
+<text x="420" y="62">market forward rate for January 31</text><text x="396" y="134">spot rate</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 3-2. Two rates for one euro. They meet on the last day</figcaption></figure>
+<p>First the <strong>hedged item</strong>. You know this already. It is a normal import.</p>
+<table class="je"><caption>The payable to the supplier, at the spot rate</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">November 1</td></tr>
+<tr class="dr"><td>Inventory</td><td class="n">1.50</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Payable <small>(euro)</small></td><td class="n"></td><td class="n">1.50</td></tr>
+<tr class="why"><td colspan="3">December 31: from 1.50 to 2.30</td></tr>
+<tr class="dr"><td>Transaction Loss</td><td class="n">0.80</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Payable <small>(euro)</small></td><td class="n"></td><td class="n">0.80</td></tr>
+<tr class="why"><td colspan="3">January 31: from 2.30 to 2.00</td></tr>
+<tr class="dr"><td>Accounts Payable <small>(euro)</small></td><td class="n">0.30</td><td class="n"></td></tr>
+<tr class="cr"><td>Transaction Gain</td><td class="n"></td><td class="n">0.30</td></tr>
+</tbody></table>
+<p>Now the <strong>hedging instrument</strong>. We first show both sides of the contract, so that you can see how it works. (Section 4.5 shows what really stands in the books.) We will receive one euro from the broker, and we will pay 1.60 dollars to the broker.</p>
+<table class="je"><caption>The contract with the broker, at the forward rate (both sides shown)</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">November 1</td></tr>
+<tr class="dr"><td>Receivable from Broker <small>(euro)</small></td><td class="n">1.60</td><td class="n"></td></tr>
+<tr class="cr"><td>Payable to Broker <small>(dollars)</small></td><td class="n"></td><td class="n">1.60</td></tr>
+<tr class="why"><td colspan="3">December 31: from 1.60 to 2.45. A receivable, and the quote goes up: a gain</td></tr>
+<tr class="dr"><td>Receivable from Broker <small>(euro)</small></td><td class="n">0.85</td><td class="n"></td></tr>
+<tr class="cr"><td>Transaction Gain</td><td class="n"></td><td class="n">0.85</td></tr>
+<tr class="why"><td colspan="3">January 31: from 2.45 to 2.00</td></tr>
+<tr class="dr"><td>Transaction Loss</td><td class="n">0.45</td><td class="n"></td></tr>
+<tr class="cr"><td>Receivable from Broker <small>(euro)</small></td><td class="n"></td><td class="n">0.45</td></tr>
+</tbody></table>
+<p>Only one side moves. The receivable is in <em>euros</em>, so its value changes with the rate. The payable to the broker is in <em>dollars</em>: 1.60, and it stays 1.60.</p>
+<p>Then the day comes. What happens on January 31?</p>
+<table class="je"><caption>January 31: the euro goes from the broker to the supplier</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">We pay the broker what we agreed</td></tr>
+<tr class="dr"><td>Payable to Broker <small>(dollars)</small></td><td class="n">1.60</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">1.60</td></tr>
+<tr class="why"><td colspan="3">The broker gives us one euro. Today, it is worth 2.00</td></tr>
+<tr class="dr"><td>Foreign Currency <small>(1 euro)</small></td><td class="n">2.00</td><td class="n"></td></tr>
+<tr class="cr"><td>Receivable from Broker <small>(euro)</small></td><td class="n"></td><td class="n">2.00</td></tr>
+<tr class="why"><td colspan="3">We give this euro to the supplier</td></tr>
+<tr class="dr"><td>Accounts Payable <small>(euro)</small></td><td class="n">2.00</td><td class="n"></td></tr>
+<tr class="cr"><td>Foreign Currency <small>(1 euro)</small></td><td class="n"></td><td class="n">2.00</td></tr>
+</tbody></table>
+<h3 class="subsection-title">4.4 What Did the Hedge Do?<span class="vlinks"><a class="slink" href="../lectures/l08.html#30" target="_blank" rel="noopener" title="Lecture 8, slide 30: One euro: the result">Slides: Lecture 8</a></span></h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Gains and losses on one euro"><table class="data"><caption>Gains and losses on one euro</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">2028</th><th class="n" scope="col">2029</th><th class="n" scope="col">Together</th></tr></thead><tbody>
+<tr><td>Hedged item: payable to the supplier</td><td class="n">(0.80)</td><td class="n">0.30</td><td class="n">(0.50)</td></tr>
+<tr><td>Hedging instrument: contract with the broker</td><td class="n">0.85</td><td class="n">(0.45)</td><td class="n">0.40</td></tr>
+<tr class="tot"><td>Net</td><td class="n">0.05</td><td class="n">(0.15)</td><td class="n">(0.10)</td></tr>
+</tbody></table></div>
+<p>Without the contract, we would have lost <strong>0.50</strong>. With it, we lose <strong>0.10</strong>. Did we win? No, it is still a loss. But it is a small one, and this is what a hedge is for.</p>
+<p>And where do the ten cents come from? From the first day. The spot rate was 1.50, and we agreed on 1.60. From this moment on, we knew that the goods recorded at 1.50 would cost us 1.60 dollars. Whatever happens to the euro after that, the two together give a loss of 0.10. Nothing more, nothing less.</p>
+<div class="tryit" id="try-hedge">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Nobody knows the rate of January 31</div>
+<p>We bought goods for one euro and recorded them at $1.50. On November 1, we could do nothing, agree on a forward contract at $1.60, or pay $0.05 for an option to buy the euro at $1.60. Move the spot rate of January 31.</p>
+<div class="ctl"><label for="hd-s">Spot rate on January 31</label><input type="range" id="hd-s" min="100" max="300" step="5" value="200"><output id="hd-so" for="hd-s">$2.00</output></div>
+<table><thead><tr><th scope="col"></th><th class="n" scope="col">Nothing</th><th class="n" scope="col">Forward</th><th class="n" scope="col">Option</th></tr></thead>
+<tbody><tr><td>We pay for the euro</td><td class="n" id="hd-p0">2.00</td><td class="n">1.60</td><td class="n" id="hd-p2">1.60</td></tr>
+<tr><td>Premium</td><td class="n">0.00</td><td class="n">0.00</td><td class="n">0.05</td></tr>
+<tr class="tot"><td>Dollars paid</td><td class="n" id="hd-t0">2.00</td><td class="n">1.60</td><td class="n" id="hd-t2">1.65</td></tr>
+<tr><td>Gain or (loss) against 1.50</td><td class="n" id="hd-g0">(0.50)</td><td class="n">(0.10)</td><td class="n" id="hd-g2">(0.15)</td></tr></tbody></table>
+<p class="say" id="hd-t" aria-live="polite"></p>
+</div>
+<p>Move the rate below 1.60, and you see the other side of a forward contract. We still pay 1.60, and it would have been cheaper to do nothing. A forward contract takes away the bad case <em>and</em> the good case. An option takes away only the bad case, but it costs a premium.</p>
+<h3 class="subsection-title">4.5 What the Balance Sheet Shows<span class="vlinks"><a class="slink" href="../lectures/l08.html#32" target="_blank" rel="noopener" title="Lecture 8, slide 32: What the balance sheet shows">Slides: Lecture 8</a></span></h3>
+<p>We have shown a receivable and a payable with the broker. On the balance sheet, you do not see these two. A forward contract is <strong>one</strong> derivative, and it is shown as one number: its <strong>fair value</strong>.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The contract with the broker"><table class="data"><caption>The contract with the broker</caption>
+<thead><tr><th scope="col">Date</th><th class="n" scope="col">Receivable (euro)</th><th class="n" scope="col">Payable (dollars)</th><th class="n" scope="col">Fair value</th></tr></thead><tbody>
+<tr><td>November 1</td><td class="n">1.60</td><td class="n">1.60</td><td class="n">0</td></tr>
+<tr><td>December 31</td><td class="n">2.45</td><td class="n">1.60</td><td class="n">0.85</td></tr>
+<tr><td>January 31</td><td class="n">2.00</td><td class="n">1.60</td><td class="n">0.40</td></tr>
+</tbody></table></div>
+<p>On the first day, our rate is the rate of the market. So the contract is worth nothing, and there is <strong>no entry</strong>. On December 31, everybody else has to agree to pay 2.45 on January 31. We pay only 1.60. So our old contract is worth 0.85.</p>
+<table class="je"><caption>The same contract in the books, as one number</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">December 31</td></tr>
+<tr class="dr"><td>Forward Contract</td><td class="n">0.85</td><td class="n"></td></tr>
+<tr class="cr"><td>Gain on Forward Contract</td><td class="n"></td><td class="n">0.85</td></tr>
+<tr class="why"><td colspan="3">January 31: from 0.85 to 0.40</td></tr>
+<tr class="dr"><td>Loss on Forward Contract</td><td class="n">0.45</td><td class="n"></td></tr>
+<tr class="cr"><td>Forward Contract</td><td class="n"></td><td class="n">0.45</td></tr>
+<tr class="why"><td colspan="3">January 31: we pay 1.60 and receive a euro that is worth 2.00</td></tr>
+<tr class="dr"><td>Foreign Currency <small>(1 euro)</small></td><td class="n">2.00</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">1.60</td></tr>
+<tr class="cr"><td>Forward Contract</td><td class="n"></td><td class="n">0.40</td></tr>
+</tbody></table>
+<p>The income is the same as before: + 0.85 and − 0.45. (If the contract were a <em>liability</em>, because our rate is worse than the market’s, it would stand on the other side.) There are also special rules, called <em>hedge accounting</em>, for companies that meet certain conditions. Without them, the change in fair value goes into net income, as here.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>For one euro, we did not discount. Now let us do it. Say that we have a contract to buy 100,000 pounds at 1.30 on January 31. On December 31, the market’s forward rate for January 31 is 1.34. Our advantage is 100,000 × 0.04 = $4,000. But we get it only on January 31. So on December 31, its fair value is the <em>present value</em>. With 0.5% for this month, it is 4,000 ÷ 1.005, about <strong>$3,980</strong>.</p>
+</div>
+<div class="callout quick-check" id="qc-3-06" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 6</div>
+<p class="qc-q">A U.S. company has to pay <strong>900,000 Swiss francs</strong> in 90 days. It wants to be safe if the franc rises. But if the franc falls, it wants to profit from that. It is ready to pay something for this. What does it need?</p>
+<ul class="choices">
+  <li><b>A.</b> A forward contract to buy francs</li>
+  <li class="correct"><b>B.</b> A call option on francs</li>
+  <li><b>C.</b> A forward contract to sell francs</li>
+  <li><b>D.</b> A put option on francs</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. A call option on francs.</b> A call is the right to <em>buy</em> francs at a fixed rate. If the spot rate is below this fixed rate in the end, the company does not use the option and buys the francs at the spot rate.</p>
+<ul class="why">
+  <li><b>A.</b> This protects the company, too. But it has to buy at the fixed rate, also if the franc falls.</li>
+  <li><b>C.</b> This would be for a company that <em>receives</em> francs. Here it makes the risk larger: two payables in francs.</li>
+  <li><b>D.</b> A put is the right to <em>sell</em> francs. This company needs francs.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-3-07" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 7</div>
+<p class="qc-q">On April 5, 2029, a U.S. company sells machines to Japan for <strong>10,000,000 yen</strong>. On the same day, it sells 10,000,000 yen forward for June 4, at <strong>$0.0068</strong>. The spot rate is <strong>$0.0070</strong> on April 5 and <strong>$0.0064</strong> on June 4, when everything is settled. What is the total effect of the receivable and the contract on net income, after the sale is recorded?</p>
+<ul class="choices">
+  <li><b>A.</b> A gain of $4,000</li>
+  <li class="correct"><b>B.</b> A loss of $2,000</li>
+  <li><b>C.</b> A loss of $6,000</li>
+  <li><b>D.</b> A loss of $10,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. A loss of $2,000.</b> Receivable: 10,000,000 × (0.0064 − 0.0070) = (6,000). Contract: we sell at 0.0068 what is worth only 0.0064, so + 4,000. Together (2,000). Check: recorded 70,000, received 68,000.</p>
+<ul class="why">
+  <li><b>A.</b> This is only the contract. The receivable loses more than that.</li>
+  <li><b>C.</b> This is only the receivable. It is the loss without the hedge.</li>
+  <li><b>D.</b> This counts the 4,000 as a loss. But we sell at 0.0068 what is worth only 0.0064. This is a gain.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-functional">5. Which Currency Counts?<span class="vlinks"><a class="slink" href="../lectures/l09.html#4" target="_blank" rel="noopener" title="Lecture 9, slide 4: Why do we need this?">Slides: Lecture 9</a></span></h2>
+<p>Now the second problem of the chapter: not one transaction, but a whole set of statements.</p>
+<p>A U.S. parent owns a company in another country. The company keeps its books in its own currency. If the parent controls the company, normally with more than 50% of the voting shares, it has to consolidate. What if it has no control, but significant influence? Think of a share of 30%. Then it normally uses the equity method, and it needs its part of the income. In both cases, it needs <em>dollars</em>. (The foreign statements also have to follow U.S. GAAP. This comes first, before the currency.)</p>
+<h3 class="subsection-title">5.1 Three Currencies<span class="vlinks"><a class="slink" href="../lectures/l09.html#5" target="_blank" rel="noopener" title="Lecture 9, slide 5: Three currencies">Slides: Lecture 9</a></span></h3>
+<p>Before you look at any rate, you need three names.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Recording currency</strong> – The currency in which the foreign company keeps its books. Think of it as the <em>local</em> currency. Usually it is.</p>
+<p><strong>Functional currency</strong> – The currency of the economic environment in which the company mainly operates. Normally, this is the currency in which it earns and spends its cash.</p>
+<p><strong>Reporting currency</strong> – The currency of the final consolidated statements. Usually this is the parent’s currency, and for us it is always the dollar.</p>
+</div>
+<p>The first and the third are easy. You can look them up. The one that you have to think about is in the middle. And note whose currency it is: the functional currency belongs to the <strong>subsidiary</strong>, not to the parent. A company in India that earns and spends rupees has the rupee as its functional currency, also if its parent is American.</p>
+<p>But is the functional currency then not always the local currency? No. Let us look at three cases.</p>
+<p><strong>The normal case.</strong> A U.S. parent has a subsidiary in England. It sells in England, and it pays its workers in England. Its books are in pounds, and its business is in pounds. Recording currency = functional currency. But the report is in dollars.</p>
+<p><strong>The long arm of the parent.</strong> A U.S. parent has a sales office in Mexico. The office keeps its books in pesos, because it is located in Mexico. But it sells the goods of the parent, it sends the cash to the parent, and it depends on the dollar every day. It is only an extension of the parent that happens to be in Mexico. So its functional currency is the <strong>dollar</strong>. Now the functional currency is the reporting currency, and the books are the ones that are different.</p>
+<p><strong>Neither of the two.</strong> A subsidiary is located in Poland and keeps its books in zloty. But it sells in euros, it pays its suppliers in euros, and its loans are in euros. Its functional currency is the <strong>euro</strong>. This is neither the currency of the books nor the currency of the report.</p>
+<h3 class="subsection-title">5.2 One Picture for the Whole Topic<span class="vlinks"><a class="slink" href="../lectures/l09.html#6" target="_blank" rel="noopener" title="Lecture 9, slide 6: One picture for the whole topic">Slides: Lecture 9</a></span></h3>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 3-3 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 248" role="img" aria-label="A triangle of three boxes. Lower left: recording currency, the books. Top: functional currency, the real business. Lower right: reporting currency, the dollar. The arrow from recording up to functional is remeasurement, and its difference goes to net income. The arrow from functional down to reporting is translation, and its difference goes to OCI.">
+<rect class="navy" x="250" y="8" width="220" height="64"/><text class="w m" x="360" y="35">Functional</text><text class="m" style="fill:#fff;font-size:12.5px" x="360" y="56">the real business</text>
+<rect class="grey" x="16" y="176" width="220" height="64"/><text class="b m" x="126" y="203">Recording</text><text class="s m" x="126" y="224">the books</text>
+<rect class="grey" x="484" y="176" width="220" height="64"/><text class="b m" x="594" y="203">Reporting</text><text class="s m" x="594" y="224">the dollar</text>
+<path class="lorange" d="M150 168 L258 90"/><path d="M270 81 L262 96 L254 84 Z" fill="#c9501f"/>
+<path class="lblue" d="M458 79 L566 156"/><path d="M578 165 L562 162 L570 150 Z" fill="#1f5fa8"/>
+<text class="b e" x="190" y="108">Remeasurement</text><text class="e" x="176" y="128">to net income</text>
+<text class="b" x="530" y="108">Translation</text><text x="544" y="128">to OCI</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 3-3. Into the functional currency, and out of it</figcaption></figure>
+<p>This is the most important picture of the chapter. If you can draw it, you can solve almost every problem about foreign statements. It says four things.</p>
+<ol>
+  <li><strong>Are the books in another currency than the functional one?</strong> Then we go <em>up</em>: we <strong>remeasure</strong> the books into the functional currency.</li>
+  <li><strong>Is the report in another currency than the functional one?</strong> Then we go <em>down</em>: we <strong>translate</strong> into the reporting currency.</li>
+  <li>In both steps, we use different rates for different accounts. So there is almost always a difference. After the way <em>up</em>, it goes to <strong>net income</strong>.</li>
+  <li>After the way <em>down</em>, it goes to <strong>other comprehensive income</strong> (OCI).</li>
+</ol>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Remeasurement</strong> – Turning the books into the functional currency. The method is also called the <strong>temporal method</strong>.</p>
+<p><strong>Translation</strong> – Turning statements in the functional currency into the reporting currency. The method is also called the <strong>current rate method</strong>.</p>
+</div>
+<p>Learn both names of each method. Some problems use only the second one.</p>
+<h3 class="subsection-title">5.3 How Do We Find the Functional Currency?<span class="vlinks"><a class="slink" href="../lectures/l09.html#7" target="_blank" rel="noopener" title="Lecture 9, slide 7: How do we find the functional currency?">Slides: Lecture 9</a></span></h3>
+<p>May the parent simply choose the currency that it likes more? No. It follows from the <em>facts</em>. We look at the subsidiary and ask where it belongs.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Where does the subsidiary belong?"><table class="data"><caption>Where does the subsidiary belong?</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">To its own country: the local currency</th><th scope="col">To the parent: the dollar</th></tr></thead><tbody>
+<tr><td>Who runs the day, and where does the cash go?</td><td>It works largely on its own, and it uses its own cash</td><td>It works as a part of the parent, and its cash goes to the parent</td></tr>
+<tr><td>Where are the customers, and what sets the prices?</td><td>Mostly its own country, with local prices</td><td>Mostly the parent’s country, or world prices in dollars</td></tr>
+<tr><td>Where do the goods and the wages come from?</td><td>Mostly local costs</td><td>Mostly parts and goods from the parent’s country</td></tr>
+<tr><td>Where does the money come from?</td><td>Loans in the local currency, and its own cash</td><td>Loans in dollars, or the parent has to help to pay the debts</td></tr>
+</tbody></table></div>
+<p>No single line decides. If the answers are mixed, the managers have to judge all the facts together. Once they have found the functional currency, it stays the same until the facts clearly change.</p>
+<p>There is one special case. Think of Zimbabwe some years ago. Prices went up so fast that the central bank printed a note of 100 trillion dollars, Zimbabwe dollars of course. Imagine statements in this money. A machine from two years ago and a sandwich from today would be the same number. That does not make any sense.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Highly inflationary economy</strong> – An economy in which prices went up by about <strong>100% or more over the last three years</strong> together. If a subsidiary does its business in such a currency, its statements are <em>remeasured as if</em> the reporting currency, the dollar, were its functional currency.</p>
+</div>
+<p>Now be careful. Which step is this, remeasurement or translation? Many people say translation, because it is “a subsidiary in a foreign country.” Look at the picture. The books are in the local money. The dollar takes the place of the functional currency. So we go <em>up</em>: <strong>remeasurement</strong>, and the difference goes to net income.</p>
+<h3 class="subsection-title">5.4 Four Subsidiaries<span class="vlinks"><a class="slink" href="../lectures/l09.html#8" target="_blank" rel="noopener" title="Lecture 9, slide 8: Four subsidiaries of a U.S. parent">Slides: Lecture 9</a></span></h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Wexford Outdoor and its four foreign companies</div>
+<p>Wexford is a U.S. company and reports in dollars.</p>
+<ol>
+  <li><strong>India.</strong> It makes tents and sells them to Indian shops. It works on its own, and it earns and spends rupees. Its books are in rupees.</li>
+  <li><strong>Mexico.</strong> A sales office for Wexford’s goods. It sends its cash to Wexford and depends on the dollar every day. Its books are in pesos.</li>
+  <li><strong>Poland.</strong> It does almost all its business in the euro area, in euros. Its books are in zloty.</li>
+  <li><strong>A country where prices have doubled in the last three years.</strong> It sells tents there, and it earns and spends the local money. Its books are in the local money, too.</li>
+</ol>
+</div>
+<div class="tscroll" tabindex="0" role="region" aria-label="What does Wexford do?"><table class="data"><caption>What does Wexford do?</caption>
+<thead><tr><th scope="col"></th><th scope="col">Books</th><th scope="col">Functional currency</th><th scope="col">Method</th><th scope="col">Difference goes to</th></tr></thead><tbody>
+<tr><td>1. India</td><td>rupee</td><td>rupee</td><td>translate</td><td>OCI</td></tr>
+<tr><td>2. Mexico</td><td>peso</td><td><strong>dollar</strong></td><td>remeasure</td><td>net income</td></tr>
+<tr><td>3. Poland</td><td>zloty</td><td><strong>euro</strong></td><td>remeasure into euros, then translate into dollars</td><td>net income, then OCI</td></tr>
+<tr><td>4. High inflation</td><td>local money</td><td>as if it were the <strong>dollar</strong></td><td>remeasure</td><td>net income</td></tr>
+</tbody></table></div>
+<p>See how it always goes in the same order? First the functional currency. Then the method. Then the place of the difference. You have not seen a single exchange rate yet, and you can already answer half of the questions.</p>
+<div class="callout quick-check" id="qc-3-08" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 8</div>
+<p class="qc-q">Aldwick Cheese, a Swiss subsidiary of a U.S. company, makes its cheese in Switzerland and sells it there. It earns and spends Swiss francs, and it keeps its books in francs. Its parent makes all the important decisions and plans everything in dollars. What is right?</p>
+<ul class="choices">
+  <li class="correct"><b>A.</b> The functional currency is the franc. We translate, and the difference goes to OCI</li>
+  <li><b>B.</b> The functional currency is the dollar, because the parent decides. We remeasure, and the difference goes to net income</li>
+  <li><b>C.</b> The functional currency is the dollar, because the report is in dollars. We translate, and the difference goes to OCI</li>
+  <li><b>D.</b> The functional currency is the franc. We remeasure, and the difference goes to net income</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. The functional currency is the franc. We translate, and the difference goes to OCI.</b> Aldwick does its business in francs. The books are in francs, too, so the only step is the one from the franc to the dollar.</p>
+<ul class="why">
+  <li><b>B.</b> A parent that decides much is not enough. The question is in which currency the <em>subsidiary</em> does its business.</li>
+  <li><b>C.</b> The dollar is the reporting currency. And with the dollar as functional currency, there would be nothing left to translate.</li>
+  <li><b>D.</b> The currency is right. But remeasurement is the way <em>into</em> the functional currency, and the books are already there.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-3-09" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 9</div>
+<p class="qc-q">A subsidiary in Vietnam sews backpacks only for its U.S. parent. The parent sends the fabric, pays for the wages in dollars, and takes all the backpacks. The subsidiary keeps its books in Vietnamese dong. What do we do with its statements?</p>
+<ul class="choices">
+  <li><b>A.</b> Translate them. The difference goes to OCI</li>
+  <li class="correct"><b>B.</b> Remeasure them. The difference goes to net income</li>
+  <li><b>C.</b> Remeasure them. The difference goes to OCI</li>
+  <li><b>D.</b> Remeasure them into dong, and then translate them into dollars</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. Remeasure them. The difference goes to net income.</b> The subsidiary is an extension of its parent, so its functional currency is the dollar. The books are in dong: one step up, and we are done.</p>
+<ul class="why">
+  <li><b>A.</b> This would be right if it lived from the dong, with its own customers and its own cash.</li>
+  <li><b>C.</b> The method is right, but the difference of a remeasurement goes to net income.</li>
+  <li><b>D.</b> The books <em>are</em> in dong. Two steps are needed only if the functional currency is neither the dong nor the dollar.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-rates">6. Which Rate for Which Account?<span class="vlinks"><a class="slink" href="../lectures/l09.html#11" target="_blank" rel="noopener" title="Lecture 9, slide 11: Which rate for which account?">Slides: Lecture 9</a></span></h2>
+<p>Could we not take one rate for everything, the rate at the end of the year? For a translation, this is <em>almost</em> what we do. For a remeasurement, it is not. Remeasurement is the harder part. But there is one idea behind each method, and if you have the idea, you do not need to learn a long list.</p>
+<h3 class="subsection-title">6.1 The Idea behind Each Method</h3>
+<p><strong>Remeasurement: what would the books show if they had been in dollars from the first day?</strong> (Say that the dollar is the functional currency.) Think of a sales office in England. It bought a truck for £10,000, when one pound cost $1.20. With books in dollars, it would have recorded $12,000 on that day. And then? Nothing. The truck would stay at its cost of $12,000, as Rowcliffe’s machine stayed at $460,000. So the truck gets the rate of the day when it was bought.</p>
+<p>And £10,000 in the bank? In books in dollars, this would be foreign money. We would adjust it to the new rate on every balance sheet date, with a gain or a loss in net income. You know this from Section 3. So remeasurement is really nothing new. It is Section 3 for a whole set of books.</p>
+<p><strong>Translation: the company stays in its own world.</strong> Now think of a company in England that lives from the pound. It pays its workers in pounds, and it sells in pounds. What the dollar does is not important for its business. We only <em>show</em> its statements in another unit. So all its assets and all its debts get the same rate, the one of today.</p>
+<h3 class="subsection-title">6.2 Monetary or Not?<span class="vlinks"><a class="slink" href="../lectures/l09.html#12" target="_blank" rel="noopener" title="Lecture 9, slide 12: Monetary or not?">Slides: Lecture 9</a></span></h3>
+<p>For a remeasurement, you have to sort the accounts. Which ones are like the truck, and which ones are like the money in the bank?</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Monetary item</strong> – Money, or an amount of money to receive or to pay that is <em>fixed</em> (or can be determined), whatever happens to prices.</p>
+<p><strong>Nonmonetary item</strong> – Everything else: a thing, a right, or a service.</p>
+</div>
+<div class="tscroll" tabindex="0" role="region" aria-label="Sort the balance sheet"><table class="data"><caption>Sort the balance sheet</caption>
+<thead><tr><th scope="col">Monetary</th><th scope="col">Nonmonetary</th></tr></thead><tbody>
+<tr><td>Cash</td><td>Inventory, prepaid expenses</td></tr>
+<tr><td>Accounts and notes receivable, less the allowance, also long-term ones</td><td>Property, plant, and equipment, with its accumulated depreciation</td></tr>
+<tr><td>Ordinary bonds that we hold</td><td>Patents and other intangible assets, goodwill</td></tr>
+<tr><td>Accounts payable, wages payable, taxes payable</td><td>Common shares of other companies</td></tr>
+<tr><td>Notes and bonds payable, with their discount or premium</td><td><strong>Unearned revenue</strong>: we owe goods or a service, not money</td></tr>
+<tr><td></td><td>Our own common stock and additional paid-in capital</td></tr>
+</tbody></table></div>
+<p>Is an asset monetary if we can easily turn it into money? No, this is not the test. Shares of Apple are very easy to sell. But nobody has promised us a fixed amount for them, so they are <em>nonmonetary</em>. A loan that comes back in ten years is not easy to sell. But the amount is fixed, so it is <em>monetary</em>.</p>
+<h3 class="subsection-title">6.3 The Rate Table<span class="vlinks"><a class="slink" href="../lectures/l09.html#13" target="_blank" rel="noopener" title="Lecture 9, slide 13: The rate table">Slides: Lecture 9</a></span></h3>
+<p>There are three kinds of rates.</p>
+<ul>
+  <li><strong>Current rate</strong>: the rate on the balance sheet date.</li>
+  <li><strong>Historical rate</strong>: the rate of the day when the item came in.</li>
+  <li><strong>Average rate</strong>: the weighted average of the year, for things that happen on many days.</li>
+</ul>
+<div class="tscroll" tabindex="0" role="region" aria-label="The rates under both methods"><table class="data"><caption>The rates under both methods</caption>
+<thead><tr><th scope="col">Account</th><th scope="col">Remeasurement</th><th scope="col">Translation</th></tr></thead><tbody>
+<tr><td>Monetary assets and liabilities</td><td>current</td><td>current</td></tr>
+<tr><td>Nonmonetary items at <strong>cost</strong>: inventory, equipment, patents, prepaid expenses. Also unearned revenue</td><td><strong>historical</strong></td><td><strong>current</strong></td></tr>
+<tr><td>Shares of other companies, shown at today’s <strong>market price</strong></td><td>current</td><td>current</td></tr>
+<tr><td>Common stock and additional paid-in capital</td><td>historical</td><td>historical</td></tr>
+<tr><td>Dividends</td><td>rate of the declaration day</td><td>rate of the declaration day</td></tr>
+<tr><td>Sales and most expenses</td><td>average (*)</td><td>average (*)</td></tr>
+<tr><td>Cost of goods sold, depreciation, amortization of patents, sales out of unearned revenue</td><td><strong>historical</strong></td><td><strong>average</strong> (*)</td></tr>
+<tr class="tot"><td>The difference goes to</td><td>net income</td><td>OCI</td></tr>
+</tbody></table></div>
+<p>(*) Strictly, each of these sales and expenses gets the rate of its own day. Nobody wants to do this for thousands of sales. So an average is allowed if it gives nearly the same result. One large sale on one special day gets the rate of that day.</p>
+<p>Now find the rows with <em>different</em> rates. There are only two: the nonmonetary items at cost, and what comes out of them in the income statement. The machine gives the depreciation. The inventory gives the cost of goods sold. The patent gives the amortization. All the other rows have the same rate in both methods.</p>
+<p>(The shares in the third row are nonmonetary, too. Why do they get the current rate? Because their amount is not an old cost. It is the price of today, so it gets the rate of today.)</p>
+<p>Retained earnings do not stand in the table. They do not have a rate of their own. Section 6.4 shows how we get them.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>For the cost of goods sold in a remeasurement, many problems use the average rate and not a historical one. Is this a mistake? Not if the average is close to the rates of the days when the sold goods were bought. A store does not buy its goods on one day and sell them on another one. It is buying and selling, buying and selling, all year long. So here the average can be close enough. If the problem gives you the real historical rate of the goods, use it.</p>
+</div>
+<div class="tryit" id="try-rate">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Pick the rate</div>
+<p>Choose an account and a method, and then the rate. Sales, wages, and other things that happen on many days come evenly over the year. In a remeasurement, do not use the average as a shortcut for a historical rate.</p>
+<div class="ctl"><label for="pr-i">Account</label><select id="pr-i"></select></div>
+<div class="ctl"><label for="pr-m">Method</label><select id="pr-m"><option value="1">Remeasurement</option><option value="2">Translation</option></select></div>
+<div class="ctl"><label for="pr-a">Your answer</label><select id="pr-a"><option value="">Choose</option><option value="C">Current rate: balance sheet date</option><option value="H">Historical rate: the day when it came in</option><option value="A">Average rate of the year</option></select></div>
+<p class="say" id="pr-s" aria-live="polite">Choose an answer.</p>
+</div>
+<h3 class="subsection-title">6.4 Where Does the Difference Hide?<span class="vlinks"><a class="slink" href="../lectures/l09.html#14" target="_blank" rel="noopener" title="Lecture 9, slide 14: Where does the difference hide?">Slides: Lecture 9</a></span></h3>
+<p>Before the change of currency, the balance sheet balances: assets = liabilities + equity. Then we use different rates for different lines. Does it still balance? There is no guarantee. Almost always, there is a gap.</p>
+<p>So something has to close the gap. Can we put it into the assets or the liabilities? No. Their rates are fixed by the rules, so their dollars are fixed, too. It has to go into <em>equity</em>, and the two methods do this in two different places. In a remeasurement, we find retained earnings first. The last amount that is missing at the end of the work is called the <strong>plug</strong>. The table after the figure shows where it is.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 3-4 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 240" role="img" aria-label="Two balance sheets as columns. Remeasurement: assets on one side; liabilities, common stock, and retained earnings on the other. Retained earnings close the gap; find them first. Translation: assets on one side; liabilities, common stock, retained earnings, and accumulated OCI on the other. The translation part of accumulated OCI closes the gap.">
+<text class="b m" x="164" y="20">Remeasurement</text><text class="b m" x="556" y="20">Translation</text>
+<rect class="grey" x="16" y="34" width="146" height="196"/><text class="b m" x="89" y="137">Assets</text>
+<rect class="grey" x="166" y="34" width="146" height="72"/><text class="m" x="239" y="75">Liabilities</text>
+<rect class="grey" x="166" y="109" width="146" height="56"/><text class="m" x="239" y="142">Common stock</text>
+<rect class="green" x="166" y="168" width="146" height="62"/><text class="w m" x="239" y="195">Retained earnings</text><text class="w m" x="239" y="215">(find this first)</text>
+<rect class="grey" x="408" y="34" width="146" height="196"/><text class="b m" x="481" y="137">Assets</text>
+<rect class="grey" x="558" y="34" width="146" height="58"/><text class="m" x="631" y="68">Liabilities</text>
+<rect class="grey" x="558" y="95" width="146" height="42"/><text class="m" x="631" y="121">Common stock</text>
+<rect class="grey" x="558" y="140" width="146" height="42"/><text class="m" x="631" y="166">Retained earnings</text>
+<rect class="green" x="558" y="185" width="146" height="45"/><text class="w m" x="631" y="204">Translation part</text><text class="w m" x="631" y="222">of accumulated OCI</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 3-4. The green part closes the gap in the balance sheet</figcaption></figure>
+<p>This also gives you the easiest order of the work.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The order of the work"><table class="data"><caption>The order of the work</caption>
+<thead><tr><th class="n" scope="col">Step</th><th scope="col">Remeasurement</th><th scope="col">Translation</th></tr></thead><tbody>
+<tr><td class="n">1</td><td><strong>Balance sheet first.</strong> Every line gets its rate, only retained earnings are left out</td><td><strong>Income statement first.</strong> This gives net income in dollars</td></tr>
+<tr><td class="n">2</td><td>Retained earnings = what is missing</td><td>Retained earnings = beginning + net income − dividends</td></tr>
+<tr><td class="n">3</td><td>Now we know what net income has to be</td><td>The other lines of the balance sheet</td></tr>
+<tr><td class="n">4</td><td><strong>Plug:</strong> what is missing in the income statement is the <em>remeasurement gain or loss</em></td><td><strong>Plug:</strong> what is missing in the balance sheet is the translation part of <em>accumulated OCI</em></td></tr>
+</tbody></table></div>
+<p>The plug always comes last. You can only find it when everything else is in place. And a warning: the plug hides your mistakes. If you used a wrong rate somewhere, the balance sheet will still balance, because the plug swallows the mistake. So check the rates, not only the total.</p>
+<div class="callout quick-check" id="qc-3-10" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 10</div>
+<p class="qc-q">We <em>remeasure</em> the statements of a subsidiary. Which <strong>liability</strong> gets a historical rate?</p>
+<ul class="choices">
+  <li><b>A.</b> Wages payable</li>
+  <li><b>B.</b> Bonds payable</li>
+  <li class="correct"><b>C.</b> Unearned revenue: customers paid in advance for goods that are not delivered yet</li>
+  <li><b>D.</b> Income taxes payable</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. Unearned revenue: customers paid in advance for goods that are not delivered yet.</b> The company owes goods, not a fixed amount of money. So this liability is nonmonetary.</p>
+<ul class="why">
+  <li><b>A.</b> A fixed amount of money to pay: monetary, so it gets the current rate.</li>
+  <li><b>B.</b> Bonds are a fixed amount of money, also if it has to be paid only in many years.</li>
+  <li><b>D.</b> Taxes are paid in money. This is a monetary liability.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-3-11" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 11</div>
+<p class="qc-q">Which item gets the <strong>current rate in both methods</strong>?</p>
+<ul class="choices">
+  <li><b>A.</b> Equipment</li>
+  <li><b>B.</b> Inventory at cost</li>
+  <li class="correct"><b>C.</b> A bank loan that has to be paid back in ten years</li>
+  <li><b>D.</b> Common stock</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. A bank loan that has to be paid back in ten years.</b> A loan is a fixed amount of money. Monetary items get the current rate in a remeasurement, and in a translation all liabilities get it.</p>
+<ul class="why">
+  <li><b>A.</b> Only in a translation. In a remeasurement, equipment keeps the rate of the day when it was bought.</li>
+  <li><b>B.</b> Only in a translation. In a remeasurement, inventory at cost gets the historical rate.</li>
+  <li><b>D.</b> In neither of the two. Common stock always gets the rate of the day when it was issued.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-both">7. One Company, Both Ways<span class="vlinks"><a class="slink" href="../lectures/l09.html#18" target="_blank" rel="noopener" title="Lecture 9, slide 18: Kristi Corporation, both ways">Slides: Lecture 9</a></span></h2>
+<p>Now we take one company and do everything twice: first as a translation, then as a remeasurement. In real life, only one of the two is right, and the facts decide which one. Here we want to see what makes the difference.</p>
+<h3 class="subsection-title">7.1 The Facts<span class="vlinks"><a class="slink" href="../lectures/l09.html#19" target="_blank" rel="noopener" title="Lecture 9, slide 19: Kristi Corporation: the facts">Slides: Lecture 9</a></span></h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Ferncliff Ltd.</div>
+<p>Oakmont Brands, a U.S. company, founded <strong>Ferncliff Ltd.</strong> in England on <strong>December 31, 2027</strong>, and owns all its shares. Ferncliff keeps its books in pounds. On the first day, it issued shares for <strong>£300,000</strong>, borrowed <strong>£160,000</strong> for ten years, and bought equipment for <strong>£360,000</strong>. The other £100,000 stayed in the bank. The equipment has a life of ten years, straight-line, with no salvage value. 2028 is the first year of business. There are no dividends in 2028.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="One pound costs"><table class="data"><caption>One pound costs</caption>
+<thead><tr><th scope="col">When?</th><th class="n" scope="col">Rate</th><th scope="col">What for?</th></tr></thead><tbody>
+<tr><td>December 31, 2027</td><td class="n">$1.20</td><td>shares, equipment</td></tr>
+<tr><td>Weighted average of 2028</td><td class="n">$1.25</td><td>sales, purchases, and expenses, evenly over the year</td></tr>
+<tr><td>December 31, 2028</td><td class="n">$1.30</td><td>balance sheet date</td></tr>
+</tbody></table></div>
+<p>We assume that 1.25 is close to the rates of the days when the goods were bought: the goods that were sold, and also the goods that are still there. We also assume that the inventory needs no write-down, in pounds or in dollars, also at the other rates of the tool in Section 7.8.</p>
+</div>
+<p>The two statements in <em>pounds</em> are given in the next sections. Your work is the dollars, so cover them first. And keep the start in mind: <strong>£100,000 of cash, and a debt of £160,000</strong>. We will need it in Section 7.7.</p>
+<h3 class="subsection-title">7.2 Translation: the Income Statement First<span class="vlinks"><a class="slink" href="../lectures/l09.html#20" target="_blank" rel="noopener" title="Lecture 9, slide 20: Translation, step 1: the income statement">Slides: Lecture 9</a></span></h3>
+<p>Say that Ferncliff lives from the pound. The functional currency is the pound, and the books are in pounds. So we <strong>translate</strong>. The income statement is easy: every line gets the average rate.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Ferncliff, 2028: translation"><table class="data"><caption>Ferncliff, 2028: translation</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Pounds</th><th class="n" scope="col">Rate</th><th class="n" scope="col">Dollars</th></tr></thead><tbody>
+<tr><td>Sales</td><td class="n">640,000</td><td class="n">1.25</td><td class="n">800,000</td></tr>
+<tr><td>Cost of goods sold</td><td class="n">(420,000)</td><td class="n">1.25</td><td class="n">(525,000)</td></tr>
+<tr><td>Depreciation expense</td><td class="n">(36,000)</td><td class="n">1.25</td><td class="n">(45,000)</td></tr>
+<tr><td>Other expenses</td><td class="n">(104,000)</td><td class="n">1.25</td><td class="n">(130,000)</td></tr>
+<tr><td>Income tax expense</td><td class="n">(20,000)</td><td class="n">1.25</td><td class="n">(25,000)</td></tr>
+<tr class="tot"><td>Net income</td><td class="n">60,000</td><td class="n"></td><td class="n">75,000</td></tr>
+</tbody></table></div>
+<p>The depreciation, too? Yes. Its rate is not 1.20, the rate of the machine. In a translation, the depreciation of <em>this</em> year gets the rates of <em>this</em> year.</p>
+<p>Now retained earnings. Beginning 0, plus net income 75,000, minus dividends 0: <strong>$75,000</strong>.</p>
+<h3 class="subsection-title">7.3 Translation: the Balance Sheet and the Plug<span class="vlinks"><a class="slink" href="../lectures/l09.html#21" target="_blank" rel="noopener" title="Lecture 9, slide 21: Translation, step 2: the balance sheet">Slides: Lecture 9</a></span></h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Ferncliff, December 31, 2028: translation"><table class="data"><caption>Ferncliff, December 31, 2028: translation</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Pounds</th><th scope="col">Rate</th><th class="n" scope="col">Dollars</th></tr></thead><tbody>
+<tr><td>Cash</td><td class="n">70,000</td><td>1.30</td><td class="n">91,000</td></tr>
+<tr><td>Accounts receivable</td><td class="n">90,000</td><td>1.30</td><td class="n">117,000</td></tr>
+<tr><td>Inventory</td><td class="n">80,000</td><td>1.30</td><td class="n">104,000</td></tr>
+<tr><td>Equipment, net (360,000 − 36,000)</td><td class="n">324,000</td><td>1.30</td><td class="n">421,200</td></tr>
+<tr class="tot"><td>Total assets</td><td class="n">564,000</td><td></td><td class="n">733,200</td></tr>
+<tr><td>Accounts payable</td><td class="n">44,000</td><td>1.30</td><td class="n">57,200</td></tr>
+<tr><td>Bank loan</td><td class="n">160,000</td><td>1.30</td><td class="n">208,000</td></tr>
+<tr><td>Common stock</td><td class="n">300,000</td><td>1.20</td><td class="n">360,000</td></tr>
+<tr><td>Retained earnings</td><td class="n">60,000</td><td>Section 7.2</td><td class="n">75,000</td></tr>
+<tr class="hi"><td>Accumulated OCI</td><td class="n"></td><td>plug</td><td class="n">33,000</td></tr>
+<tr class="tot"><td>Total liabilities and equity</td><td class="n">564,000</td><td></td><td class="n">733,200</td></tr>
+</tbody></table></div>
+<p>Add up the right side before the plug: 57,200 + 208,000 + 360,000 + 75,000 = <strong>700,200</strong>. But the assets are 733,200. So 33,000 is missing. We are translating, so the gap goes to OCI: a <strong>gain of $33,000</strong>.</p>
+<p>Two names, one amount. <em>OCI</em> is what comes in during the year. <em>Accumulated OCI</em> is the balance in equity. This is Ferncliff’s first year, so both are 33,000. Next year, they will be different. (Accumulated OCI can also contain other things than translation. Ferncliff has none.)</p>
+<h3 class="subsection-title">7.4 The Next Year: a Beginning Balance and Dividends<span class="vlinks"><a class="slink" href="../lectures/l09.html#22" target="_blank" rel="noopener" title="Lecture 9, slide 22: A second year: the beginning balance and dividends">Slides: Lecture 9</a></span></h3>
+<p>Does it get harder if there are old retained earnings and dividends? Not really. Still a translation, now for <strong>2029</strong>. Again, the pounds and the rates are given, and the average of 1.32 fits the whole income statement.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Ferncliff, retained earnings, 2029"><table class="data"><caption>Ferncliff, retained earnings, 2029</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Pounds</th><th scope="col">Rate</th><th class="n" scope="col">Dollars</th></tr></thead><tbody>
+<tr><td>Beginning</td><td class="n">60,000</td><td>last year’s report</td><td class="n">75,000</td></tr>
+<tr><td>Net income of 2029</td><td class="n">80,000</td><td>1.32 (average)</td><td class="n">105,600</td></tr>
+<tr><td>Dividends</td><td class="n">(30,000)</td><td>1.35 (declaration day)</td><td class="n">(40,500)</td></tr>
+<tr class="tot"><td>Ending</td><td class="n">110,000</td><td></td><td class="n">140,100</td></tr>
+</tbody></table></div>
+<p>The beginning balance is the number that we already have. It carries over from the last report: $75,000. Do <em>not</em> compute it again with a new rate.</p>
+<p>At the end of 2029, one pound costs $1.36.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Ferncliff, December 31, 2029: translation"><table class="data"><caption>Ferncliff, December 31, 2029: translation</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Pounds</th><th scope="col">Rate</th><th class="n" scope="col">Dollars</th></tr></thead><tbody>
+<tr class="tot"><td>Total assets</td><td class="n">620,000</td><td>1.36</td><td class="n">843,200</td></tr>
+<tr><td>Liabilities</td><td class="n">210,000</td><td>1.36</td><td class="n">285,600</td></tr>
+<tr><td>Common stock</td><td class="n">300,000</td><td>1.20</td><td class="n">360,000</td></tr>
+<tr><td>Retained earnings</td><td class="n">110,000</td><td>see above</td><td class="n">140,100</td></tr>
+<tr class="hi"><td>Accumulated OCI</td><td class="n"></td><td>plug</td><td class="n">57,500</td></tr>
+<tr class="tot"><td>Total liabilities and equity</td><td class="n">620,000</td><td></td><td class="n">843,200</td></tr>
+</tbody></table></div>
+<div class="callout quick-check" id="qc-3-12" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 12</div>
+<p class="qc-q">Accumulated OCI was $33,000 at the end of 2028, and it is $57,500 at the end of 2029. What is Ferncliff’s translation adjustment in the <strong>OCI of 2029</strong>?</p>
+<ul class="choices two">
+  <li class="correct"><b>A.</b> A gain of $24,500</li>
+  <li><b>B.</b> A gain of $33,000</li>
+  <li><b>C.</b> A gain of $57,500</li>
+  <li><b>D.</b> A gain of $90,500</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. A gain of $24,500.</b> The plug in the balance sheet is a <em>balance</em>. What came in this year is the change: 57,500 − 33,000 = 24,500.</p>
+<ul class="why">
+  <li><b>B.</b> This is the adjustment of 2028. It is already in the beginning balance.</li>
+  <li><b>C.</b> This is the balance, for both years together. It was the OCI of the year only in the first year.</li>
+  <li><b>D.</b> This adds the old balance again. But the 57,500 already contains the 33,000.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">7.5 Where Does Accumulated OCI End?<span class="vlinks"><a class="slink" href="../lectures/l09.html#23" target="_blank" rel="noopener" title="Lecture 9, slide 23: Where does accumulated OCI end?">Slides: Lecture 9</a></span></h3>
+<p>So the gain of $33,000 is not in net income. Is this not strange? Think about what happened. Ferncliff sells its goods in pounds, as before. Nobody paid Oakmont a dollar more. Only the dollar <em>amount</em> of Ferncliff changed, because the pound became more expensive. So the adjustment waits in equity.</p>
+<p>How long does it wait? Until Oakmont sells Ferncliff and no longer controls it, or closes it down completely or almost completely. Then the translation adjustments of Ferncliff leave accumulated OCI and become a part of the <strong>gain or loss on the sale</strong> (or on the closing), in net income. And if Oakmont sells only a few shares and still controls Ferncliff? Then nothing of this goes to net income.</p>
+<h3 class="subsection-title">7.6 Remeasurement: the Balance Sheet First<span class="vlinks"><a class="slink" href="../lectures/l09.html#24" target="_blank" rel="noopener" title="Lecture 9, slide 24: Remeasurement, step 1: the balance sheet">Slides: Lecture 9</a></span></h3>
+<p>Now the same books, but another story. Say that Ferncliff is only the long arm of Oakmont, and its functional currency is the <strong>dollar</strong>. So we <strong>remeasure</strong> 2028. And we begin with the balance sheet.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Ferncliff, December 31, 2028: remeasurement"><table class="data"><caption>Ferncliff, December 31, 2028: remeasurement</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Pounds</th><th scope="col">Rate</th><th class="n" scope="col">Dollars</th></tr></thead><tbody>
+<tr><td>Cash</td><td class="n">70,000</td><td>1.30</td><td class="n">91,000</td></tr>
+<tr><td>Accounts receivable</td><td class="n">90,000</td><td>1.30</td><td class="n">117,000</td></tr>
+<tr><td>Inventory, at cost</td><td class="n">80,000</td><td><strong>1.25</strong></td><td class="n">100,000</td></tr>
+<tr><td>Equipment, net (360,000 − 36,000)</td><td class="n">324,000</td><td><strong>1.20</strong></td><td class="n">388,800</td></tr>
+<tr class="tot"><td>Total assets</td><td class="n">564,000</td><td></td><td class="n">696,800</td></tr>
+<tr><td>Accounts payable</td><td class="n">44,000</td><td>1.30</td><td class="n">57,200</td></tr>
+<tr><td>Bank loan</td><td class="n">160,000</td><td>1.30</td><td class="n">208,000</td></tr>
+<tr><td>Common stock</td><td class="n">300,000</td><td>1.20</td><td class="n">360,000</td></tr>
+<tr class="hi"><td>Retained earnings</td><td class="n">60,000</td><td>what is missing</td><td class="n">71,600</td></tr>
+<tr class="tot"><td>Total liabilities and equity</td><td class="n">564,000</td><td></td><td class="n">696,800</td></tr>
+</tbody></table></div>
+<p>Only two lines have a new rate: the inventory and the equipment, the things. Cash, receivables, and debts are money, so they get 1.30 as before.</p>
+<p>Retained earnings have to be 696,800 − 57,200 − 208,000 − 360,000 = <strong>$71,600</strong>. Ferncliff began with zero and paid no dividends. So the net income of 2028 has to be <strong>$71,600</strong>, too. (In a later year: net income = ending retained earnings − beginning retained earnings from last year’s report + dividends.)</p>
+<p>Then the income statement. Ask one question for every line: does it come out of a nonmonetary item at cost? If yes, it gets the historical rate of this item. If no, the average, because here everything comes evenly over the year.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Ferncliff, 2028: remeasurement"><table class="data"><caption>Ferncliff, 2028: remeasurement</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Pounds</th><th scope="col">Rate</th><th class="n" scope="col">Dollars</th></tr></thead><tbody>
+<tr><td>Sales</td><td class="n">640,000</td><td>1.25</td><td class="n">800,000</td></tr>
+<tr><td>Cost of goods sold</td><td class="n">(420,000)</td><td>1.25</td><td class="n">(525,000)</td></tr>
+<tr><td>Depreciation expense</td><td class="n">(36,000)</td><td><strong>1.20</strong></td><td class="n">(43,200)</td></tr>
+<tr><td>Other expenses</td><td class="n">(104,000)</td><td>1.25</td><td class="n">(130,000)</td></tr>
+<tr><td>Income tax expense</td><td class="n">(20,000)</td><td>1.25</td><td class="n">(25,000)</td></tr>
+<tr><td>Before the remeasurement loss</td><td class="n">60,000</td><td></td><td class="n">76,800</td></tr>
+<tr class="hi"><td>Remeasurement loss</td><td class="n"></td><td>plug</td><td class="n">(5,200)</td></tr>
+<tr class="tot"><td>Net income</td><td class="n">60,000</td><td>from the balance sheet</td><td class="n">71,600</td></tr>
+</tbody></table></div>
+<p>The $76,800 is not the final net income. It is only a first step. Net income has to be 71,600, so 5,200 is missing: a <strong>loss of $5,200</strong>. We are remeasuring, so it goes into <strong>net income</strong>.</p>
+<p>(The depreciation follows the machine: 1.20. The cost of goods sold follows the goods. Here we assumed that their rate is close to 1.25.)</p>
+<h3 class="subsection-title">7.7 Why a Gain Here and a Loss There?<span class="vlinks"><a class="slink" href="../lectures/l09.html#26" target="_blank" rel="noopener" title="Lecture 9, slide 26: A loss here, a gain there?">Slides: Lecture 9</a></span></h3>
+<p>The pound went up from 1.20 to 1.30. Once this is a gain of 33,000, and once it is a loss of 5,200. The same company, the same books, the same rates! How is this possible?</p>
+<p>Ask for each method: <em>what moves with the rate?</em></p>
+<p><strong>Translation: all assets and all debts move.</strong> Ferncliff has more assets than debts. At the start, its net assets were £300,000. When the pound goes up, this is a gain, as with a receivable.</p>
+<p><strong>Remeasurement: only money and debts move.</strong> The equipment and the goods stay at their old rates. And now look at the start of the year: £100,000 in the bank, and a debt of £160,000. Ferncliff <em>owes</em> £60,000 more than it has. When the pound goes up, this is a loss, as with a payable. You know the small table from Section 3.2.</p>
+<p>You can even compute the two numbers without a plug.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The proof"><table class="data"><caption>The proof</caption>
+<thead><tr><th scope="col"></th><th scope="col">Translation</th><th scope="col">Remeasurement</th></tr></thead><tbody>
+<tr><td>What moves at the start of the year</td><td>net assets of £300,000</td><td>net debt of £60,000</td></tr>
+<tr><td>× (1.30 − 1.20)</td><td>30,000</td><td>(6,000)</td></tr>
+<tr><td>What changed during the year, evenly</td><td>net income adds £60,000</td><td>the net debt falls by £16,000</td></tr>
+<tr><td>× (1.30 − 1.25)</td><td>3,000</td><td>800</td></tr>
+<tr class="tot"><td>Together</td><td>33,000</td><td>(5,200)</td></tr>
+</tbody></table></div>
+<p>(Where do the £16,000 come from? At the end of the year, money and receivables are 70,000 + 90,000 = £160,000, and the debts are 44,000 + 160,000 = £204,000. So the net debt is only £44,000.)</p>
+<p>This is a good way to check a plug. Before you compute, ask: which way did the rate go, and does the company have more, or does it owe more? If this stays about the same all year, and the rate moves in one direction, you already know the sign. If it changes a lot, you also have to look at <em>when</em>.</p>
+<h3 class="subsection-title">7.8 Side by Side<span class="vlinks"><a class="slink" href="../lectures/l09.html#27" target="_blank" rel="noopener" title="Lecture 9, slide 27: Side by side">Slides: Lecture 9</a></span></h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Ferncliff, 2028, in dollars"><table class="data"><caption>Ferncliff, 2028, in dollars</caption>
+<thead><tr><th scope="col"></th><th scope="col">Translation</th><th scope="col">Remeasurement</th><th scope="col">Why?</th></tr></thead><tbody>
+<tr><td>Inventory</td><td>104,000</td><td>100,000</td><td>1.30 or 1.25</td></tr>
+<tr><td>Equipment, net</td><td>421,200</td><td>388,800</td><td>1.30 or 1.20</td></tr>
+<tr class="tot"><td>Total assets</td><td>733,200</td><td>696,800</td><td></td></tr>
+<tr><td>Depreciation expense</td><td>45,000</td><td>43,200</td><td>1.25 or 1.20</td></tr>
+<tr class="tot"><td>Net income</td><td>75,000</td><td>71,600</td><td>the line above, and the plug of (5,200)</td></tr>
+<tr><td>The plug</td><td>33,000</td><td>(5,200)</td><td></td></tr>
+<tr><td>It goes to</td><td>OCI</td><td>net income</td><td></td></tr>
+</tbody></table></div>
+<p>One company has two possible net incomes. Which one is right? Only the functional currency can tell. This is why we began with it.</p>
+<div class="tryit" id="try-both">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Where does the pound go, and who owes money?</div>
+<p>Ferncliff started when one pound cost $1.20. Move the rate at the end of 2028. (The rate moves in a straight line, so the average is halfway between the two.) Then give Ferncliff more shares and a smaller loan. To keep it simple, the assets, sales, and expenses in pounds stay as they are.</p>
+<div class="ctl"><label for="bw-e">Rate on December 31, 2028</label><input type="range" id="bw-e" min="100" max="140" step="2" value="130"><output id="bw-eo" for="bw-e">$1.30</output></div>
+<div class="ctl"><label for="bw-f">Money at the start</label><select id="bw-f"><option value="160">shares £300,000, loan £160,000</option><option value="20">shares £440,000, loan £20,000</option></select></div>
+<table><thead><tr><th scope="col">2028, in dollars</th><th class="n" scope="col">Translation</th><th class="n" scope="col">Remeasurement</th></tr></thead>
+<tbody><tr><td>Total assets</td><td class="n" id="bw-a1">733,200</td><td class="n" id="bw-a2">696,800</td></tr>
+<tr><td>Net income</td><td class="n" id="bw-n1">75,000</td><td class="n" id="bw-n2">71,600</td></tr>
+<tr class="tot"><td>The plug: gain or (loss)</td><td class="n" id="bw-d1">33,000</td><td class="n" id="bw-d2">(5,200)</td></tr>
+<tr><td>It goes to</td><td class="n">OCI</td><td class="n">net income</td></tr></tbody></table>
+<p class="say" id="bw-s" aria-live="polite"></p>
+</div>
+<div class="callout quick-check" id="qc-3-13" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 13</div>
+<p class="qc-q">During the whole year, a subsidiary in Norway has 900,000 kroner of cash and receivables, 4,100,000 kroner of inventory and equipment at cost, and 2,500,000 kroner of debts, all to be paid in money. These amounts do not change. The krone <strong>falls</strong> against the dollar. What do the two methods show?</p>
+<ul class="choices">
+  <li><b>A.</b> A loss in both</li>
+  <li><b>B.</b> A gain in both</li>
+  <li class="correct"><b>C.</b> A translation loss, but a remeasurement gain</li>
+  <li><b>D.</b> A translation gain, but a remeasurement loss</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. A translation loss, but a remeasurement gain.</b> Translation: all assets less all debts, 2,500,000 kroner. The company has more than it owes, and the krone falls: a loss. Remeasurement: only money and debts, 900,000 − 2,500,000. It owes more, and the debt gets cheaper in dollars: a gain.</p>
+<ul class="why">
+  <li><b>A.</b> In a remeasurement, the inventory and the equipment do not move. What is left is a net debt.</li>
+  <li><b>B.</b> In a translation, the inventory and the equipment move, too, and they lose value in dollars.</li>
+  <li><b>D.</b> This would be the answer if the krone had gone up.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-problem">8. How to Work a Problem<span class="vlinks"><a class="slink" href="../lectures/l09.html#28" target="_blank" rel="noopener" title="Lecture 9, slide 28: Two steps, and mixed problems">Slides: Lecture 9</a></span></h2>
+<h3 class="subsection-title">8.1 Two Steps, Two Differences<span class="vlinks"><a class="slink" href="../lectures/l09.html#29" target="_blank" rel="noopener" title="Lecture 9, slide 29: First remeasure, then translate">Slides: Lecture 9</a></span></h3>
+<p>Remember Wexford’s company in Poland: books in zloty, business in euros, report in dollars. It needs both methods, one after the other. Say that the first step gives a loss, and the second one a gain. In the dollars of the report, the loss is $18,000 and the gain is $45,000.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 3-5 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 132" role="img" aria-label="Three boxes in a row. Zloty, the books; euro, the functional currency; dollar, the report. The first arrow is the remeasurement: a loss of 18,000 dollars in net income. The second arrow is the translation: a gain of 45,000 dollars in OCI.">
+<rect class="grey" x="10" y="28" width="130" height="70"/><text class="b m" x="75" y="60">Zloty</text><text class="s m" x="75" y="80">the books</text>
+<rect class="navy" x="295" y="28" width="130" height="70"/><text class="w m" x="360" y="60">Euro</text><text class="m" style="fill:#fff;font-size:12.5px" x="360" y="80">functional</text>
+<rect class="grey" x="580" y="28" width="130" height="70"/><text class="b m" x="645" y="60">Dollar</text><text class="s m" x="645" y="80">the report</text>
+<path class="lorange" d="M146 63 H278"/><path d="M291 63 L277 56 V70 Z" fill="#c9501f"/><path class="lblue" d="M431 63 H563"/><path d="M576 63 L562 56 V70 Z" fill="#1f5fa8"/>
+<text class="b m" x="217" y="50">1. remeasure</text><text class="m" x="217" y="86">loss 18,000</text><text class="s m" x="217" y="106">net income</text>
+<text class="b m" x="502" y="50">2. translate</text><text class="m" x="502" y="86">gain 45,000</text><text class="s m" x="502" y="106">OCI</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 3-5. From zloty to euros to dollars</figcaption></figure>
+<p>May we write one gain of $27,000, in net income or in OCI? No. The loss belongs to net income, and the gain belongs to OCI. (Only <em>comprehensive income</em> contains both.) <strong>Sort them, and never net them.</strong></p>
+<div class="callout quick-check" id="qc-3-14" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 14</div>
+<p class="qc-q">Larkin Toys, a U.S. company, owns all the shares of a subsidiary that keeps its books in Danish kroner and does its business in euros. In its first year, the remeasurement gives a <strong>loss of $12,400</strong>, and the translation a <strong>gain of $9,100</strong>, both in the dollars of the report. There is no other OCI, and we leave out income taxes. What is in <em>accumulated OCI</em> at the end of the year?</p>
+<ul class="choices two">
+  <li><b>A.</b> A loss of $12,400</li>
+  <li class="correct"><b>B.</b> A gain of $9,100</li>
+  <li><b>C.</b> A loss of $3,300</li>
+  <li><b>D.</b> Nothing</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. A gain of $9,100.</b> Kroner to euros is the remeasurement, so this loss goes to net income. Euros to dollars is the translation, and only this one goes to OCI. In the first year, the balance is the amount of the year.</p>
+<ul class="why">
+  <li><b>A.</b> This is the number for net income.</li>
+  <li><b>C.</b> This nets the two. But they go to two different places.</li>
+  <li><b>D.</b> It would be nothing if the functional currency were the dollar. Here it is the euro, so there is a translation.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">8.2 Ask in This Order</h3>
+<ol>
+  <li><strong>One transaction, or a whole set of statements?</strong> This decides which part of the chapter you need.</li>
+  <li><strong>Is the quote direct?</strong> If not, divide, or turn it around.</li>
+  <li>For a <em>transaction</em>: receivable or payable, up or down? Write the two signs, and multiply. The gain or loss goes to net income.</li>
+  <li>For <em>statements</em>: what is the <strong>functional currency</strong>? Draw the picture. Up is remeasurement, down is translation.</li>
+  <li>Choose the <strong>order</strong>. Remeasurement begins with the balance sheet. Translation begins with the income statement.</li>
+  <li>Choose the <strong>rate</strong> for each line. Look for the things at cost, and for what comes out of them.</li>
+  <li>Find the <strong>plug</strong>, at the very end. Remeasurement: it goes to net income. Translation: it is the balance of the translation adjustments in accumulated OCI, and only its <em>change</em> is OCI of this year.</li>
+</ol>
+<h3 class="subsection-title">8.3 The Whole Chapter in One Table</h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Which rate, and where does the difference go?"><table class="data"><caption>Which rate, and where does the difference go?</caption>
+<thead><tr><th scope="col">What do we have?</th><th scope="col">Which rate?</th><th scope="col">Where does the difference go?</th></tr></thead><tbody>
+<tr><td>A receivable or payable in a foreign currency</td><td>Spot rate of each date</td><td>Net income</td></tr>
+<tr><td>A forward contract, without special hedge accounting</td><td>Our rate against the market’s forward rate of that day for the same date, at present value. On the last day, against the spot rate</td><td>Net income</td></tr>
+<tr><td>Books that are <em>not</em> in the functional currency: <strong>remeasurement</strong></td><td>Money and debts: current. Things at cost: historical. Income statement: the rates of the days, or a fitting average. But historical for what comes out of these things</td><td>Net income</td></tr>
+<tr><td>A functional currency that is <em>not</em> the dollar: <strong>translation</strong></td><td>Assets and liabilities: current. Income statement: the rates of the days, or a fitting average. Common stock: historical</td><td>OCI</td></tr>
+</tbody></table></div>
+<h3 class="subsection-title">8.4 Nine Traps</h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Nine traps"><table class="data"><caption>Nine traps</caption>
+<thead><tr><th scope="col">The trap</th><th scope="col">The right way</th></tr></thead><tbody>
+<tr><td>1. “The quote goes up, so the dollar goes up”</td><td>The direct quote is the price of the <em>foreign</em> currency. Up means: the dollar is <strong>weaker</strong></td></tr>
+<tr><td>2. On the settlement day, the new rate is compared with the rate of the first day</td><td>Compare it with the <strong>last rate in the books</strong></td></tr>
+<tr><td>3. The goods or the machine are adjusted to the new rate</td><td>Only the <strong>receivable or payable</strong> moves</td></tr>
+<tr><td>4. A gain waits until the money comes</td><td>It belongs to the year in which the <strong>rate moves</strong></td></tr>
+<tr><td>5. The forward contract is measured with the spot rate before its last day</td><td>The contract: <strong>forward rate</strong>. The purchase or sale itself: spot rate</td></tr>
+<tr><td>6. The parent is American, so the functional currency is the dollar</td><td>Look at the business of the <strong>subsidiary</strong></td></tr>
+<tr><td>7. Common stock at the year-end rate</td><td>In both methods, it keeps its <strong>historical</strong> rate</td></tr>
+<tr><td>8. Translation: depreciation at the old rate of the machine</td><td>Rate of <strong>this year</strong>. The old rate is for the remeasurement</td></tr>
+<tr><td>9. The differences of the two methods are netted</td><td>One goes to net income, the other one to OCI. <strong>Sort them</strong></td></tr>
+</tbody></table></div>
+<p>Now three mixed questions. Before you take your calculator, go through the questions of Section 8.2.</p>
+<div class="callout quick-check" id="qc-3-15" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 15</div>
+<p class="qc-q">A subsidiary in Japan does its business in yen. Its year: sales <strong>90,000,000</strong> yen, cost of goods sold <strong>54,000,000</strong>, operating expenses <strong>16,000,000</strong>. The tax rate is <strong>30%</strong>. All of it comes evenly over the year. The average rate is <strong>125 yen = $1</strong>, the year-end rate <strong>130 yen = $1</strong>. What is its net income in dollars?</p>
+<ul class="choices two">
+  <li><b>A.</b> $107,692</li>
+  <li class="correct"><b>B.</b> $112,000</li>
+  <li><b>C.</b> $160,000</li>
+  <li><b>D.</b> $1,750,000,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $112,000.</b> Before taxes: 90,000,000 − 54,000,000 − 16,000,000 = 20,000,000. After taxes: × 70% = 14,000,000 yen. The quote is <em>indirect</em>, so divide: 14,000,000 ÷ 125 = 112,000. Every line has the same rate, so one division at the end is enough.</p>
+<ul class="why">
+  <li><b>A.</b> This uses the year-end rate. It is for the balance sheet.</li>
+  <li><b>C.</b> This forgets the income taxes: 20,000,000 ÷ 125.</li>
+  <li><b>D.</b> This multiplies by an indirect quote. A quick look helps: 125 yen are one dollar, so the dollars must be the smaller number.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-3-16" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 16</div>
+<p class="qc-example">The functional currency of a subsidiary in Brazil is the <strong>U.S. dollar</strong>. Its books are in reais. At year-end, three of its accounts have these values in dollars. <em>Accounts receivable</em>: <strong>$120,000</strong> at the current rate, <strong>$110,000</strong> at historical rates. <em>Inventory, at cost</em>: <strong>$75,000</strong> and <strong>$80,000</strong>. <em>Patent</em>: <strong>$60,000</strong> and <strong>$66,000</strong>.</p>
+<p class="qc-q">What is the total of the three accounts in the consolidated balance sheet?</p>
+<ul class="choices two">
+  <li><b>A.</b> $255,000</li>
+  <li><b>B.</b> $256,000</li>
+  <li><b>C.</b> $260,000</li>
+  <li class="correct"><b>D.</b> $266,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. $266,000.</b> The books are not in the functional currency, so we remeasure. The receivable is money: 120,000. The inventory and the patent are things at cost: 80,000 + 66,000.</p>
+<ul class="why">
+  <li><b>A.</b> This takes the current rate for all three. It would be right for a translation, if the real were the functional currency.</li>
+  <li><b>B.</b> This takes the historical rate for all three. But the receivable is a fixed amount of money.</li>
+  <li><b>C.</b> This takes the current rate for the patent, too. A patent is nonmonetary.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-3-17" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 17</div>
+<p class="qc-q">Meridian Foods, a U.S. company, has three numbers this year: a <strong>loss of $5,000</strong> on a payable in euros, a <strong>remeasurement gain of $8,000</strong> from its sales office in Mexico, and a <strong>translation loss of $20,000</strong> from its subsidiary in Canada. We leave out income taxes. What is the total effect on Meridian’s <em>net income</em>?</p>
+<ul class="choices two">
+  <li><b>A.</b> A loss of $17,000</li>
+  <li class="correct"><b>B.</b> A gain of $3,000</li>
+  <li><b>C.</b> A gain of $8,000</li>
+  <li><b>D.</b> A loss of $5,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. A gain of $3,000.</b> The transaction loss and the remeasurement gain go to net income: −5,000 + 8,000. The translation loss goes to OCI.</p>
+<ul class="why">
+  <li><b>A.</b> This puts all three together. But the translation loss does not go through net income.</li>
+  <li><b>C.</b> This forgets the payable. A transaction gain or loss goes to net income, too.</li>
+  <li><b>D.</b> This forgets the sales office. The difference of a remeasurement goes to net income.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-practice">9. Practice Problems in the Lecture Slides</h2>
+<p>The slides of Lectures 8 and 9 contain more practice questions, and these problems with full solutions:</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Problems"><table class="data"><caption>Problems</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Problem</th></tr></thead><tbody>
+<tr><td>A purchase with all entries and the account</td><td><a href="../lectures/l08.html#16" target="_blank" rel="noopener" title="Lecture 8, slide 16: Equipment for 500,000 FC: the facts">Equipment for 500,000 FC (Lecture 8)</a></td></tr>
+<tr><td>What is a forward contract worth?</td><td><a href="../lectures/l08.html#23" target="_blank" rel="noopener" title="Lecture 8, slide 23: What is a forward contract worth?">Usco (Lecture 8)</a></td></tr>
+<tr><td>One euro with a hedge</td><td><a href="../lectures/l08.html#26" target="_blank" rel="noopener" title="Lecture 8, slide 26: One euro: two exchange rates">Spain Co. (Lecture 8)</a></td></tr>
+<tr><td>A hedge with real numbers</td><td><a href="../lectures/l08.html#33" target="_blank" rel="noopener" title="Lecture 8, slide 33: Pumped Up Company: a hedge with real numbers">Pumped Up Company (Lecture 8)</a></td></tr>
+<tr><td>An export with a hedge</td><td><a href="../lectures/l08.html#35" target="_blank" rel="noopener" title="Lecture 8, slide 35: Practice — Alman Company sells to Sweden">Alman Company (Lecture 8)</a></td></tr>
+<tr><td>One company, both ways</td><td><a href="../lectures/l09.html#19" target="_blank" rel="noopener" title="Lecture 9, slide 19: Kristi Corporation: the facts">Kristi Corporation (Lecture 9)</a></td></tr>
+<tr><td>Two differences in one year</td><td><a href="../lectures/l09.html#30" target="_blank" rel="noopener" title="Lecture 9, slide 30: Practice — Park Co. and Schnell">Park Co. and Schnell (Lecture 9)</a></td></tr>
+<tr><td>Which column of rates?</td><td><a href="../lectures/l09.html#33" target="_blank" rel="noopener" title="Lecture 9, slide 33: Practice — Rowan, Inc.: which column?">Rowan, Inc. (Lecture 9)</a></td></tr>
+</tbody></table></div>
+<div class="chapter-summary">
+<h2>Chapter Summary</h2>
+<ul>
+<li>The <strong>direct quote</strong> is the price of one foreign unit in our own currency. If it goes up, our own currency is weaker.</li>
+<li><strong>Receivable or payable in a foreign currency:</strong> adjust it to the spot rate on every balance sheet date and on the settlement day. Quote up: gain on a receivable, loss on a payable. Quote down: the other way around. The gain or loss goes to net income of the year in which the rate moves.</li>
+<li>The goods, the equipment, and the sale keep the rate of the first day.</li>
+<li>A <strong>forward contract</strong> has to be carried out. An <strong>option</strong> is a right, and it costs a premium. Both are shown at fair value. Without special hedge accounting, the changes go to net income.</li>
+<li>A <strong>hedge</strong> is there to make a possible loss small. The payable or receivable from the purchase or sale follows the spot rate, the contract with the broker the market’s forward rate. If a forward contract has the same amount and the same date, we know on the first day what is left over for both together: the foreign amount times the difference between our forward rate and the spot rate of that day. It is a loss if we buy above the spot rate, or sell below it.</li>
+<li>The <strong>functional currency</strong> comes first. It follows from the facts of the subsidiary. Into the functional currency: <strong>remeasurement</strong>, net income. Out of it, into the dollar: <strong>translation</strong>, OCI.</li>
+<li><strong>Remeasurement:</strong> monetary items at the current rate, nonmonetary items at cost at the historical rate, also in the income statement. Balance sheet first.</li>
+<li><strong>Translation:</strong> all assets and liabilities at the current rate, the income statement at the rates of the days or a fitting average. Income statement first.</li>
+<li>In both methods, common stock and additional paid-in capital have historical rates, and dividends the rate of the declaration day.</li>
+<li>The <strong>plug</strong> comes last. In a remeasurement, it is a gain or loss in net income. In a translation, it is the balance of the translation adjustments in accumulated OCI, and its change is the translation part of this year’s OCI. The differences of the two methods are never netted.</li>
+<li>When the parent sells the foreign company and loses control, the translation adjustments of this company leave accumulated OCI and become a part of the gain or loss on the sale.</li>
+</ul>
+</div>
+
+<div class="glossary">
+<h2>Key Terms</h2>
+<dl>
+<dt>Current rate</dt><dd>The exchange rate on the balance sheet date.</dd>
+<dt>Derivative</dt><dd>A contract whose value comes from something else, for example from an exchange rate.</dd>
+<dt>Direct quote</dt><dd>The price of one unit of a foreign currency in our own currency.</dd>
+<dt>Foreign currency transaction</dt><dd>A purchase, a sale, or another transaction in a currency that is not the company’s functional currency.</dd>
+<dt>Forward contract</dt><dd>An agreement to exchange a fixed amount of a currency on a fixed future date at a rate that is fixed today. Both sides have to do it.</dd>
+<dt>Functional currency</dt><dd>The currency of the economic environment in which a company mainly operates. Normally the currency in which it earns and spends its cash.</dd>
+<dt>Hedge</dt><dd>A second position that moves in the opposite direction, so that gains and losses offset each other, completely or in part.</dd>
+<dt>Highly inflationary economy</dt><dd>An economy in which prices went up by about 100% or more over the last three years together. If a subsidiary does its business in such a currency, its statements are remeasured as if the reporting currency were its functional currency.</dd>
+<dt>Historical rate</dt><dd>The exchange rate of the day when an item came in, for example when equipment was bought or shares were issued.</dd>
+<dt>Indirect quote</dt><dd>The price of one unit of our own currency in a foreign currency. The reciprocal of the direct quote.</dd>
+<dt>Monetary item</dt><dd>Money, or an amount of money to receive or to pay that is fixed or can be determined, whatever happens to prices.</dd>
+<dt>Nonmonetary item</dt><dd>Everything else, for example inventory, equipment, patents, shares, and unearned revenue for goods or services.</dd>
+<dt>Option</dt><dd>The right, but not the duty, to buy (call) or to sell (put) a fixed amount at a fixed rate, on or until a fixed date. The buyer pays a premium.</dd>
+<dt>Recording currency</dt><dd>The currency in which a company keeps its books.</dd>
+<dt>Remeasurement (temporal method)</dt><dd>Turning books that are kept in another currency into the functional currency. The difference goes to net income.</dd>
+<dt>Reporting currency</dt><dd>The currency of the consolidated statements.</dd>
+<dt>Spot rate</dt><dd>The exchange rate for an exchange of currencies now.</dd>
+<dt>Transaction gain or loss</dt><dd>The gain or loss on a receivable, a payable, or cash in a foreign currency when the exchange rate changes. It normally goes to net income.</dd>
+<dt>Translation (current rate method)</dt><dd>Turning statements in the functional currency into the reporting currency. The difference, the translation adjustment, goes to other comprehensive income.</dd>
+</dl>
+</div>
+<script>
+(function () {
+  'use strict';
+  function $(id) { return document.getElementById(id); }
+  function put(id, text) { $(id).textContent = text; }
+  function n0(x) { return Math.abs(Math.round(x)).toLocaleString('en-US'); }
+  function gl(x) { return x < 0 ? '(' + n0(x) + ')' : n0(x); }
+  function c2(c) { return (Math.abs(c) / 100).toFixed(2); }
+  function gc(c) { return c < 0 ? '(' + c2(c) + ')' : c2(c); }
+  function word(x) { return x > 0 ? 'a gain of ' + n0(x) : x < 0 ? 'a loss of ' + n0(x) : 'no gain and no loss'; }
+  function on(ids, f) { ids.forEach(function (id) { $(id).addEventListener('input', f); $(id).addEventListener('change', f); }); f(); }
+  function say(id, head, text) {
+    var box = $(id), s = document.createElement('strong');
+    s.textContent = head; box.textContent = '';
+    box.appendChild(s); box.appendChild(document.createTextNode(' ' + text));
+  }
+
+  /* 1. three dates: 100,000 pounds at 1.30; rates in cents */
+  on(['td-k', 'td-y', 'td-s'], function () {
+    var k = +$('td-k').value, y = +$('td-y').value, s = +$('td-s').value;
+    var g1 = k * (y - 130) * 1000, g2 = k * (s - y) * 1000, pay = k < 0, item = pay ? 'payable' : 'receivable';
+    put('td-yo', '$' + c2(y)); put('td-so', '$' + c2(s)); put('td-h', pay ? 'Payable' : 'Receivable');
+    put('td-r1', c2(y)); put('td-r2', c2(s)); put('td-v1', n0(y * 1000)); put('td-v2', n0(s * 1000));
+    put('td-g1', gl(g1)); put('td-g2', gl(g2)); put('td-g', gl(g1 + g2));
+    function why(d) { return d === 0 ? 'The quote does not move.' : 'The quote goes ' + (d > 0 ? 'up (+)' : 'down (−)') + ', and we have a ' + item + (pay ? ' (−).' : ' (+).'); }
+    say('td-t', '2028: ' + word(g1) + '.', why(y - 130) + ' 2029: ' + word(g2) + '. ' + why(s - y) + ' Check: ' +
+      (pay ? 'paid ' : 'received ') + n0(s * 1000) + ', recorded 130,000. Together: ' + word(g1 + g2) + '.');
+  });
+
+  /* 2. one euro: nothing, a forward contract at 1.60, or a call option at 1.60 for 0.05; in cents */
+  on(['hd-s'], function () {
+    var s = +$('hd-s').value, o = Math.min(s, 160);
+    put('hd-so', '$' + c2(s)); put('hd-p0', c2(s)); put('hd-p2', c2(o));
+    put('hd-t0', c2(s)); put('hd-t2', c2(o + 5)); put('hd-g0', gc(150 - s)); put('hd-g2', gc(145 - o));
+    if (s > 160) say('hd-t', 'The forward contract saved ' + c2(s - 160) + '.', 'Without it, we would have paid ' + c2(s) + '. We also use the option. It costs 0.05 more than the forward contract: its premium.');
+    else if (s < 160) say('hd-t', 'It would have been cheaper to do nothing, by ' + c2(160 - s) + '.', 'But on November 1, nobody knew this. With the forward contract, we still pay 1.60. We do not use the option: we buy the euro at ' + c2(s) + ', and only the premium of 0.05 is gone.');
+    else say('hd-t', 'Nothing or the forward contract: the same 1.60.', 'For the option, it does not matter if we use it. The premium of 0.05 is gone in any case.');
+  });
+
+  /* 3. pick the rate */
+  var full = { C: 'the current rate', H: 'the historical rate', A: 'the average rate' };
+  var items = [
+    ['Cash', 'C', 'C', 'Money is monetary.', 'All assets get the current rate.'],
+    ['Accounts receivable', 'C', 'C', 'A fixed amount of money to receive: monetary.', 'All assets get the current rate.'],
+    ['Inventory, at cost', 'H', 'C', 'A thing at cost: the rate of the days when the goods were bought.', 'All assets get the current rate.'],
+    ['Prepaid insurance', 'H', 'C', 'We will receive a service, not money: nonmonetary.', 'All assets get the current rate.'],
+    ['Equipment', 'H', 'C', 'A thing at cost: the rate of the day when it was bought.', 'All assets get the current rate.'],
+    ['Patent', 'H', 'C', 'A right at cost: nonmonetary.', 'All assets get the current rate.'],
+    ['Shares of another company, at today’s market price', 'C', 'C', 'Nonmonetary, but the amount is the price of today. So it gets the rate of today.', 'All assets get the current rate.'],
+    ['Loan to a customer, to be paid back in ten years', 'C', 'C', 'The amount is fixed, so it is monetary. It does not matter that we have to wait.', 'All assets get the current rate.'],
+    ['Accounts payable', 'C', 'C', 'A fixed amount of money to pay: monetary.', 'All liabilities get the current rate.'],
+    ['Bonds payable', 'C', 'C', 'A fixed amount of money to pay: monetary.', 'All liabilities get the current rate.'],
+    ['Unearned revenue for goods', 'H', 'C', 'We owe goods, not money: the rate of the day when the customer paid.', 'All liabilities get the current rate.'],
+    ['Common stock', 'H', 'H', 'The rate of the day when the shares were issued.', 'The same in both methods: the rate of the day when the shares were issued.'],
+    ['Dividends', 'H', 'H', 'The rate of the day when they were declared.', 'The same in both methods: the rate of the day when they were declared.'],
+    ['Sales on account', 'A', 'A', 'They come evenly over the year and do not come out of a nonmonetary item.', 'They come evenly over the year, so the average is close to the rates of the single days.'],
+    ['Wages expense', 'A', 'A', 'It comes evenly over the year and does not come out of a nonmonetary item.', 'It comes evenly over the year, so the average is close to the rates of the single days.'],
+    ['Depreciation expense', 'H', 'A', 'It comes out of the equipment, so it gets the rate of the equipment.', 'It gets the rates of this year, and not the old rate of the equipment.'],
+    ['Cost of goods sold', 'H', 'A', 'It comes out of the inventory, so it gets the rates of the days when the goods were bought. If they were bought evenly over the year, the average can be close to these rates.', 'It gets the rates of the days when the goods were sold. Here the average is close to them.']
+  ];
+  items.forEach(function (r, i) { var o = document.createElement('option'); o.value = String(i); o.textContent = r[0]; $('pr-i').appendChild(o); });
+  on(['pr-i', 'pr-m', 'pr-a'], function () {
+    var r = items[+$('pr-i').value], m = +$('pr-m').value, a = $('pr-a').value;
+    if (!a) put('pr-s', 'Choose an answer.');
+    else if (a === r[m]) say('pr-s', 'Correct: ' + full[a] + '.', r[m + 2]);
+    else say('pr-s', 'Not ' + full[a] + '.', 'Correct is: ' + full[r[m]] + '. ' + r[m + 2]);
+  });
+  ['pr-i', 'pr-m'].forEach(function (id) { $(id).addEventListener('change', function () { $('pr-a').value = ''; put('pr-s', 'Choose an answer.'); }); });
+
+  /* 4. Ferncliff both ways; rates in cents, pounds in hundreds so that every product is a whole number of dollars */
+  on(['bw-e', 'bw-f'], function () {
+    var e = +$('bw-e').value, loan = +$('bw-f').value * 10, shares = 4600 - loan, a = (120 + e) / 2, start = 1000 - loan;
+    var t = shares * (e - 120) + 600 * (e - a), r = start * (e - 120) + 160 * (e - a), before = 960 * a - 360 * 120;
+    put('bw-eo', '$' + c2(e));
+    put('bw-a1', n0(5640 * e)); put('bw-a2', n0(1600 * e + 800 * a + 3240 * 120));
+    put('bw-n1', n0(600 * a)); put('bw-n2', n0(before + r)); put('bw-d1', gl(t)); put('bw-d2', gl(r));
+    if (e === 120) { say('bw-s', 'The pound did not move.', 'All rates are 1.20, so nothing is missing, and there is no plug.'); return; }
+    say('bw-s', 'The pound went ' + (e > 120 ? 'up' : 'down') + ' to ' + c2(e) + '.', 'Translation: all assets and all debts move, and Ferncliff has more assets than debts: ' + word(t) +
+      '. Remeasurement: only money and debts move. At the start, Ferncliff ' + (start < 0 ? 'owed £' + n0(start * 100) + ' more than it had in the bank' : 'had £' + n0(start * 100) + ' more in the bank than it owed') + ': ' + word(r) + '.');
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>

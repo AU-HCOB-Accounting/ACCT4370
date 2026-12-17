@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 1 – Statement of Cash Flows</title>
+<link rel="stylesheet" href="shared.css">
+<script src="nav.js" defer></script>
+<script src="quiz.js" defer></script>
+</head>
+<body class="has-sidebar">
+<div class="chapter-container">
+
+<header class="chapter-header">
+<div class="chapter-label">Chapter 1</div>
+<h1 class="chapter-title">Statement of Cash Flows</h1>
+<p class="chapter-subtitle">The Company Made a Profit. So Where Is the Cash?</p>
+</header>
+
+<div class="learning-objectives">
+<h2>Learning Objectives</h2>
+<ol>
+<li>Explain why we need a statement of cash flows next to the income statement and the balance sheet.</li>
+<li>Decide what counts as cash and cash equivalents.</li>
+<li>Sort a transaction: operating, investing, financing, or none of them.</li>
+<li>Go from net income to the cash flow from operating activities with the indirect method.</li>
+<li>Find the same amount with the direct method, with one entry for each cash line.</li>
+<li>Find the numbers that nobody gives you: depreciation, capital expenditures, dividends paid.</li>
+<li>Build a whole statement from two balance sheets and an income statement, and check it.</li>
+</ol>
+</div>
+
+<h2 class="section-title" id="sec-why">1. Why Do We Need a Fourth Statement?<span class="vlinks"><a class="slink" href="../lectures/l01.html#4" target="_blank" rel="noopener" title="Lecture 1, slide 4: Profit without cash, cash without profit">Slides: Lecture 1</a></span></h2>
+<p>A company reports a net income of $250,000. On Friday, it has to pay its employees, and there is not enough money in the bank. Can this happen? Yes, it can.</p>
+<p>The income statement uses <strong>accrual accounting</strong>. It records revenue when the revenue is earned, and an expense when the expense is incurred. It does not ask if any cash has moved. So net income can tell one story, and the bank account another one. Look at two companies.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Varden Catering and Ostler Bus Lines</div>
+<p>Both companies had sales of $600,000 this year. Both began the year with $260,000 in cash.</p>
+<p>Varden sells on credit. Its customers have paid only $150,000 so far. Varden paid all its expenses of $350,000 in cash.</p>
+<p>Ostler collected all its sales in cash, and it paid expenses of $480,000 in cash. It also recorded depreciation of $210,000 on buses that it bought some years ago.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="One year, two stories"><table class="data"><caption>One year, two stories</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Varden: net income</th><th class="n" scope="col">Varden: cash</th><th class="n" scope="col">Ostler: net income</th><th class="n" scope="col">Ostler: cash</th></tr></thead><tbody>
+<tr><td>Sales</td><td class="n">600,000</td><td class="n">150,000</td><td class="n">600,000</td><td class="n">600,000</td></tr>
+<tr><td>Expenses paid in cash</td><td class="n">(350,000)</td><td class="n">(350,000)</td><td class="n">(480,000)</td><td class="n">(480,000)</td></tr>
+<tr><td>Depreciation</td><td class="n">0</td><td class="n">0</td><td class="n">(210,000)</td><td class="n">0</td></tr>
+<tr class="tot"><td>Result</td><td class="n">250,000</td><td class="n">(200,000)</td><td class="n">(90,000)</td><td class="n">120,000</td></tr>
+</tbody></table></div>
+</div>
+<p>Varden has a profit on paper. But its customers still owe $450,000, and only $60,000 is left in the bank. The next payroll is $90,000. How will Varden pay it?</p>
+<p>Ostler reports a loss, and it has more cash than before. How so? Does depreciation use any cash? No. The cash went out when Ostler bought the buses. Since then, the book value of the buses goes down every year, and the bank account does not notice.</p>
+<p>So the income statement does not give us the full picture. We need a fourth statement, the <strong>statement of cash flows</strong>.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Statement of cash flows</strong> – The financial statement that reports the cash receipts and cash payments of a company during a period, sorted into operating, investing, and financing activities.</p>
+</div>
+<p>Remember its <strong>primary purpose</strong>: to report cash receipts and cash payments. It is useful for more than that. It helps investors and lenders to judge if the company can create cash in the future, pay its debts and dividends, or will need money from outside. But these are <em>secondary</em> purposes. If you have to choose one primary purpose, choose the receipts and payments.</p>
+<p>A business that presents a balance sheet and an income statement has to present this statement, too, and for every period for which it shows an income statement. There are only a few exceptions, for example some employee benefit plans and investment funds.</p>
+<div class="callout quick-check" id="qc-1-01" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 1</div>
+<p class="qc-q">A company reports a net income of $80,000 for the year, but its cash went <em>down</em>. Which fact can explain this?</p>
+<ul class="choices">
+  <li><b>A.</b> It recorded a large depreciation expense.</li>
+  <li><b>B.</b> It borrowed money from its bank.</li>
+  <li class="correct"><b>C.</b> It sold much more on credit than it collected from its customers.</li>
+  <li><b>D.</b> Customers paid in advance for next year.</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. It sold much more on credit than it collected from its customers.</b> The sales on credit are in net income already. The cash has not arrived yet.</p>
+<ul class="why">
+  <li><b>A.</b> Depreciation makes net income smaller, but it uses no cash. This explains the opposite case: little profit and more cash.</li>
+  <li><b>B.</b> A bank loan brings cash in. Cash would go up.</li>
+  <li><b>D.</b> Money in advance also brings cash in, before any revenue is earned.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-bridge">2. What the Statement Explains<span class="vlinks"><a class="slink" href="../lectures/l01.html#8" target="_blank" rel="noopener" title="Lecture 1, slide 8: From beginning cash to ending cash">Slides: Lecture 1</a></span></h2>
+<h3 class="subsection-title">2.1 From Beginning Cash to Ending Cash</h3>
+<p>The whole statement explains one number: the <strong>change in cash</strong>. We write a change with the Greek letter Δ (<em>delta</em>). In this book, delta always means the same thing.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Delta</div>
+<p class="eq"><strong>Δ = Ending balance − Beginning balance</strong></p>
+</div>
+<p>Where does the change in cash come from? From three kinds of activities, and sometimes from exchange rates.</p>
+<p class="eq"><strong>Δ Cash = Operating + Investing + Financing + Effect of exchange rates</strong></p>
+<p class="eq"><strong>Beginning cash + Δ Cash = Ending cash</strong></p>
+<p>People write <strong>CFO</strong>, <strong>CFI</strong>, and <strong>CFF</strong> for the cash flows from operating, investing, and financing activities. Each one is a <em>net</em> amount: receipts less payments. So the order is O, I, F, F: operating, investing, financing, and one more F for foreign currency. <em>“Oh, if I could only remember!”</em> It is a silly sentence, but sometimes a silly sentence works.</p>
+<p>Here is the company that we will follow through this chapter. <strong>Merrow Outfitters</strong> sells tents, boots, and backpacks. All its amounts are in thousands of dollars.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 1-1 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 236" role="img" aria-label="Waterfall chart. Beginning cash 655. Operating activities add 930. Investing activities take away 790. Financing activities add 325. Exchange rates 0. Ending cash 1,120.">
+<path class="ax" d="M20 196 H704"/>
+<rect class="navy" x="30" y="130" width="90" height="66"/><text class="b m" x="75" y="122">655</text><text class="s m" x="75" y="216">Beginning</text>
+<rect class="blue" x="144" y="37" width="90" height="93"/><text class="b m" x="189" y="29">+930</text><text class="s m" x="189" y="216">Operating</text>
+<rect class="orange" x="258" y="37" width="90" height="79"/><text class="b m" x="303" y="29">−790</text><text class="s m" x="303" y="216">Investing</text>
+<rect class="green" x="372" y="84" width="90" height="32"/><text class="b m" x="417" y="76">+325</text><text class="s m" x="417" y="216">Financing</text>
+<path class="ax" d="M486 84 H576"/><text class="b m" x="531" y="76">0</text><text class="s m" x="531" y="216">Exchange rates</text>
+<rect class="navy" x="600" y="84" width="90" height="112"/><text class="b m" x="645" y="76">1,120</text><text class="s m" x="645" y="216">Ending</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 1-1. Merrow Outfitters in 2028, in thousands of dollars: from beginning cash to ending cash</figcaption></figure>
+<p>There are two roads to the same number. From the activities: 930 − 790 + 325 = <strong>465</strong>. From the two balance sheets: 1,120 − 655 = <strong>465</strong>. If the two do not agree, something is missing, or it has a wrong amount or a wrong sign.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>Can cash change although no cash moves? Say that a U.S. company holds 40,000 euros all year. At the beginning, one euro is worth $1.08, so the company reports $43,200. At the end, one euro is worth $1.15, and the same euros are $46,000. The $2,800 is not a receipt from anybody. It gets a line of its own below the three sections: <em>effect of exchange rate changes on cash</em>. Chapter 3 comes back to exchange rates.</p>
+</div>
+<h3 class="subsection-title">2.2 The Balance Sheet Is the Map<span class="vlinks"><a class="slink" href="../lectures/l01.html#10" target="_blank" rel="noopener" title="Lecture 1, slide 10: The balance sheet is the map">Slides: Lecture 1</a></span></h3>
+<p>Picture the balance sheet in your mind. Each part of it belongs to one kind of activity.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 1-2 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 262" role="img" aria-label="A balance sheet. Left side: cash, which we want to explain; current assets, operating; noncurrent assets, investing. Right side: current liabilities, operating; noncurrent liabilities, financing; contributed capital, financing; retained earnings, operating for net income and financing for dividends.">
+<rect class="navy" x="128" y="12" width="226" height="36"/><text class="w m" x="241" y="35">Cash: what we explain</text>
+<rect class="blue" x="128" y="50" width="226" height="80"/><text class="w m" x="241" y="86">Other current assets</text><text class="m" style="fill:#fff;font-size:12.5px" x="241" y="106">receivables, inventory</text>
+<rect class="orange" x="128" y="132" width="226" height="112"/><text class="b m" x="241" y="184">Noncurrent assets</text><text class="m" style="font-size:12.5px" x="241" y="204">land, equipment, investments</text>
+<rect class="blue" x="366" y="12" width="226" height="60"/><text class="w m" x="479" y="38">Current liabilities</text><text class="m" style="fill:#fff;font-size:12.5px" x="479" y="58">accounts payable, taxes payable</text>
+<rect class="green" x="366" y="74" width="226" height="54"/><text class="b m" x="479" y="98">Noncurrent liabilities</text><text class="m" style="font-size:12.5px" x="479" y="117">bonds payable</text>
+<rect class="green" x="366" y="130" width="226" height="54"/><text class="b m" x="479" y="154">Contributed capital</text><text class="m" style="font-size:12.5px" x="479" y="173">common stock, APIC</text>
+<rect class="grey" x="366" y="186" width="226" height="58"/><text class="b m" x="479" y="210">Retained earnings</text><text class="m" style="font-size:12.5px" x="479" y="230">+ net income − dividends</text>
+<text class="b e" x="118" y="95">Operating</text><text class="b e" x="118" y="193">Investing</text>
+<text class="b" x="602" y="47">Operating</text><text class="b" x="602" y="106">Financing</text><text class="b" x="602" y="162">Financing</text>
+<text class="b" x="602" y="208">Net income: O</text><text class="b" x="602" y="230">Dividends: F</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 1-2. The balance sheet and the three activities</figcaption></figure>
+<ul>
+  <li><strong>Current assets and current liabilities</strong> go with <em>operating</em> activities. They are the daily business: receivables from customers, inventory, payables to suppliers.</li>
+  <li><strong>Noncurrent assets</strong> go with <em>investing</em> activities. Land, buildings, equipment, and long-term investments are what the company invests in.</li>
+  <li><strong>Noncurrent liabilities and contributed capital</strong> (common stock and APIC, the additional paid-in capital) go with <em>financing</em> activities. Think about what they do. Why does a company issue bonds? To get cash. Why does it issue stock? To get cash. In both cases it raises capital. The bondholders are creditors, the stockholders are owners, but both <em>finance</em> the company.</li>
+  <li><strong>Retained earnings</strong> collect the net income of all years, less the dividends. The net income comes mostly from operating activities. The dividends go back to the owners, so they are financing.</li>
+</ul>
+<h3 class="subsection-title">2.3 Where the Map Is Wrong<span class="vlinks"><a class="slink" href="../lectures/l01.html#12" target="_blank" rel="noopener" title="Lecture 1, slide 12: The map is only a first guess">Slides: Lecture 1</a></span></h3>
+<p>This picture is the big picture. If you go a little deeper, some items do not follow it. You have to remember them.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Four exceptions"><table class="data"><caption>Four exceptions</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">The map says</th><th scope="col">Correct</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><td>Short-term <strong>bank loan</strong>, also cash drawn on a line of credit</td><td>Operating (current)</td><td><strong>Financing</strong></td><td>The company borrows money. Its purpose counts, not how soon it must be paid back</td></tr>
+<tr><td><strong>Current portion</strong> of long-term debt</td><td>Operating (current)</td><td><strong>Financing</strong></td><td>It is the same loan. It must only be paid back sooner now</td></tr>
+<tr><td><strong>Dividends payable</strong></td><td>Operating (current)</td><td><strong>Financing</strong></td><td>The owners get this money</td></tr>
+<tr><td>A <strong>six-month bond</strong> of another company, bought to hold it</td><td>Operating (current)</td><td><strong>Investing</strong></td><td>We invest in somebody else, even if it is only for six months</td></tr>
+</tbody></table></div>
+<p>Now turn the last one around. What if the company buys a security only to sell it again in a few days with a profit? We call it an investment, but here trading is a part of the daily business. So this is <strong>operating</strong>.</p>
+<p>A note payable to a <em>supplier</em> for inventory is a different case. The company did not borrow cash, it bought goods. Paying this note is operating, even if the note is long-term.</p>
+<div class="callout quick-check" id="qc-1-02" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 2</div>
+<p class="qc-q">Which pair is correct?</p>
+<ul class="choices">
+  <li class="correct"><b>A.</b> Issuing common stock for cash: financing</li>
+  <li><b>B.</b> Buying a delivery truck for cash: financing</li>
+  <li><b>C.</b> Drawing cash on a line of credit at the bank: operating</li>
+  <li><b>D.</b> Buying inventory for cash: investing</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. Issuing common stock for cash: financing.</b> Common stock is contributed capital. The money comes from the owners.</p>
+<ul class="why">
+  <li><b>B.</b> A truck is a noncurrent asset. The company invests in it.</li>
+  <li><b>C.</b> Drawing on a line of credit means borrowing from a bank. This is financing, even if the loan must be paid back soon.</li>
+  <li><b>D.</b> Inventory is a current asset, a part of the daily business: operating.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-cash">3. What Counts as Cash?<span class="vlinks"><a class="slink" href="../lectures/l01.html#14" target="_blank" rel="noopener" title="Lecture 1, slide 14: Cash and cash equivalents">Slides: Lecture 1</a></span></h2>
+<p>So far we have said “cash.” In fact, the statement explains the total of cash and cash equivalents. This includes the amounts that are <em>restricted</em>.</p>
+<h3 class="subsection-title">3.1 Cash Equivalents and the Three-Month Rule<span class="vlinks"><a class="slink" href="../lectures/l01.html#15" target="_blank" rel="noopener" title="Lecture 1, slide 15: The three months start on the day of the purchase">Slides: Lecture 1</a></span></h3>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Cash equivalent</strong> – A short-term, highly liquid investment that can be turned quickly into a <em>known amount</em> of cash, and that is so near its maturity that a change in interest rates hardly matters. In general, this means a maturity of <strong>three months or less on the day the company bought it</strong>.</p>
+</div>
+<p>The best-known example is a three-month U.S. Treasury bill. Commercial paper and money market funds can be cash equivalents, too.</p>
+<p>What about shares of a big company? You can sell them any time, right? Yes, but do you know today how much you will get for them? No. They have no maturity date and no known amount. Ordinary shares are never cash equivalents. And a receivable that a customer will pay next week? It is a claim against a customer, not an investment. So it is not a cash equivalent, either.</p>
+<p>Now be careful with the three months. When does the clock start? On the day of the <strong>purchase</strong>. Not today, and not on the balance sheet date.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 1-3 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 206" role="img" aria-label="Three bars beginning at a line for the day of the purchase. A three-month bill: cash equivalent. A four-month bill: not a cash equivalent, also not after one month. A two-year note that somebody else held for 21 months and that the company bought three months before its maturity: cash equivalent.">
+<path class="ref" d="M330 20 V172"/><text class="b m" x="330" y="194">day of the purchase</text>
+<text class="b" x="12" y="44">Three-month bill</text><rect class="green" x="332" y="26" width="165" height="28"/><text class="b m" x="414" y="45">3 months</text><text class="b" x="586" y="45">Yes</text>
+<text class="b" x="12" y="96">Four-month bill</text><rect class="orange" x="332" y="78" width="220" height="28"/><text class="b m" x="442" y="97">4 months</text><text class="b" x="586" y="97">No</text>
+<text class="b" x="12" y="142">Two-year note,</text><text class="b" x="12" y="160">bought near its end</text><rect class="grey" x="180" y="130" width="148" height="28"/><text class="s m" x="254" y="149">21 months before</text><rect class="green" x="332" y="130" width="165" height="28"/><text class="b m" x="414" y="149">3 months left</text><text class="b" x="586" y="149">Yes</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 1-3. Three months or less, counted from the day of the purchase</figcaption></figure>
+<p>Say that the company bought the four-month bill, and one month has passed. Now only three months are left. Does the bill become a cash equivalent? No, it does not. It had four months on the day of the purchase.</p>
+<p>Not every company treats every such investment as a cash equivalent. The company chooses a <strong>policy</strong> and discloses it. In this chapter, all companies treat the investments that pass the test as cash equivalents.</p>
+<h3 class="subsection-title">3.2 Buying a Cash Equivalent Is Not Reported<span class="vlinks"><a class="slink" href="../lectures/l01.html#16" target="_blank" rel="noopener" title="Lecture 1, slide 16: Buying a cash equivalent is not reported">Slides: Lecture 1</a></span></h3>
+<p>A company pays $35,000 for a three-month Treasury bill. Is this an investing activity? Look at the entry.</p>
+<table class="je"><caption>Buying a three-month Treasury bill</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Treasury Bills <small>(a cash equivalent)</small></td><td class="n">35,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">35,000</td></tr>
+</tbody></table>
+<p>Cash on the credit side, and cash equivalents on the debit side. It is just a change of names. The total of cash and cash equivalents has not moved. So this purchase appears <strong>nowhere</strong> on the statement: not in operating, not in investing, not in financing.</p>
+<h3 class="subsection-title">3.3 Restricted Cash<span class="vlinks"><a class="slink" href="../lectures/l01.html#18" target="_blank" rel="noopener" title="Lecture 1, slide 18: Restricted cash is in the total, too">Slides: Lecture 1</a></span></h3>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Restricted cash</strong> – Cash that the company holds for a special purpose and cannot use freely, for example because of an agreement with a lender.</p>
+</div>
+<p>Restricted cash is <em>inside</em> the total that the statement explains, and so are restricted cash equivalents. Say that the year-end balance sheet shows cash of $900,000, cash equivalents of $60,000, and restricted cash of $140,000, maybe on three different lines. Then the statement of cash flows ends with <strong>$1,100,000</strong>. For each balance sheet that it shows, the company also explains how the lines add up to the total, on the statement or in the notes. And it explains the restriction.</p>
+<p>What follows from this? If the company moves money from its free account into a restricted account, the total does not change. So this is not a cash flow, either.</p>
+<h3 class="subsection-title">3.4 Two Banks<span class="vlinks"><a class="slink" href="../lectures/l01.html#20" target="_blank" rel="noopener" title="Lecture 1, slide 20: What we learn from the two banks">Slides: Lecture 1</a></span></h3>
+<p>One more question about cash. What if an account is below zero?</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Two accounts at each of two banks</div>
+<p>At Harbor Bank, a company has one account with $900 and another one that is overdrawn by $250. At Summit Bank, it has one account with $100 and another one that is overdrawn by $400. At each bank, an agreement links the two accounts. Before the end of the year, the bank moves money from the first account to the overdrawn one.</p>
+</div>
+<p>Together, there is $1,000 in the accounts and $650 of overdrafts. Can the company simply report cash of $350? No. Harbor’s agreement does not cover the overdraft at Summit. The company can net only <strong>within the same bank</strong>.</p>
+<ul>
+  <li>Harbor Bank: it moves $250, and 900 − 250 = <strong>$650</strong> is left. This is cash.</li>
+  <li>Summit Bank: it moves the $100, and this is not enough: 100 − 400 = −$300. There is no negative cash. The company owes this money to the bank: a <strong>current liability of $300</strong>. It is a loan from the bank, so its change is financing.</li>
+</ul>
+<p>Harbor Bank owes money to the company, and the company owes money to Summit Bank. These are two different parties. And be careful even within one bank. Here the agreement did the work. Without one, an overdraft is normally a liability of its own, even if there is money in another account at the same bank.</p>
+<div class="callout quick-check" id="qc-1-03" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 3</div>
+<p class="qc-example">During December, a company bought two investments, both for cash: a Treasury bill for $30,000 with three months to maturity, and a Treasury note for $45,000 with six months to maturity. It did not buy the note to sell it again soon.</p>
+<p class="qc-q">What does the statement of cash flows show for these two purchases?</p>
+<ul class="choices">
+  <li><b>A.</b> Nothing</li>
+  <li><b>B.</b> An investing outflow of $30,000</li>
+  <li class="correct"><b>C.</b> An investing outflow of $45,000</li>
+  <li><b>D.</b> An investing outflow of $75,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. An investing outflow of $45,000.</b> The three-month bill is a cash equivalent, so its purchase is not reported. The six-month note is an investment: investing.</p>
+<ul class="why">
+  <li><b>A.</b> This treats the six-month note as a cash equivalent, too. It had more than three months on the day of the purchase.</li>
+  <li><b>B.</b> This is the wrong one of the two. The bill is still “cash,” in another form.</li>
+  <li><b>D.</b> The credit to Cash is 75,000. But only 45,000 of it left the total of cash and cash equivalents.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-sort">4. Sort First<span class="vlinks"><a class="slink" href="../lectures/l01.html#21" target="_blank" rel="noopener" title="Lecture 1, slide 21: Sorting, section by section">Slides: Lecture 1</a></span></h2>
+<p>Many questions in this chapter need no arithmetic at all. They only ask: operating, investing, or financing? If you can sort, you already have a big part of the answer.</p>
+<h3 class="subsection-title">4.1 Operating Activities, and the Four Interest and Dividend Cases<span class="vlinks"><a class="slink" href="../lectures/l01.html#23" target="_blank" rel="noopener" title="Lecture 1, slide 23: Interest and dividends: four cases">Slides: Lecture 1</a></span></h3>
+<p><strong>Operating activities</strong> are the cash flows behind net income: cash from customers, and payments to suppliers, to employees, for other operating expenses, for interest, and for taxes. It is also the leftover section. If a cash flow is clearly not investing and not financing, it is operating.</p>
+<p>Now four cases that you have to know. Only one of them is financing. Which one?</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Interest and dividends under U.S. GAAP"><table class="data"><caption>Interest and dividends under U.S. GAAP</caption>
+<thead><tr><th scope="col">Cash flow</th><th scope="col">Where does it come from?</th><th scope="col">In net income?</th><th scope="col">Section</th></tr></thead><tbody>
+<tr><td>Interest <strong>received</strong></td><td>An investment or a loan to others</td><td>Yes, interest revenue</td><td><strong>Operating</strong></td></tr>
+<tr><td>Interest <strong>paid</strong> (not capitalized)</td><td>A debt</td><td>Yes, interest expense</td><td><strong>Operating</strong></td></tr>
+<tr><td>Ordinary dividends <strong>received</strong></td><td>Shares of another company</td><td>Usually yes, dividend revenue</td><td><strong>Operating</strong></td></tr>
+<tr class="hi"><td>Dividends <strong>paid</strong></td><td>Our own shares</td><td><strong>No</strong></td><td><strong>Financing</strong></td></tr>
+</tbody></table></div>
+<p>This looks a little strange. The interest that we receive comes from an investment. Should it not be investing? The interest that we pay comes from a debt. Should it not be financing? If you follow the source, yes. But U.S. GAAP does not follow the source here. Interest and dividends from others are normally a part of net income, and this helps you to remember the rule: they are operating. (Ordinary dividends received are operating even under the equity method, which keeps them out of net income. See Section 5.5.)</p>
+<p>Dividends <em>paid</em> are different. Are they an expense? No. A dividend is a direct reduction of retained earnings. It never goes through the income statement. It goes to the owners, so it is <strong>financing</strong>.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>The international rules now follow the source (IFRS 18). For most companies, with years that begin in 2027 or later, interest and dividends received are investing, and interest and dividends paid are financing. In this chapter, we stay with U.S. GAAP.</p>
+</div>
+<p>Three details. Interest that becomes a part of the cost of a building (<em>capitalized interest</em>) is investing. The money from a property insurance follows the loss: for burned inventory it is operating, for a burned building it is investing. And if a customer pays for ordinary goods or services with bitcoin, and the company turns it into cash within hours or a few days, this cash is operating.</p>
+<h3 class="subsection-title">4.2 Investing Activities<span class="vlinks"><a class="slink" href="../lectures/l01.html#24" target="_blank" rel="noopener" title="Lecture 1, slide 24: Investing activities">Slides: Lecture 1</a></span></h3>
+<p><strong>Investing activities</strong> are about long-term assets, investments in others, and loans to others.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Investing"><table class="data"><caption>Investing</caption>
+<thead><tr><th scope="col">Cash comes in</th><th scope="col">Cash goes out</th></tr></thead><tbody>
+<tr><td>Selling land, buildings, equipment, patents</td><td>Buying land, buildings, equipment, patents</td></tr>
+<tr><td>Selling shares and bonds of <strong>other</strong> companies</td><td>Buying shares and bonds of <strong>other</strong> companies</td></tr>
+<tr><td>Collecting the <strong>principal</strong> of a loan that we made</td><td>Lending money to others</td></tr>
+</tbody></table></div>
+<p>Inventory is not investing, no matter how much the company buys. And when somebody pays back a loan that we made, only the <em>principal</em> is investing. The interest is operating.</p>
+<p>For securities of other companies, ask two questions. Is it a cash equivalent? Then buying it is not reported. If not: why did the company buy it? If it was bought to be sold again soon, its cash is operating. All the others are investing: available-for-sale and held-to-maturity bonds, and shares that the company wants to keep. (Trading, available-for-sale, and held-to-maturity are classes for <em>bonds</em> and other debt securities. Shares do not have them.)</p>
+<h3 class="subsection-title">4.3 Financing Activities<span class="vlinks"><a class="slink" href="../lectures/l01.html#25" target="_blank" rel="noopener" title="Lecture 1, slide 25: Financing activities">Slides: Lecture 1</a></span></h3>
+<p><strong>Financing activities</strong> are about the owners and the lenders.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Financing"><table class="data"><caption>Financing</caption>
+<thead><tr><th scope="col"></th><th scope="col">Cash comes in</th><th scope="col">Cash goes out</th></tr></thead><tbody>
+<tr><td><strong>Owners</strong></td><td>Issuing our own shares; selling treasury stock</td><td>Buying back our own shares; paying cash dividends</td></tr>
+<tr><td><strong>Lenders</strong></td><td>Issuing bonds; borrowing from a bank, short-term or long-term</td><td>Paying back the principal; costs of paying back a debt early</td></tr>
+</tbody></table></div>
+<p><em>Our own or somebody else’s?</em> This question solves many problems. Our own shares and bonds are financing. The shares and bonds of other companies are usually investing.</p>
+<p>And look inside the payment. One check to the bank often contains two things. The <strong>principal</strong> is financing. The <strong>interest</strong> is operating, unless it is capitalized. The payments on a finance lease are split in the same way.</p>
+<div class="callout quick-check" id="qc-1-04" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 4</div>
+<p class="qc-example">A company pays its bank $26,500: $25,000 of principal and $1,500 of interest expense. It also collects $8,400 on a loan that it made to another company: $8,000 of principal and $400 of interest. There are no other cash flows.</p>
+<p class="qc-q">What does the statement show?</p>
+<ul class="choices">
+  <li><b>A.</b> Operating 0; investing 8,400; financing (26,500)</li>
+  <li><b>B.</b> Operating (1,500); investing 8,400; financing (25,000)</li>
+  <li><b>C.</b> Operating 400; investing 8,000; financing (26,500)</li>
+  <li class="correct"><b>D.</b> Operating (1,100); investing 8,000; financing (25,000)</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. Operating (1,100); investing 8,000; financing (25,000).</b> Both interest amounts are operating: 400 − 1,500 = (1,100). The principal that we collect is investing. The principal that we pay back is financing.</p>
+<ul class="why">
+  <li><b>A.</b> This leaves all the interest with its principal.</li>
+  <li><b>B.</b> This leaves the interest received in investing.</li>
+  <li><b>C.</b> This leaves the interest paid in financing.</li>
+</ul></div>
+</div>
+<p>Did you see it? All four answers add up to (18,100). The total cannot tell you if the sections are right.</p>
+<h3 class="subsection-title">4.4 Important, but No Cash<span class="vlinks"><a class="slink" href="../lectures/l01.html#30" target="_blank" rel="noopener" title="Lecture 1, slide 30: Investing and financing without cash">Slides: Lecture 1</a></span></h3>
+<p>A company buys land and signs a note payable to the seller. Or it buys equipment and pays with its own shares. Or its bondholders convert their bonds into common stock. These are big investing or financing transactions, and there is no cash in them at all.</p>
+<p>Do they go into the statement? Not into the three sections, never. But they must be <strong>disclosed</strong>: in a separate schedule with the statement, or in the notes. Why does it matter? Because they change what the company owns and owes, and so they change its cash in the future. The note has to be paid one day.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Noncash investing and financing activities</strong> – Important investing and financing transactions without cash. They are disclosed, but they never stand in the three sections.</p>
+</div>
+<p>One thing must <em>never</em> be reported: <strong>cash flow per share</strong>. Readers could take it for another measure of performance, next to earnings per share.</p>
+<p>What if a transaction is part cash, part noncash? Split it. Say that a company settles a note payable of $80,000. It pays $55,000 in cash and gives the lender shares worth $25,000.</p>
+<table class="je"><caption>Settling a note with cash and shares</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Notes Payable</td><td class="n">80,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">55,000</td></tr>
+<tr class="cr"><td>Common Stock and Additional Paid-in Capital</td><td class="n"></td><td class="n">25,000</td></tr>
+</tbody></table>
+<p>The $55,000 is a financing outflow. The $25,000 is disclosed. And if the problem gives you a <em>par value</em> for the shares? The par value only splits the amount between common stock and additional paid-in capital. What counts here is the fair value of the shares.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Fenn Bakery buys an oven on credit</div>
+<p>On April 1, Fenn buys an oven for <strong>$24,000</strong>. It pays <strong>$4,000</strong> down and signs a note to the seller for <strong>$20,000</strong>. From August 1 on, it pays back $2,000 of principal on the first day of every month. (We leave out the interest, which is operating.)</p>
+</div>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 1-4 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 176" role="img" aria-label="A time line of the year. April 1: 4,000 in cash, an investing outflow. April 1: a note for 20,000, disclosed as noncash. August to December: five payments of 2,000 of principal, a financing outflow of 10,000.">
+<path class="ax" d="M20 112 H700"/><text class="s" x="20" y="132">January 1</text><text class="s e" x="700" y="132">December 31</text>
+<rect class="orange" x="60" y="22" width="130" height="32"/><text class="b m" x="125" y="43">4,000 in cash</text><path class="hair" d="M190 54 V112"/>
+<rect class="grey" x="200" y="22" width="130" height="32"/><text class="b m" x="265" y="43">note for 20,000</text><path class="hair" d="M200 54 V112"/>
+<text class="s m" x="195" y="132">April 1</text>
+<rect class="green" x="416" y="80" width="284" height="32"/><text class="b m" x="558" y="101">5 payments of 2,000</text><text class="s m" x="530" y="132">August to December</text>
+<text class="b m p" x="112" y="160">Investing: 4,000</text><text class="b m p" x="280" y="160">Disclosed: 20,000</text><text class="b m p" x="558" y="160">Financing: 10,000</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 1-4. What Fenn reports this year</figcaption></figure>
+<p>Only the down payment of $4,000 is investing. The note is noncash, so it is disclosed. And the five payments? They look like payments for the oven. But Fenn has the oven already. It borrowed the money from the seller, and now it pays back a <em>debt</em>: 5 × 2,000 = <strong>$10,000</strong>, financing.</p>
+<div class="callout quick-check" id="qc-1-05" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 5</div>
+<p class="qc-example">A company buys a building for $900,000. It pays $200,000 in cash and issues 20,000 of its own shares to the seller. The shares have a par value of $5 and a fair value of $35 each.</p>
+<p class="qc-q">What does the company report?</p>
+<ul class="choices">
+  <li><b>A.</b> Investing outflow of $900,000 and financing inflow of $700,000</li>
+  <li class="correct"><b>B.</b> Investing outflow of $200,000; noncash activity of $700,000 disclosed</li>
+  <li><b>C.</b> Investing outflow of $200,000; noncash activity of $100,000 disclosed</li>
+  <li><b>D.</b> Investing outflow of $200,000 and financing inflow of $700,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. Investing outflow of $200,000; noncash activity of $700,000 disclosed.</b> Only 200,000 left the bank account. The shares are worth 20,000 × 35 = 700,000, and they are disclosed.</p>
+<ul class="why">
+  <li><b>A.</b> This treats the shares as if they had been sold for cash. No cash came in, and only 200,000 went out.</li>
+  <li><b>C.</b> This uses the par value, 20,000 × 5. The par value does not say what the shares are worth.</li>
+  <li><b>D.</b> The first half is right. But the shares brought no cash, so there is no financing inflow.</li>
+</ul></div>
+</div>
+<div class="tryit" id="try-sort">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Say the section before you look</div>
+<p>Choose a transaction, then choose your answer. U.S. GAAP.</p>
+<div class="ctl"><label for="so-i">Transaction</label><select id="so-i"></select></div>
+<div class="ctl"><label for="so-a">Your answer</label><select id="so-a"><option value="">Choose</option><option value="O">Operating</option><option value="I">Investing</option><option value="F">Financing</option><option value="D">In no section, but disclosed</option><option value="N">No cash flow to report, and no disclosure as noncash</option></select></div>
+<p class="say" id="so-s" aria-live="polite">Choose an answer.</p>
+</div>
+
+<h2 class="section-title" id="sec-indirect">5. The Indirect Method: Start with Net Income<span class="vlinks"><a class="slink" href="../lectures/l02.html#6" target="_blank" rel="noopener" title="Lecture 2, slide 6: The equation">Slides: Lecture 2</a></span></h2>
+<h3 class="subsection-title">5.1 Two Methods, One Section</h3>
+<p>For investing and financing activities, there is only one way to report: receipts and payments. Only for <strong>operating activities</strong> do we have two methods.</p>
+<ul>
+  <li>The <strong>indirect method</strong> starts with net income and corrects it until only operating cash is left. Most companies use it.</li>
+  <li>The <strong>direct method</strong> lists the cash receipts and the cash payments themselves. The FASB, which writes the rules, prefers it.</li>
+</ul>
+<p>Both give the same total. Why do most companies not do what the FASB prefers? Section 6 gives the answer. We begin with the indirect method.</p>
+<p>Why do we start with net income? Because nearly every operating event of the year is already in it: the sales, the wages, the rent, the interest, the taxes. But net income does not see the <em>cash</em>. So two things can be wrong with an item. It can be in net income, although no operating cash moved this year. Or operating cash moved this year, and net income does not show it.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 1-5 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 214" role="img" aria-label="Two overlapping boxes. Left box: in net income this year. Right box: operating cash this year. Only left: a sale not collected yet, depreciation, a gain on equipment; take them out. In both: wages of this year, paid this year; nothing to do. Only right: a customer pays last year’s sale, a customer pays in advance; put them in.">
+<rect x="14" y="34" width="456" height="130" style="fill:#1f5fa8;fill-opacity:.14;stroke:#1f5fa8;stroke-width:2"/>
+<rect x="250" y="34" width="456" height="130" style="fill:#2a9d74;fill-opacity:.16;stroke:#2a9d74;stroke-width:2"/>
+<text class="b m" x="132" y="24">In net income</text><text class="b m" x="588" y="24">Operating cash moved</text>
+<text class="s m" x="132" y="76">a sale not collected yet</text><text class="s m" x="132" y="102">depreciation expense</text><text class="s m" x="132" y="128">a gain on selling equipment</text>
+<text class="s m" x="360" y="76">a cash sale</text><text class="s m" x="360" y="102">wages of this year,</text><text class="s m" x="360" y="120">paid this year</text>
+<text class="s m" x="588" y="76">a customer pays</text><text class="s m" x="588" y="94">a sale of last year</text><text class="s m" x="588" y="122">a customer pays in advance</text>
+<text class="b m p" x="132" y="194">Take it out</text><text class="b m p" x="360" y="194">Nothing to do</text><text class="b m p" x="588" y="194">Put it in</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 1-5. What has to be corrected</figcaption></figure>
+<p>So ask two questions about every item: <strong>Is it in net income? Did operating cash move this year?</strong> If both answers are yes, with the same amount, leave it alone. If only the first answer is yes, take the item out. If only the second answer is yes, put it in.</p>
+<h3 class="subsection-title">5.2 The Equation<span class="vlinks"><a class="slink" href="../lectures/l02.html#5" target="_blank" rel="noopener" title="Lecture 2, slide 5: Two questions for every item">Slides: Lecture 2</a></span></h3>
+<p>Here is the whole indirect method in one table. Go through it from the top to the bottom, always in this order.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="From net income to the cash flow from operating activities"><table class="data"><caption>From net income to the cash flow from operating activities</caption>
+<thead><tr><th scope="col"></th><th scope="col">Line</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><td></td><td><strong>Net income</strong></td><td>The starting point</td></tr>
+<tr><td>+</td><td><strong>Depreciation</strong>, depletion, amortization of patents</td><td>Expenses without cash. Always look for them first</td></tr>
+<tr><td>− / +</td><td><strong>Gains / losses</strong> from investing or financing</td><td>The cash of the sale belongs to another section</td></tr>
+<tr><td>− / +</td><td><strong>Other differences</strong> between net income and operating cash</td><td>Equity method, bond discount or premium</td></tr>
+<tr><td>−</td><td><strong>Δ operating assets</strong></td><td>More receivables: less cash</td></tr>
+<tr><td>+</td><td><strong>Δ operating liabilities</strong></td><td>More payables: more cash kept</td></tr>
+<tr class="tot"><td>=</td><td><strong>Cash flow from operating activities</strong></td><td></td></tr>
+</tbody></table></div>
+<p>Some people memorize CLAD: <strong>C</strong>urrent assets and liabilities, <strong>L</strong>osses and gains, <strong>A</strong>mortization, <strong>D</strong>epreciation. You can do that. But it is better to understand each line. Then you never have to guess the sign. And count each difference only once.</p>
+<h3 class="subsection-title">5.3 Depreciation<span class="vlinks"><a class="slink" href="../lectures/l02.html#16" target="_blank" rel="noopener" title="Lecture 2, slide 16: Find the depreciation yourself">Slides: Lecture 2</a></span></h3>
+<p>Depreciation is an expense, so net income is smaller because of it. Did any cash go out? No. So we take the expense out of net income, and this means: we <strong>add it back</strong>. Amortization of a patent, depletion of a mine, and an impairment of goodwill work in the same way.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>Does depreciation <em>bring</em> cash into the company? No. We add it only because it was subtracted before. If depreciation goes up by 10, income before tax goes down by 10, and the customers do not pay one dollar more.</p>
+</div>
+<p>This would be easy, if the problem always gave you the depreciation expense. Often it does not. Then you have to find it.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Find the depreciation expense</div>
+<p>Accumulated depreciation was $260,000 at the beginning of the year and is $310,000 at the end. During the year, the company sold a machine with accumulated depreciation of $35,000. Nothing else happened to the account.</p>
+</div>
+<p>What makes accumulated depreciation go down? When an asset is sold, its accumulated depreciation leaves the books with it: a debit. And what makes it go up? Only one entry: debit Depreciation Expense, credit Accumulated Depreciation. Draw the T-account, and write down what you know.</p>
+<div class="tacct" role="group" aria-label="T-account: Accumulated Depreciation"><div class="tname">Accumulated Depreciation</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>machine sold</span><span>35,000</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>beginning</span><span>260,000</span></div><div class="trow"><span>depreciation expense</span><span>?</span></div><div class="trow bal"><span>ending</span><span>310,000</span></div></div></div></div>
+<p>260,000 − 35,000 + <strong>?</strong> = 310,000. The missing number, the <strong>plug</strong>, is <strong>$85,000</strong>. This is the depreciation expense.</p>
+<p>Look at the trap. The account went up by only $50,000. The change in the account is <em>not</em> the expense if something was sold. The expense is 50,000 + 35,000.</p>
+<p>What if the beginning and the ending balance were exactly the same? Is the expense zero? No. If 35,000 left the account with the machine, 35,000 must have come in again. This is the depreciation expense. You do not even need the balances. You only need the changes.</p>
+<h3 class="subsection-title">5.4 Gains and Losses<span class="vlinks"><a class="slink" href="../lectures/l02.html#17" target="_blank" rel="noopener" title="Lecture 2, slide 17: A gain: operating takes it out, investing shows the cash">Slides: Lecture 2</a></span></h3>
+<p>A company sells a machine for <strong>$22,000</strong> in cash. It had a cost of $60,000 and accumulated depreciation of $45,000. What is the book value, also called the <em>carrying amount</em>? Cost minus accumulated depreciation: $15,000. So the company has a gain of $7,000.</p>
+<table class="je"><caption>Selling a machine at a gain</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Cash</td><td class="n">22,000</td><td class="n"></td></tr>
+<tr class="dr"><td>Accumulated Depreciation</td><td class="n">45,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Equipment</td><td class="n"></td><td class="n">60,000</td></tr>
+<tr class="cr"><td>Gain on Sale of Equipment</td><td class="n"></td><td class="n">7,000</td></tr>
+</tbody></table>
+<p>The gain is already in net income. But what kind of activity is it to sell a machine, a noncurrent asset? Investing. So the whole $22,000 stands in the <em>investing</em> section. If we leave the gain in net income, we count $7,000 twice. We have to carve it out: <strong>subtract the gain</strong> in operating.</p>
+<p>What if the same machine is sold for only $11,000? Then there is a loss of $4,000 in net income, and we <strong>add the loss back</strong>. Investing shows the $11,000 that came in.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Gain or loss</div>
+<p class="eq"><strong>Cash received − Book value = Gain (or loss, if it is negative)</strong></p>
+<p class="eq"><strong>Cash received = Book value + Gain, or Book value − Loss</strong></p>
+</div>
+<p>Both lines need one condition: the buyer pays the whole price in cash. You need the second line often. Many problems give you the gain, and you have to find the cash.</p>
+<p>The same thinking works for debt. If a company pays back its bonds early and has a loss, the cash is financing. So the loss is added back in operating.</p>
+<p>Now a trap. Do we subtract <strong>every</strong> gain? No! Say that a company bought shares to sell them again in a few days, and it sold them with a gain. The cash from this sale is <em>operating</em>. So the gain is in the right section already. Leave it in net income, and correct only for the change in the securities account. Before you take out a gain, ask: where does the cash of the sale go?</p>
+<div class="tryit" id="try-sale">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: One sale, two sections</div>
+<p>The machine has a cost of $60,000 and accumulated depreciation of $45,000. It is sold for cash. Move the price. We leave out income taxes.</p>
+<div class="ctl"><label for="sa-p">Price</label><input type="range" id="sa-p" min="5000" max="30000" step="1000" value="22000"><output id="sa-o" for="sa-p">$22,000</output></div>
+<table><thead><tr><th scope="col">Where</th><th class="n" scope="col">Amount</th></tr></thead>
+<tbody><tr><td>In net income: gain (loss)</td><td class="n" id="sa-n">7,000</td></tr>
+<tr><td>Operating: the correction</td><td class="n" id="sa-c">(7,000)</td></tr>
+<tr><td>Investing: cash received</td><td class="n" id="sa-i">22,000</td></tr>
+<tr class="tot"><td>Total effect on cash</td><td class="n" id="sa-t">22,000</td></tr></tbody></table>
+<p class="say" id="sa-s" aria-live="polite">A gain of 7,000: 22,000 is more than the book value of 15,000. Subtract the gain in operating. Investing shows the whole 22,000.</p>
+</div>
+<div class="callout quick-check" id="qc-1-06" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 6</div>
+<p class="qc-example">A company uses the indirect method. It sold equipment with a cost of $90,000 and accumulated depreciation of $52,000 for $45,000 in cash.</p>
+<p class="qc-q">How is this reported?</p>
+<ul class="choices">
+  <li class="correct"><b>A.</b> Operating: subtract $7,000. Investing: inflow of $45,000</li>
+  <li><b>B.</b> Operating: add $7,000. Investing: inflow of $45,000</li>
+  <li><b>C.</b> Operating: subtract $7,000. Investing: inflow of $38,000</li>
+  <li><b>D.</b> Operating: no correction. Investing: inflow of $7,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. Operating: subtract $7,000. Investing: inflow of $45,000.</b> Book value: 90,000 − 52,000 = 38,000. Gain: 45,000 − 38,000 = 7,000. It comes out of operating, and investing shows the whole cash.</p>
+<ul class="why">
+  <li><b>B.</b> This treats the gain as a loss.</li>
+  <li><b>C.</b> This shows the book value in investing. The cash that came in is 45,000.</li>
+  <li><b>D.</b> This shows the gain in investing. The gain is not the cash, and it is still inside net income.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-1-07" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 7</div>
+<p class="qc-example">Accumulated depreciation went from $210,000 to $230,000. During the year, equipment with a cost of $75,000 and a book value of $20,000 was sold at a loss of $6,000. Nothing else changed the account.</p>
+<p class="qc-q">What is the total correction of net income for the depreciation <em>and</em> the loss?</p>
+<ul class="choices two">
+  <li><b>A.</b> $26,000</li>
+  <li><b>B.</b> $46,000</li>
+  <li><b>C.</b> $69,000</li>
+  <li class="correct"><b>D.</b> $81,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. $81,000.</b> The sale took 75,000 − 20,000 = 55,000 out of the account. 210,000 − 55,000 + ? = 230,000, so the depreciation is 75,000. Add the loss: 75,000 + 6,000 = 81,000.</p>
+<ul class="why">
+  <li><b>A.</b> This uses the change of the account, 20,000, as the depreciation expense.</li>
+  <li><b>B.</b> This takes the book value of 20,000 out of the account. What leaves it is the accumulated depreciation, 55,000.</li>
+  <li><b>C.</b> The depreciation is right, but the loss was subtracted. A loss made net income smaller, so add it back.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">5.5 Noncash Revenue and Expense<span class="vlinks"><a class="slink" href="../lectures/l02.html#23" target="_blank" rel="noopener" title="Lecture 2, slide 23: Learn one case, and derive the other three">Slides: Lecture 2</a></span></h3>
+<h4 class="topic-title">A Bond Discount</h4>
+<p>Say that our company has issued bonds at a discount. At the interest payment, it records an interest expense of $540, but it pays only $500 in cash. The other $40 is the amortization of the discount. Break the entry into two parts.</p>
+<table class="je"><caption>One interest entry in two parts</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The first part: an expense with cash</td></tr>
+<tr class="dr"><td>Interest Expense</td><td class="n">500</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">500</td></tr>
+<tr class="why"><td colspan="3">The second part: an expense without cash</td></tr>
+<tr class="dr"><td>Interest Expense</td><td class="n">40</td><td class="n"></td></tr>
+<tr class="cr"><td>Discount on Bonds Payable</td><td class="n"></td><td class="n">40</td></tr>
+</tbody></table>
+<p>Net income has already subtracted 540. How much cash went out? Only 500. So what do you do with the 40? You <strong>add it back</strong>. It is a noncash expense. (The interest itself is operating, so the 500 stays where it is.)</p>
+<p>There are three more cases: a premium, and the two cases for an <em>investor</em> who bought the bonds. Do not memorize all four. That would only confuse you. Remember this one example, and derive the others from it.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Amortization of a discount or premium: how to correct net income"><table class="data"><caption>Amortization of a discount or premium: how to correct net income</caption>
+<thead><tr><th scope="col"></th><th scope="col">Discount</th><th scope="col">Premium</th></tr></thead><tbody>
+<tr><td>We <strong>issued</strong> the bonds (bonds payable)</td><td><strong>Add</strong></td><td>Subtract</td></tr>
+<tr><td>We <strong>bought</strong> the bonds (investment)</td><td>Subtract</td><td>Add</td></tr>
+</tbody></table></div>
+<p>Change one word, and the sign changes. Change both, and it changes back. (The table looks only at the amortization. Interest that is not paid yet is in another account, interest payable or interest receivable.)</p>
+<h4 class="topic-title">The Equity Method<span class="vlinks"><a class="slink" href="../lectures/l02.html#24" target="_blank" rel="noopener" title="Lecture 2, slide 24: The equity method: take out the income, put in the dividend">Slides: Lecture 2</a></span></h4>
+<p>Our company owns 30% of the voting shares of Brisk Ferry Co. This is not enough to control it. But with 20% or more, we normally presume <em>significant influence</em>, unless the facts show otherwise. With significant influence and no control, our company uses the <strong>equity method</strong>. This year, Brisk Ferry earned $80,000 and paid cash dividends of $20,000.</p>
+<table class="je"><caption>Our entries for Brisk Ferry</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">Our share of its income: 30% × 80,000</td></tr>
+<tr class="dr"><td>Investment in Brisk Ferry</td><td class="n">24,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Equity in Earnings of Brisk Ferry</td><td class="n"></td><td class="n">24,000</td></tr>
+<tr class="why"><td colspan="3">Our share of its dividends: 30% × 20,000</td></tr>
+<tr class="dr"><td>Cash</td><td class="n">6,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Investment in Brisk Ferry</td><td class="n"></td><td class="n">6,000</td></tr>
+</tbody></table>
+<p>Ask the two questions for each entry. The <strong>24,000</strong> is in net income, but nobody sent us any cash. It is income only on paper. Take it out: subtract 24,000.</p>
+<p>Now the <strong>6,000</strong>. We received this cash. But is it in net income? Look at the credit side. Under the equity method, a dividend is not revenue. It reduces the investment account. So net income does not show it, and receiving a dividend is still an operating activity. Put it in: add 6,000.</p>
+<p>One condition. This dividend is a return <strong>on</strong> the investment: we get a part of the profit. A return <strong>of</strong> the investment, where we get our own money back, is investing. (Under the equity method, the company looks at all earnings and dividends since it bought the shares, or at the nature of the payment.) In this chapter, every ordinary dividend is a return on the investment.</p>
+<p>Together: −24,000 + 6,000 = <strong>−$18,000</strong>. This is the part of our share that Brisk Ferry did not pay out. If you only subtract the 24,000, you forget real cash.</p>
+<div class="callout quick-check" id="qc-1-08" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 8</div>
+<p class="qc-example">A company owns 40% of Dale Quarry and uses the equity method. Dale Quarry had net income of $150,000 and paid ordinary cash dividends of $45,000. The company also amortized $3,000 of the <em>discount</em> on its own bonds payable.</p>
+<p class="qc-q">What is the total correction of net income for these items?</p>
+<ul class="choices two">
+  <li><b>A.</b> $(75,000)</li>
+  <li><b>B.</b> $(57,000)</li>
+  <li class="correct"><b>C.</b> $(39,000)</li>
+  <li><b>D.</b> $(45,000)</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $(39,000).</b> Our share of the income, 60,000, is not cash: subtract it. Our dividend, 18,000, is cash, but it is not in net income: add it. The bond discount: add 3,000. −60,000 + 18,000 + 3,000 = (39,000).</p>
+<ul class="why">
+  <li><b>A.</b> This subtracts the dividend, too.</li>
+  <li><b>B.</b> This forgets the dividend: −60,000 + 3,000.</li>
+  <li><b>D.</b> This subtracts the bond discount. It was an expense without cash, so add it back.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">5.6 Operating Assets and Liabilities<span class="vlinks"><a class="slink" href="../lectures/l02.html#9" target="_blank" rel="noopener" title="Lecture 2, slide 9: Receivables fall, receivables rise">Slides: Lecture 2</a></span></h3>
+<p>We say “current assets” and “current liabilities,” because most of these accounts are current. What really counts is that they are <em>operating</em>.</p>
+<p>Take accounts receivable, and look at two years.</p>
+<div class="two-col">
+<div>
+<h4>Year 1: receivables go up</h4>
+<div class="tacct" role="group" aria-label="T-account: Accounts Receivable"><div class="tname">Accounts Receivable</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>beginning</span><span>0</span></div><div class="trow"><span>sale on account</span><span>700</span></div><div class="trow bal"><span>ending</span><span>700</span></div></div><div><span class="tsr">Credit</span></div></div></div>
+<p>Is the sale in net income? Yes. Did cash come in? No. So <strong>take it out: −700</strong>.</p>
+<p>Δ = 700 − 0 = +700, and −Δ = −700.</p>
+</div>
+<div>
+<h4>Year 2: receivables go down</h4>
+<div class="tacct" role="group" aria-label="T-account: Accounts Receivable"><div class="tname">Accounts Receivable</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>beginning</span><span>700</span></div><div class="trow bal"><span>ending</span><span>0</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>customer pays</span><span>700</span></div></div></div></div>
+<p>Is it in net income of this year? No, it was a sale of last year. Did cash come in? Yes. So <strong>put it in: +700</strong>.</p>
+<p>Δ = 0 − 700 = −700, and −Δ = +700.</p>
+</div>
+</div>
+<p>This is why the equation says <em>minus</em> Δ operating assets. A minus and a minus make a plus.</p>
+<p>Liabilities go the other way. Say that accounts payable go up by 1,000, because a bill for advertising is not paid yet. The expense is in net income, but the money has not gone out. So add 1,000. Or a customer pays 2,500 in advance, and unearned revenue goes up. The cash is here, but net income does not have it yet. So add 2,500.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The sign of every operating account"><table class="data"><caption>The sign of every operating account</caption>
+<thead><tr><th scope="col">Account</th><th scope="col">Normal balance</th><th scope="col">It goes up</th><th scope="col">It goes down</th></tr></thead><tbody>
+<tr><td>Accounts receivable, inventory, prepaid expenses</td><td>Debit</td><td>Subtract</td><td>Add</td></tr>
+<tr><td>Accounts payable, wages payable, income taxes payable, unearned revenue</td><td>Credit</td><td>Add</td><td>Subtract</td></tr>
+<tr><td>Allowance for doubtful accounts (only together with <em>gross</em> receivables)</td><td>Credit</td><td>Add</td><td>Subtract</td></tr>
+</tbody></table></div>
+<p>Is inventory different? No. Say that a company buys inventory for 400 on account. Inventory goes up (−400), and accounts payable go up (+400). Together it is zero, and this is right: no cash has moved, and there is no expense.</p>
+<p>Remember the exceptions from Section 2.3. A short-term bank loan, the current portion of long-term debt, and dividends payable are current liabilities, but they are <em>not</em> here. They are financing. And one account is here although it is not current: a deferred tax liability. Income taxes are operating. So if its change went through income tax expense, treat it like taxes payable.</p>
+<h4 class="topic-title">Bad Debts: One Way or the Other, Not Both<span class="vlinks"><a class="slink" href="../lectures/l02.html#26" target="_blank" rel="noopener" title="Lecture 2, slide 26: Bad debts: two ways to the same answer">Slides: Lecture 2</a></span></h4>
+<p>Bad debt expense is an expense without cash. So add it back? Be careful. It is connected to the receivables. Here are the receivables of Merrow, <em>net</em> of the allowance, in thousands.</p>
+<div class="tacct" role="group" aria-label="T-account: Accounts Receivable, Net"><div class="tname">Accounts Receivable, Net</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>beginning</span><span>1,250</span></div><div class="trow"><span>new sales on account less collections</span><span>290</span></div><div class="trow bal"><span>ending</span><span>1,480</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>bad debt expense</span><span>60</span></div></div></div></div>
+<p>The bad debt expense has made the net receivables smaller. So the net change, 1,480 − 1,250 = 230, already contains it. You have two ways:</p>
+<ul>
+  <li>Use only the change in <strong>net</strong> receivables: <strong>−230</strong>.</li>
+  <li>Show the bad debt expense on its own line: <strong>+60</strong>, and then use the change <em>before</em> bad debts: <strong>−290</strong>. Together: <strong>−230</strong>.</li>
+</ul>
+<p>Use one way or the other. If you write +60 and −230, you count the bad debts twice. In the indirect method, the net amount is the easy way.</p>
+<p>What is the allowance doing in the table above? It is a contra account to receivables, so its normal balance is on the credit side. Some problems give you the gross receivables and the allowance as two accounts. Then use both changes. Together, they are the change in net receivables. And what makes the allowance go down? A <em>write-off</em>: debit the allowance, credit the receivables, the same amount. So a write-off does not change the net receivables, and no cash moves.</p>
+<div class="callout quick-check" id="qc-1-09" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 9</div>
+<p class="qc-example">During the year, accounts receivable (gross) rose by $9,000, and the allowance for doubtful accounts rose by $1,000. Inventory fell by $4,000, accrued liabilities fell by $3,000, and a short-term loan from a bank rose by $10,000.</p>
+<p class="qc-q">What is the total correction of net income for these accounts?</p>
+<ul class="choices two">
+  <li><b>A.</b> $(9,000)</li>
+  <li class="correct"><b>B.</b> $(7,000)</li>
+  <li><b>C.</b> $3,000</li>
+  <li><b>D.</b> $7,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $(7,000).</b> −9,000 (an asset rose) + 1,000 (the allowance has a credit balance, and it rose) + 4,000 (an asset fell) − 3,000 (a liability fell) = (7,000). The bank loan is financing.</p>
+<ul class="why">
+  <li><b>A.</b> This treats the allowance like an asset and subtracts the 1,000.</li>
+  <li><b>C.</b> This adds the bank loan. It is a current liability, but not an operating one.</li>
+  <li><b>D.</b> This has all four signs the wrong way round.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">5.7 Merrow Outfitters with the Indirect Method<span class="vlinks"><a class="slink" href="../lectures/l02.html#29" target="_blank" rel="noopener" title="Lecture 2, slide 29: Cox Retail: operating activities">Slides: Lecture 2</a></span></h3>
+<p>Now we put the lines together. Here is everything that we need about the operating activities of Merrow.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, income statement for 2028 (in thousands)"><table class="data"><caption>Merrow Outfitters, income statement for 2028 (in thousands)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Sales revenue</td><td class="n">9,400</td></tr>
+<tr><td>Cost of goods sold</td><td class="n">(5,600)</td></tr>
+<tr><td>Salaries and wages expense</td><td class="n">(1,900)</td></tr>
+<tr><td>Depreciation expense</td><td class="n">(320)</td></tr>
+<tr><td>Other operating expenses (with bad debt expense of 60)</td><td class="n">(410)</td></tr>
+<tr><td>Gain on sale of a store building</td><td class="n">70</td></tr>
+<tr><td>Interest revenue</td><td class="n">30</td></tr>
+<tr><td>Interest expense</td><td class="n">(130)</td></tr>
+<tr><td>Income tax expense</td><td class="n">(280)</td></tr>
+<tr class="tot"><td>Net income</td><td class="n">860</td></tr>
+</tbody></table></div>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, operating accounts on December 31 (in thousands)"><table class="data"><caption>Merrow Outfitters, operating accounts on December 31 (in thousands)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">2028</th><th class="n" scope="col">2027</th><th class="n" scope="col">Δ</th></tr></thead><tbody>
+<tr><td>Accounts receivable, net</td><td class="n">1,480</td><td class="n">1,250</td><td class="n">230</td></tr>
+<tr><td>Inventory</td><td class="n">1,700</td><td class="n">1,830</td><td class="n">(130)</td></tr>
+<tr><td>Prepaid expenses</td><td class="n">90</td><td class="n">70</td><td class="n">20</td></tr>
+<tr><td>Accounts payable (for inventory)</td><td class="n">760</td><td class="n">900</td><td class="n">(140)</td></tr>
+<tr><td>Wages payable</td><td class="n">150</td><td class="n">110</td><td class="n">40</td></tr>
+<tr><td>Unearned revenue (gift cards)</td><td class="n">210</td><td class="n">160</td><td class="n">50</td></tr>
+<tr><td>Interest payable</td><td class="n">40</td><td class="n">35</td><td class="n">5</td></tr>
+<tr><td>Income taxes payable</td><td class="n">95</td><td class="n">120</td><td class="n">(25)</td></tr>
+</tbody></table></div>
+<p>Some more facts. The discount on Merrow’s bonds payable went down from 70 to 60, only because of amortization. Merrow collected all its interest revenue in cash. The prepaid expenses belong to the other operating expenses, and the only expense without cash in the 410 is the bad debt expense. And a short-term bank loan went up from 150 to 400.</p>
+<p>Try it first. Take a piece of paper, write down the equation, and fill it in from the top to the bottom.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, operating activities, indirect method (in thousands)"><table class="data"><caption>Merrow Outfitters, operating activities, indirect method (in thousands)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Net income</td><td class="n">860</td></tr>
+<tr><td>Depreciation expense</td><td class="n">320</td></tr>
+<tr><td>Gain on sale of a store building</td><td class="n">(70)</td></tr>
+<tr><td>Amortization of the bond discount</td><td class="n">10</td></tr>
+<tr><td>Accounts receivable, net (up 230)</td><td class="n">(230)</td></tr>
+<tr><td>Inventory (down 130)</td><td class="n">130</td></tr>
+<tr><td>Prepaid expenses (up 20)</td><td class="n">(20)</td></tr>
+<tr><td>Accounts payable (down 140)</td><td class="n">(140)</td></tr>
+<tr><td>Wages payable (up 40)</td><td class="n">40</td></tr>
+<tr><td>Unearned revenue (up 50)</td><td class="n">50</td></tr>
+<tr><td>Interest payable (up 5)</td><td class="n">5</td></tr>
+<tr><td>Income taxes payable (down 25)</td><td class="n">(25)</td></tr>
+<tr class="tot"><td>Net cash provided by operating activities</td><td class="n">930</td></tr>
+</tbody></table></div>
+<p>What did we leave out? The bank loan, +250. It is a current liability, but it is financing. Suppose that you add it here and forget it in financing. The change in cash is still right. But two sections are wrong.</p>
+
+<h2 class="section-title" id="sec-direct">6. The Direct Method: Where Did the Cash Come From?<span class="vlinks"><a class="slink" href="../lectures/l03.html#4" target="_blank" rel="noopener" title="Lecture 3, slide 4: Two questions, one total">Slides: Lecture 3</a></span></h2>
+<p>The indirect method explains <em>why</em> cash is different from net income. But it never shows you how much cash the customers really paid. The <strong>direct method</strong> does. It shows where the cash came from and where it went.</p>
+<h3 class="subsection-title">6.1 The Income Statement Gives Us the Lines<span class="vlinks"><a class="slink" href="../lectures/l03.html#5" target="_blank" rel="noopener" title="Lecture 3, slide 5: The income statement gives us the lines">Slides: Lecture 3</a></span></h3>
+<p>Think of a multi-step income statement, and go from the top to the bottom. For each line, ask: what operating cash goes with it? Some lines have none.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="From the income statement to the cash lines"><table class="data"><caption>From the income statement to the cash lines</caption>
+<thead><tr><th scope="col">Income statement</th><th scope="col">Cash line</th><th scope="col">Cash</th></tr></thead><tbody>
+<tr><td>Sales revenue</td><td>Collected from customers</td><td>in</td></tr>
+<tr><td>− Cost of goods sold</td><td>Paid to suppliers</td><td>out</td></tr>
+<tr><td>− Operating expenses</td><td>Paid to employees, and for other operating expenses</td><td>out</td></tr>
+<tr><td>+ / − Interest revenue, interest expense</td><td>Interest received, interest paid</td><td>in / out</td></tr>
+<tr><td>− Income tax expense</td><td>Income taxes paid</td><td>out</td></tr>
+</tbody></table></div>
+<p>You already know this structure. But the amounts of the income statement are accrual amounts. How do we get the cash?</p>
+<h3 class="subsection-title">6.2 One Entry for Every Line<span class="vlinks"><a class="slink" href="../lectures/l03.html#6" target="_blank" rel="noopener" title="Lecture 3, slide 6: One entry for every line">Slides: Lecture 3</a></span></h3>
+<p>Here is a way that makes it easy. For each cash line, we write <strong>one worksheet entry</strong>, and cash is the missing number.</p>
+<ol>
+  <li>Find the <strong>related accounts</strong>. For cash from customers: sales revenue, accounts receivable, and unearned revenue. (Many people forget unearned revenue. But it belongs here: first the customer pays in advance, and later it becomes revenue.)</li>
+  <li>Does the account come from the <strong>income statement</strong>? Take its <em>amount</em>. Does it come from the <strong>balance sheet</strong>? Take its <em>change</em>, Δ, but only the part that belongs to this cash line.</li>
+  <li>Put each one on its <strong>normal side</strong>. Receivables have a debit balance, so Δ receivables go to the debit side. Sales and Δ unearned revenue go to the credit side. If a change is negative, the number goes to the other side.</li>
+  <li>Debits must equal credits. The <strong>plug is cash</strong>.</li>
+</ol>
+<p>Does this really work? Let us test it with a new company. All its beginning balances are zero. It had three transactions in its first year.</p>
+<table class="je"><caption>A small company, first year</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">A sale on account</td></tr>
+<tr class="dr"><td>Accounts Receivable</td><td class="n">140</td><td class="n"></td></tr>
+<tr class="cr"><td>Sales Revenue</td><td class="n"></td><td class="n">140</td></tr>
+<tr class="why"><td colspan="3">The customer pays a part of it</td></tr>
+<tr class="dr"><td>Cash</td><td class="n">60</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Receivable</td><td class="n"></td><td class="n">60</td></tr>
+<tr class="why"><td colspan="3">Another customer pays in advance</td></tr>
+<tr class="dr"><td>Cash</td><td class="n">35</td><td class="n"></td></tr>
+<tr class="cr"><td>Unearned Revenue</td><td class="n"></td><td class="n">35</td></tr>
+</tbody></table>
+<p>How much cash came from customers? Here we can count it: 60 + 35 = <strong>95</strong>. A real company has thousands of entries like these, and you will not see them. You see only the sales (140), the change in receivables (140 − 60 = 80), and the change in unearned revenue (35). Now write the worksheet entry.</p>
+<table class="je"><caption>The worksheet entry: cash from customers</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Δ Accounts Receivable</td><td class="n">80</td><td class="n"></td></tr>
+<tr class="dr"><td><strong>Cash (the plug)</strong></td><td class="n">95</td><td class="n"></td></tr>
+<tr class="cr"><td>Sales Revenue</td><td class="n"></td><td class="n">140</td></tr>
+<tr class="cr"><td>Δ Unearned Revenue</td><td class="n"></td><td class="n">35</td></tr>
+</tbody></table>
+<p>Once you plug the numbers in, you get the cash at once: 140 + 35 − 80 = <strong>95</strong>. It is the same 95. You never have to ask “add or subtract?”. The entry decides it. (It is only a worksheet entry. It does not go into the books.)</p>
+<div class="tryit" id="try-cust">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Which side does the number go to?</div>
+<p>Sales revenue is $500,000, and there are no bad debts. Move the two changes of the balance sheet accounts.</p>
+<div class="ctl"><label for="cu-a">Δ Accounts Receivable</label><input type="range" id="cu-a" min="-60000" max="60000" step="10000" value="30000"><output id="cu-ao" for="cu-a">+30,000</output></div>
+<div class="ctl"><label for="cu-u">Δ Unearned Revenue</label><input type="range" id="cu-u" min="-40000" max="40000" step="10000" value="20000"><output id="cu-uo" for="cu-u">+20,000</output></div>
+<table><thead><tr><th scope="col">Worksheet entry</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead>
+<tbody><tr><td>Δ Accounts Receivable</td><td class="n" id="cu-ad">30,000</td><td class="n" id="cu-ac"></td></tr>
+<tr><td>Δ Unearned Revenue</td><td class="n" id="cu-ud"></td><td class="n" id="cu-uc">20,000</td></tr>
+<tr><td>Sales Revenue</td><td class="n"></td><td class="n">500,000</td></tr>
+<tr class="tot"><td>Cash collected (the plug)</td><td class="n" id="cu-c">490,000</td><td class="n"></td></tr></tbody></table>
+<p class="say" id="cu-s" aria-live="polite">Start with sales. Receivables went up by 30,000: subtract 30,000. Unearned revenue went up by 20,000: add 20,000.</p>
+</div>
+<div class="callout quick-check" id="qc-1-10" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 10</div>
+<p class="qc-example">Sales revenue was $730,000. Accounts receivable <em>fell</em> by $20,000, and unearned revenue <em>fell</em> by $15,000. There were no bad debts.</p>
+<p class="qc-q">How much cash did the company collect from its customers?</p>
+<ul class="choices two">
+  <li><b>A.</b> $695,000</li>
+  <li><b>B.</b> $725,000</li>
+  <li class="correct"><b>C.</b> $735,000</li>
+  <li><b>D.</b> $765,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $735,000.</b> Both changes are negative, so both go to the other side. Debit unearned revenue 15,000, credit receivables 20,000, credit sales 730,000. Cash: 730,000 + 20,000 − 15,000 = 735,000.</p>
+<ul class="why">
+  <li><b>A.</b> This puts the receivables on the debit side. They fell, so customers paid more than the sales of this year.</li>
+  <li><b>B.</b> This has both changes on the wrong side.</li>
+  <li><b>D.</b> This puts unearned revenue on the credit side. It <em>fell</em> by 15,000, so it goes to the debit side and makes the cash smaller.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">6.3 Merrow, Line by Line<span class="vlinks"><a class="slink" href="../lectures/l03.html#19" target="_blank" rel="noopener" title="Lecture 3, slide 19: All the entries on one page">Slides: Lecture 3</a></span></h3>
+<p>Now the same for Merrow. Try each entry before you read it. Which accounts are related, and on which side do they stand?</p>
+<table class="je"><caption>Merrow Outfitters, 2028: six worksheet entries (in thousands)</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">Collected from customers</td></tr>
+<tr class="dr"><td>Δ Accounts Receivable, before bad debts <small>(230 + 60)</small></td><td class="n">290</td><td class="n"></td></tr>
+<tr class="dr"><td><strong>Cash</strong></td><td class="n">9,160</td><td class="n"></td></tr>
+<tr class="cr"><td>Sales Revenue</td><td class="n"></td><td class="n">9,400</td></tr>
+<tr class="cr"><td>Δ Unearned Revenue</td><td class="n"></td><td class="n">50</td></tr>
+<tr class="why"><td colspan="3">Paid to suppliers</td></tr>
+<tr class="dr"><td>Cost of Goods Sold</td><td class="n">5,600</td><td class="n"></td></tr>
+<tr class="dr"><td>Δ Accounts Payable <small>(went down)</small></td><td class="n">140</td><td class="n"></td></tr>
+<tr class="cr"><td>Δ Inventory <small>(went down)</small></td><td class="n"></td><td class="n">130</td></tr>
+<tr class="cr"><td><strong>Cash</strong></td><td class="n"></td><td class="n">5,610</td></tr>
+<tr class="why"><td colspan="3">Paid to employees</td></tr>
+<tr class="dr"><td>Salaries and Wages Expense</td><td class="n">1,900</td><td class="n"></td></tr>
+<tr class="cr"><td>Δ Wages Payable</td><td class="n"></td><td class="n">40</td></tr>
+<tr class="cr"><td><strong>Cash</strong></td><td class="n"></td><td class="n">1,860</td></tr>
+<tr class="why"><td colspan="3">Paid for other operating expenses</td></tr>
+<tr class="dr"><td>Other Operating Expenses</td><td class="n">410</td><td class="n"></td></tr>
+<tr class="dr"><td>Δ Prepaid Expenses</td><td class="n">20</td><td class="n"></td></tr>
+<tr class="cr"><td>Allowance for Doubtful Accounts <small>(bad debt expense)</small></td><td class="n"></td><td class="n">60</td></tr>
+<tr class="cr"><td><strong>Cash</strong></td><td class="n"></td><td class="n">370</td></tr>
+<tr class="why"><td colspan="3">Interest paid</td></tr>
+<tr class="dr"><td>Interest Expense</td><td class="n">130</td><td class="n"></td></tr>
+<tr class="cr"><td>Δ Discount on Bonds Payable <small>(went down)</small></td><td class="n"></td><td class="n">10</td></tr>
+<tr class="cr"><td>Δ Interest Payable</td><td class="n"></td><td class="n">5</td></tr>
+<tr class="cr"><td><strong>Cash</strong></td><td class="n"></td><td class="n">115</td></tr>
+<tr class="why"><td colspan="3">Income taxes paid</td></tr>
+<tr class="dr"><td>Income Tax Expense</td><td class="n">280</td><td class="n"></td></tr>
+<tr class="dr"><td>Δ Income Taxes Payable <small>(went down)</small></td><td class="n">25</td><td class="n"></td></tr>
+<tr class="cr"><td><strong>Cash</strong></td><td class="n"></td><td class="n">305</td></tr>
+</tbody></table>
+<p>Four of these lines need a closer look.</p>
+<p><strong>Receivables in the first entry.</strong> Why 290 and not 230? The net receivables are smaller because of the bad debt expense of 60. Did any customer pay this 60? No. So it must not make the cash from customers larger. Take the change <em>before</em> bad debts. If a problem gives you <em>gross</em> receivables, the idea is the same: a write-off makes them smaller without any cash, so add the write-offs of the year back to the change.</p>
+<p><strong>The allowance in the fourth entry.</strong> Bad debt expense is hidden inside the 410, and nobody was paid for it. We take it out with a credit. Is this credit the <em>change</em> in the allowance? No. Here, do not use the change. Use the <strong>expense of the year</strong>. The change may also contain write-offs. Accumulated depreciation works in the same way. If depreciation is inside the operating expenses, credit Accumulated Depreciation with the depreciation <em>expense</em>, not with the change in the account. Merrow shows its depreciation on a separate line, so there is nothing to take out.</p>
+<p><strong>The discount in the fifth entry.</strong> A discount has a debit balance. It went from 70 to 60, so Δ is −10. A negative change goes to the other side: the credit side. Here, the whole change is amortization. If the company had also issued new bonds at a discount, or paid back some early, we would separate that first.</p>
+<p><strong>Income taxes.</strong> Other companies also have deferred taxes. Income tax expense contains them, but nobody pays them this year. Put Δ deferred tax liability on the credit side, and Δ deferred tax asset on the debit side, as far as these changes went through income tax expense.</p>
+<p>Merrow collected all its interest revenue, 30, in cash. Now we have all the lines.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, operating activities, direct method (in thousands)"><table class="data"><caption>Merrow Outfitters, operating activities, direct method (in thousands)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Collected from customers</td><td class="n">9,160</td></tr>
+<tr><td>Interest received</td><td class="n">30</td></tr>
+<tr><td>Paid to suppliers</td><td class="n">(5,610)</td></tr>
+<tr><td>Paid to employees</td><td class="n">(1,860)</td></tr>
+<tr><td>Paid for other operating expenses</td><td class="n">(370)</td></tr>
+<tr><td>Interest paid</td><td class="n">(115)</td></tr>
+<tr><td>Income taxes paid</td><td class="n">(305)</td></tr>
+<tr class="tot"><td>Net cash provided by operating activities</td><td class="n">930</td></tr>
+</tbody></table></div>
+<p>The same <strong>930</strong>. Depreciation is not in the list, because it has no cash. The gain is not in the list, because its cash is in investing.</p>
+<div class="callout quick-check" id="qc-1-11" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 11</div>
+<p class="qc-example">Operating expenses were $310,000. They include depreciation of $45,000 and bad debt expense of $5,000. Prepaid expenses fell by $6,000, and accrued liabilities rose by $9,000.</p>
+<p class="qc-q">How much cash was paid for operating expenses?</p>
+<ul class="choices two">
+  <li class="correct"><b>A.</b> $245,000</li>
+  <li><b>B.</b> $257,000</li>
+  <li><b>C.</b> $275,000</li>
+  <li><b>D.</b> $295,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. $245,000.</b> Debit the expenses, 310,000. Credit accumulated depreciation 45,000, the allowance 5,000, prepaid expenses 6,000 (an asset that fell), and accrued liabilities 9,000. The plug is 245,000.</p>
+<ul class="why">
+  <li><b>B.</b> This puts the prepaid expenses on the wrong side. They fell: a part of this year’s expense was paid earlier.</li>
+  <li><b>C.</b> This puts both changes on the wrong side.</li>
+  <li><b>D.</b> This forgets the depreciation and the bad debts. They are inside the 310,000, but no cash was paid for them.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">6.4 The Two Methods Meet<span class="vlinks"><a class="slink" href="../lectures/l03.html#21" target="_blank" rel="noopener" title="Lecture 3, slide 21: The two methods meet">Slides: Lecture 3</a></span></h3>
+<p>Put the income statement and the cash side by side. What is the difference on each line?</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, in thousands"><table class="data"><caption>Merrow Outfitters, in thousands</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Income statement</th><th class="n" scope="col">Cash</th><th class="n" scope="col">Difference</th><th scope="col">In the indirect method</th></tr></thead><tbody>
+<tr><td>Sales, customers</td><td class="n">9,400</td><td class="n">9,160</td><td class="n">(240)</td><td>−290 + 50</td></tr>
+<tr><td>Cost of goods sold, suppliers</td><td class="n">(5,600)</td><td class="n">(5,610)</td><td class="n">(10)</td><td>+130 − 140</td></tr>
+<tr><td>Salaries, employees</td><td class="n">(1,900)</td><td class="n">(1,860)</td><td class="n">40</td><td>+40</td></tr>
+<tr><td>Depreciation</td><td class="n">(320)</td><td class="n">0</td><td class="n">320</td><td>+320</td></tr>
+<tr><td>Other operating expenses</td><td class="n">(410)</td><td class="n">(370)</td><td class="n">40</td><td>+60 − 20</td></tr>
+<tr><td>Gain on the building</td><td class="n">70</td><td class="n">0</td><td class="n">(70)</td><td>−70</td></tr>
+<tr><td>Interest revenue</td><td class="n">30</td><td class="n">30</td><td class="n">0</td><td></td></tr>
+<tr><td>Interest expense</td><td class="n">(130)</td><td class="n">(115)</td><td class="n">15</td><td>+10 + 5</td></tr>
+<tr><td>Income taxes</td><td class="n">(280)</td><td class="n">(305)</td><td class="n">(25)</td><td>−25</td></tr>
+<tr class="tot"><td>Net income, cash, corrections</td><td class="n">860</td><td class="n">930</td><td class="n">70</td><td></td></tr>
+</tbody></table></div>
+<p>The differences <em>are</em> the corrections of the indirect method. (The −290 and the +60 of the bad debts are the −230 from Section 5.7.) So the direct method is not only another format. If you know the entry of a line, you know the sign of every correction, and why.</p>
+<h3 class="subsection-title">6.5 What Has to Be Added<span class="vlinks"><a class="slink" href="../lectures/l03.html#23" target="_blank" rel="noopener" title="Lecture 3, slide 23: The two methods side by side">Slides: Lecture 3</a></span></h3>
+<p>Each method hides something that the other one shows. So each one needs additional disclosures.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Direct and indirect method"><table class="data"><caption>Direct and indirect method</caption>
+<thead><tr><th scope="col"></th><th scope="col">Direct method</th><th scope="col">Indirect method</th></tr></thead><tbody>
+<tr><td>Investing and financing sections</td><td>The same</td><td>The same</td></tr>
+<tr><td>From net income to operating cash</td><td>Required in a <strong>separate schedule</strong></td><td>This <em>is</em> the method (on the statement, or in a separate schedule)</td></tr>
+<tr><td>Interest paid</td><td>Already a line</td><td><strong>Disclose</strong> the amount</td></tr>
+<tr><td>Income taxes paid</td><td>Already a line. <strong>Disclose</strong> its parts (see below)</td><td><strong>Disclose</strong> the amount and its parts</td></tr>
+<tr><td>Noncash investing and financing</td><td>Disclose</td><td>Disclose</td></tr>
+</tbody></table></div>
+<p>Look at the second row. Who uses the direct method has to show the way from net income to operating cash as well, and this is exactly the indirect method. Now you see why most companies do not use the direct method, although the FASB prefers it. They would have to do <em>both</em>.</p>
+<p>For income taxes, there is also a newer rule. Every year, with both methods, a company discloses the taxes paid (less refunds) in three parts: federal, state, and foreign. It also shows the <em>amount</em> for each state, country, or other jurisdiction that reaches 5% of the total. For this test, ignore the minus signs: a net refund can be large enough, too. For interest, the amount is the interest paid without capitalized interest.</p>
+<div class="callout quick-check" id="qc-1-12" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 12</div>
+<p class="qc-q">A company uses the indirect method. It paid interest (none of it was capitalized), income taxes, dividends, and the principal of a loan. Which of these payments are hidden inside the cash flow from operating activities, so that the company has to disclose their amounts separately?</p>
+<ul class="choices">
+  <li><b>A.</b> Interest and dividends</li>
+  <li class="correct"><b>B.</b> Interest and income taxes</li>
+  <li><b>C.</b> Dividends and the principal of the loan</li>
+  <li><b>D.</b> All four</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. Interest and income taxes.</b> Both are operating, but the indirect method shows only corrections of net income. The payments themselves are not visible.</p>
+<ul class="why">
+  <li><b>A.</b> Dividends paid are not hidden. They stand in the financing section.</li>
+  <li><b>C.</b> Both have their own lines in the financing section.</li>
+  <li><b>D.</b> Two of the four are visible in the financing section already.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-investing">7. Investing Activities<span class="vlinks"><a class="slink" href="../lectures/l03.html#30" target="_blank" rel="noopener" title="Lecture 3, slide 30: Cox Retail: investing activities">Slides: Lecture 3</a></span></h2>
+<p>In this section and the next one, there is only one method: receipts and payments. The difficult part is to <em>find</em> them.</p>
+<h3 class="subsection-title">7.1 Capital Expenditures: The Number That Nobody Gives You<span class="vlinks"><a class="slink" href="../lectures/l03.html#28" target="_blank" rel="noopener" title="Lecture 3, slide 28: Capital expenditures: find them in the T-account">Slides: Lecture 3</a></span></h3>
+<p>How much did Merrow pay for new stores and equipment? Such purchases are called <strong>capital expenditures</strong>.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, long-term assets on December 31 (in thousands)"><table class="data"><caption>Merrow Outfitters, long-term assets on December 31 (in thousands)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">2028</th><th class="n" scope="col">2027</th><th class="n" scope="col">Δ</th></tr></thead><tbody>
+<tr><td>Property, plant, and equipment, at cost</td><td class="n">6,300</td><td class="n">5,700</td><td class="n">600</td></tr>
+<tr><td>Accumulated depreciation</td><td class="n">(2,140)</td><td class="n">(2,020)</td><td class="n">(120)</td></tr>
+<tr><td>Investment in bonds of another company</td><td class="n">300</td><td class="n">180</td><td class="n">120</td></tr>
+<tr><td>Note receivable from another company</td><td class="n">0</td><td class="n">60</td><td class="n">(60)</td></tr>
+</tbody></table></div>
+<p>The notes to the statements tell us more. Merrow sold a store building for cash. The building had a cost of 480 and accumulated depreciation of 200, and the gain was 70. The bonds are available-for-sale. Merrow only bought more of them, and their fair value equals their cost. The other company paid back the principal of its note in cash. All purchases were for cash.</p>
+<p>Is the answer 600, the change in the account? No. Two things happened in this account. Something left it, and something new came in. First, write the entry for the sale. The book value is 480 − 200 = 280, and the gain is 70, so the cash is 280 + 70 = <strong>350</strong>.</p>
+<table class="je"><caption>Merrow sells the store building (in thousands)</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Cash</td><td class="n">350</td><td class="n"></td></tr>
+<tr class="dr"><td>Accumulated Depreciation</td><td class="n">200</td><td class="n"></td></tr>
+<tr class="cr"><td>Property, Plant, and Equipment</td><td class="n"></td><td class="n">480</td></tr>
+<tr class="cr"><td>Gain on Sale of a Building</td><td class="n"></td><td class="n">70</td></tr>
+</tbody></table>
+<p>Now the T-accounts. Put in what you know, and find what is missing.</p>
+<div class="two-col">
+<div>
+<div class="tacct" role="group" aria-label="T-account: Property, Plant, and Equipment"><div class="tname">Property, Plant, and Equipment</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>beginning</span><span>5,700</span></div><div class="trow"><span>bought (the plug)</span><span>1,080</span></div><div class="trow bal"><span>ending</span><span>6,300</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>building sold, at cost</span><span>480</span></div></div></div></div>
+</div>
+<div>
+<div class="tacct" role="group" aria-label="T-account: Accumulated Depreciation"><div class="tname">Accumulated Depreciation</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>building sold</span><span>200</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>beginning</span><span>2,020</span></div><div class="trow"><span>expense</span><span>320</span></div><div class="trow bal"><span>ending</span><span>2,140</span></div></div></div></div>
+</div>
+</div>
+<p>5,700 − 480 + <strong>?</strong> = 6,300. So Merrow bought property, plant, and equipment for <strong>1,080</strong>. Only then does the account end with 6,300. The second account is a check: the depreciation expense of the income statement, 320, fits.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>Three numbers of one sale, and each one has its own place. The <strong>cost</strong> (480) leaves the asset account, and you need it to find the purchases. The <strong>cash</strong> (350) goes into the investing section. The <strong>gain</strong> (70) comes out of net income in the operating section. Do not mix them up.</p>
+</div>
+<h3 class="subsection-title">7.2 The Section<span class="vlinks"><a class="slink" href="../lectures/l03.html#26" target="_blank" rel="noopener" title="Lecture 3, slide 26: What belongs to investing">Slides: Lecture 3</a></span></h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, investing activities (in thousands)"><table class="data"><caption>Merrow Outfitters, investing activities (in thousands)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Capital expenditures</td><td class="n">(1,080)</td></tr>
+<tr><td>Sale of a store building</td><td class="n">350</td></tr>
+<tr><td>Purchase of available-for-sale bonds</td><td class="n">(120)</td></tr>
+<tr><td>Principal collected on a note</td><td class="n">60</td></tr>
+<tr class="tot"><td>Net cash used in investing activities</td><td class="n">(790)</td></tr>
+</tbody></table></div>
+<p>Show both directions. Merrow bought for 1,080 and sold for 350. These are two lines, not one line of (730).</p>
+<p>For the bonds and the note, we could take the change of the account. Why? Because only <em>one</em> kind of transaction in cash explains the whole change. If there are purchases <em>and</em> sales, or a new fair value, separate them first, with a T-account.</p>
+<div class="callout quick-check" id="qc-1-13" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 13</div>
+<p class="qc-example">The equipment account went from $340,000 to $390,000. During the year, the company sold equipment with a cost of $60,000 and accumulated depreciation of $42,000 for cash, at a loss of $3,000. All purchases were for cash. There were no other investing activities.</p>
+<p class="qc-q">What is the net cash used in investing activities?</p>
+<ul class="choices two">
+  <li><b>A.</b> $35,000</li>
+  <li><b>B.</b> $53,000</li>
+  <li class="correct"><b>C.</b> $95,000</li>
+  <li><b>D.</b> $110,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $95,000.</b> Bought: 340,000 − 60,000 + ? = 390,000, so 110,000. Sold for the book value of 18,000 less the loss of 3,000 = 15,000. Net: 110,000 − 15,000 = 95,000.</p>
+<ul class="why">
+  <li><b>A.</b> This uses the change in the account, 50,000, as the purchases.</li>
+  <li><b>B.</b> This takes the book value, 18,000, out of the equipment account. What leaves it is the cost, 60,000.</li>
+  <li><b>D.</b> This forgets the cash from the sale.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-financing">8. Financing Activities<span class="vlinks"><a class="slink" href="../lectures/l04.html#4" target="_blank" rel="noopener" title="Lecture 4, slide 4: Owners and lenders">Slides: Lecture 4</a></span></h2>
+<h3 class="subsection-title">8.1 Dividends: Declared Is Not Paid<span class="vlinks"><a class="slink" href="../lectures/l04.html#7" target="_blank" rel="noopener" title="Lecture 4, slide 7: Dividends: declared is not paid">Slides: Lecture 4</a></span></h3>
+<p>When the board declares a cash dividend, does any cash go out? Not yet. The company records a liability, <strong>dividends payable</strong>. Cash moves only when the dividend is paid.</p>
+<table class="je"><caption>Merrow’s dividends in 2028 (in thousands)</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">Declared: no cash</td></tr>
+<tr class="dr"><td>Dividends</td><td class="n">230</td><td class="n"></td></tr>
+<tr class="cr"><td>Dividends Payable</td><td class="n"></td><td class="n">230</td></tr>
+<tr class="why"><td colspan="3">Paid: the financing outflow</td></tr>
+<tr class="dr"><td>Dividends Payable</td><td class="n">215</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">215</td></tr>
+</tbody></table>
+<p>How do we know these two numbers? They are often not given. You find them in two T-accounts, one after the other. Merrow’s retained earnings went from 2,890 to 3,520, and its net income was 860. Dividends payable went from 30 to 45.</p>
+<div class="two-col">
+<div>
+<div class="tacct" role="group" aria-label="T-account: Retained Earnings"><div class="tname">Retained Earnings</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>declared (the plug)</span><span>230</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>beginning</span><span>2,890</span></div><div class="trow"><span>net income</span><span>860</span></div><div class="trow bal"><span>ending</span><span>3,520</span></div></div></div></div>
+</div>
+<div>
+<div class="tacct" role="group" aria-label="T-account: Dividends Payable"><div class="tname">Dividends Payable</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>paid (the plug)</span><span>215</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>beginning</span><span>30</span></div><div class="trow"><span>declared</span><span>230</span></div><div class="trow bal"><span>ending</span><span>45</span></div></div></div></div>
+</div>
+</div>
+<p>First retained earnings: 2,890 + 860 − <strong>?</strong> = 3,520, so Merrow declared 230. (Nothing else has changed the account.) Then dividends payable: 30 + 230 − <strong>?</strong> = 45, so it paid <strong>215</strong>. This is the number for the statement.</p>
+<p>Do not confuse the two accounts. <em>Dividends</em> is a temporary account. It is closed every year, so it always begins with zero. <em>Dividends payable</em> is a liability. Its balance stays until the company pays. If a declared dividend is still unpaid at the end of the year, it is a noncash financing activity. Disclose it, if it is important.</p>
+<h3 class="subsection-title">8.2 Cash, Not the Carrying Amount<span class="vlinks"><a class="slink" href="../lectures/l04.html#9" target="_blank" rel="noopener" title="Lecture 4, slide 9: Cash, not the carrying amount">Slides: Lecture 4</a></span></h3>
+<p>In the financing section, we look at the cash and at nothing else. Two examples. They belong to other companies, not to Merrow.</p>
+<table class="je"><caption>Two financing transactions</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">A company pays back its bonds early. They were issued at par, without issue costs, and the payment contains no interest</td></tr>
+<tr class="dr"><td>Bonds Payable</td><td class="n">200,000</td><td class="n"></td></tr>
+<tr class="dr"><td>Loss on Extinguishment of Debt</td><td class="n">6,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">206,000</td></tr>
+<tr class="why"><td colspan="3">Another company sells its treasury stock (cost method)</td></tr>
+<tr class="dr"><td>Cash</td><td class="n">41,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Treasury Stock <small>(cost)</small></td><td class="n"></td><td class="n">32,000</td></tr>
+<tr class="cr"><td>Additional Paid-in Capital</td><td class="n"></td><td class="n">9,000</td></tr>
+</tbody></table>
+<p>In the first one, the financing outflow is <strong>$206,000</strong>, the whole payment. The loss of 6,000 is in net income, so the indirect method adds it back in operating.</p>
+<p>In the second one, the financing inflow is <strong>$41,000</strong>, the whole receipt. And the 9,000? Do we have to take it out of net income? No. A company cannot earn income with its own shares. The 9,000 never was in net income. It went directly into additional paid-in capital. So there is nothing to correct.</p>
+<h3 class="subsection-title">8.3 Merrow’s Financing Section<span class="vlinks"><a class="slink" href="../lectures/l04.html#5" target="_blank" rel="noopener" title="Lecture 4, slide 5: Cox Retail: financing activities">Slides: Lecture 4</a></span></h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, financing accounts on December 31 (in thousands)"><table class="data"><caption>Merrow Outfitters, financing accounts on December 31 (in thousands)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">2028</th><th class="n" scope="col">2027</th><th class="n" scope="col">Δ</th></tr></thead><tbody>
+<tr><td>Short-term bank loan</td><td class="n">400</td><td class="n">150</td><td class="n">250</td></tr>
+<tr><td>Dividends payable</td><td class="n">45</td><td class="n">30</td><td class="n">15</td></tr>
+<tr><td>Bonds payable</td><td class="n">1,500</td><td class="n">1,500</td><td class="n">0</td></tr>
+<tr><td>Common stock</td><td class="n">1,300</td><td class="n">1,200</td><td class="n">100</td></tr>
+<tr><td>Additional paid-in capital</td><td class="n">980</td><td class="n">700</td><td class="n">280</td></tr>
+<tr><td>Treasury stock</td><td class="n">(90)</td><td class="n">0</td><td class="n">(90)</td></tr>
+<tr><td>Retained earnings</td><td class="n">3,520</td><td class="n">2,890</td><td class="n">630</td></tr>
+</tbody></table></div>
+<p>Merrow borrowed from the bank and paid nothing back. It issued new shares for cash, and it bought back some of its own shares for cash. Nothing else changed these accounts.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, financing activities (in thousands)"><table class="data"><caption>Merrow Outfitters, financing activities (in thousands)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Borrowed from a bank, short-term</td><td class="n">250</td></tr>
+<tr><td>Shares issued (100 + 280)</td><td class="n">380</td></tr>
+<tr><td>Treasury stock bought</td><td class="n">(90)</td></tr>
+<tr><td>Dividends paid</td><td class="n">(215)</td></tr>
+<tr class="tot"><td>Net cash provided by financing activities</td><td class="n">325</td></tr>
+</tbody></table></div>
+<p>For the shares, take both accounts. The company received the whole price, not only the par value.</p>
+<h3 class="subsection-title">8.4 The Whole Statement<span class="vlinks"><a class="slink" href="../lectures/l04.html#6" target="_blank" rel="noopener" title="Lecture 4, slide 6: Cox Retail: the finished statement">Slides: Lecture 4</a></span></h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrow Outfitters, statement of cash flows for 2028 (in thousands; operating activities in short form)"><table class="data"><caption>Merrow Outfitters, statement of cash flows for 2028 (in thousands; operating activities in short form)</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Net income</td><td class="n">860</td></tr>
+<tr><td>Corrections for depreciation, the gain, and the bond discount (320 − 70 + 10)</td><td class="n">260</td></tr>
+<tr><td>Changes in operating assets and liabilities</td><td class="n">(190)</td></tr>
+<tr class="hi"><td>Net cash provided by operating activities</td><td class="n">930</td></tr>
+<tr><td>Capital expenditures</td><td class="n">(1,080)</td></tr>
+<tr><td>Sale of a store building</td><td class="n">350</td></tr>
+<tr><td>Purchase of available-for-sale bonds</td><td class="n">(120)</td></tr>
+<tr><td>Principal collected on a note</td><td class="n">60</td></tr>
+<tr class="hi"><td>Net cash used in investing activities</td><td class="n">(790)</td></tr>
+<tr><td>Borrowed from a bank</td><td class="n">250</td></tr>
+<tr><td>Shares issued</td><td class="n">380</td></tr>
+<tr><td>Treasury stock bought</td><td class="n">(90)</td></tr>
+<tr><td>Dividends paid</td><td class="n">(215)</td></tr>
+<tr class="hi"><td>Net cash provided by financing activities</td><td class="n">325</td></tr>
+<tr class="tot"><td>Net increase in cash and cash equivalents</td><td class="n">465</td></tr>
+<tr><td>Cash and cash equivalents, January 1</td><td class="n">655</td></tr>
+<tr class="tot"><td>Cash and cash equivalents, December 31</td><td class="n">1,120</td></tr>
+</tbody></table></div>
+<p>The last line, 1,120, is the first line of Merrow’s balance sheet. The company has to show the important corrections and changes separately, as in Section 5.7: here, or in a separate schedule. Merrow also discloses interest paid of 115 and income taxes paid of 305 (Section 6.3). We do not know the parts of the 305. And if it is important, it discloses the 45 of dividends that are not paid yet.</p>
+<p>Now read it. What does this statement tell you that the income statement does not?</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 1-6 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 240" role="img" aria-label="Two bars of the same length, 1,970. Sources: operating activities 930, shares issued 380, sale of the building 350, bank loan 250, note collected 60. Uses: capital expenditures 1,080, dividends 215, bonds bought 120, treasury stock 90, and 465 that stayed in the bank.">
+<text class="b" x="20" y="24">Where it came from: 1,970</text>
+<rect class="blue" x="20" y="34" width="320" height="42"/><text class="w m" x="180" y="60">operating 930</text>
+<rect class="green" x="342" y="34" width="129" height="42"/><text class="b m" x="406" y="60">shares 380</text>
+<rect class="orange" x="473" y="34" width="118" height="42"/><text class="b m" x="532" y="60">building 350</text>
+<rect class="green" x="593" y="34" width="84" height="42"/><text class="b m" x="635" y="60">bank 250</text>
+<rect class="orange" x="679" y="34" width="19" height="42"/><text class="s m" x="682" y="94">note 60</text>
+<text class="b" x="20" y="134">Where it went: 1,970</text>
+<rect class="orange" x="20" y="144" width="371" height="42"/><text class="b m" x="205" y="170">stores and equipment 1,080</text>
+<rect class="green" x="393" y="144" width="72" height="42"/><text class="b m" x="429" y="204">dividends 215</text>
+<rect class="orange" x="467" y="144" width="39" height="42"/><text class="s m" x="487" y="222">bonds bought 120</text>
+<rect class="green" x="508" y="144" width="29" height="42"/><text class="b m" x="570" y="204">own shares 90</text>
+<rect class="navy" x="539" y="144" width="159" height="42"/><text class="w m" x="618" y="170">kept 465</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 1-6. Where Merrow’s cash came from, and where it went (in thousands)</figcaption></figure>
+<p>Merrow’s daily business brought in 930. That alone did not pay for the new stores and equipment of 1,080. With the sale of the old building, it did. The owners put in 380, and the dividends and the treasury stock gave 305 back to them. And a part of the cash that Merrow kept, 250, is the bank’s money. It has to be paid back soon. The income statement shows a profit of 860 and says nothing about all this.</p>
+<div class="callout quick-check" id="qc-1-14" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 14</div>
+<p class="qc-example">Retained earnings went from $260,000 to $301,000. Net income was $75,000. Dividends payable went from $12,000 to $8,000. Only net income and cash dividends changed retained earnings.</p>
+<p class="qc-q">How much did the company pay in dividends this year?</p>
+<ul class="choices two">
+  <li><b>A.</b> $30,000</li>
+  <li><b>B.</b> $34,000</li>
+  <li class="correct"><b>C.</b> $38,000</li>
+  <li><b>D.</b> $41,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $38,000.</b> Declared: 260,000 + 75,000 − ? = 301,000, so 34,000. Paid: 12,000 + 34,000 − ? = 8,000, so 38,000.</p>
+<ul class="why">
+  <li><b>A.</b> This goes the wrong way: 34,000 − 4,000. The liability went <em>down</em>, so the company paid 4,000 <em>more</em> than it declared.</li>
+  <li><b>B.</b> This is the dividend declared.</li>
+  <li><b>D.</b> This is the change in retained earnings.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-1-15" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 15</div>
+<p class="qc-example">A company paid $154,000 to retire its own bonds with a carrying amount of $150,000 (no accrued interest). It issued 2,000 shares with a par value of $1 for $30 each. It declared dividends of $20,000 and paid $18,000. It sold treasury stock with a cost of $25,000 for $28,000. It bought shares of another company for $35,000. All payments and receipts were in cash.</p>
+<p class="qc-q">What is the net cash used in financing activities?</p>
+<ul class="choices two">
+  <li><b>A.</b> $83,000</li>
+  <li class="correct"><b>B.</b> $84,000</li>
+  <li><b>C.</b> $86,000</li>
+  <li><b>D.</b> $119,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $84,000.</b> −154,000 + 60,000 − 18,000 + 28,000 = (84,000). The shares of the other company do not belong in our financing section.</p>
+<ul class="why">
+  <li><b>A.</b> This uses the carrying amount of the bonds and the cost of the treasury stock: −150,000 + 60,000 − 18,000 + 25,000.</li>
+  <li><b>C.</b> This uses the dividends declared, 20,000.</li>
+  <li><b>D.</b> This includes the shares of the other company. They are not our own shares.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-problem">9. How to Work a Long Problem<span class="vlinks"><a class="slink" href="../lectures/l04.html#19" target="_blank" rel="noopener" title="Lecture 4, slide 19: Which section first?">Slides: Lecture 4</a></span></h2>
+<h3 class="subsection-title">9.1 Read It from the Bottom<span class="vlinks"><a class="slink" href="../lectures/l05.html#4" target="_blank" rel="noopener" title="Lecture 5, slide 4: How to read a problem">Slides: Lecture 5</a></span></h3>
+<p>Here is a tip for every long list of numbers. Do not read it from the start. Read it <strong>from the bottom</strong>. The last sentence tells you what the problem wants. Net cash from <em>financing</em> activities? Then look only for financing items. If you begin at the top, you sort every line of the list, and most of this work is for nothing.</p>
+<p>Look at one more word. Does the question say cash <strong>used</strong> in investing activities? Then more cash went out than came in. If your outflows are smaller than your inflows, you did something wrong. If it says cash <strong>provided</strong>, more cash came in. (The choices often show the amount without a minus sign, because the word “used” says it already.)</p>
+<p>Then ask what each number <em>is</em>. A list often contains numbers that nobody needs: a par value, a book value, a dividend declared, interest paid.</p>
+<h3 class="subsection-title">9.2 Which Section First?<span class="vlinks"><a class="slink" href="../lectures/l04.html#21" target="_blank" rel="noopener" title="Lecture 4, slide 21: Investing: what was bought, and the depreciation">Slides: Lecture 4</a></span></h3>
+<p>On the statement, operating activities stand first. But when you build a whole statement, do investing and financing <strong>first</strong>. Why? Look at what you need for the indirect method: the gains, the losses, and the depreciation expense. You find them while you work on the long-term assets.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The order of work"><table class="data"><caption>The order of work</caption>
+<thead><tr><th scope="col">Step</th><th scope="col">Look at</th><th scope="col">What you get</th></tr></thead><tbody>
+<tr><td>1. Investing</td><td>Long-term assets and accumulated depreciation</td><td>The investing section. Also the gains, the losses, and the depreciation for step 3</td></tr>
+<tr><td>2. Financing</td><td>Debt, dividends payable, and equity</td><td>The financing section</td></tr>
+<tr><td>3. Operating</td><td>Net income, and every account that is left</td><td>The operating section</td></tr>
+<tr><td>4. Proof</td><td>Cash</td><td>The three sections, and the effect of exchange rates if there is one, must add up to Δ cash</td></tr>
+</tbody></table></div>
+<h3 class="subsection-title">9.3 A Complete Problem: Quillan Ceramics<span class="vlinks"><a class="slink" href="../lectures/l04.html#17" target="_blank" rel="noopener" title="Lecture 4, slide 17: Altamaha Company: the balance sheets">Slides: Lecture 4</a></span></h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Quillan Ceramics</div>
+<p>Quillan buys finished tiles and sells them to home builders. Here are its balance sheets, its income statement, and the facts of the year. Build the statement of cash flows for 2028 with the indirect method.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Balance sheets, December 31"><table class="data"><caption>Balance sheets, December 31</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">2028</th><th class="n" scope="col">2027</th><th class="n" scope="col">Δ</th></tr></thead><tbody>
+<tr><td>Cash</td><td class="n">87,500</td><td class="n">48,000</td><td class="n">39,500</td></tr>
+<tr><td>Accounts receivable</td><td class="n">64,000</td><td class="n">52,000</td><td class="n">12,000</td></tr>
+<tr><td>Inventory</td><td class="n">71,000</td><td class="n">79,000</td><td class="n">(8,000)</td></tr>
+<tr><td>Investment in Tarn Clay Co.</td><td class="n">46,000</td><td class="n">40,000</td><td class="n">6,000</td></tr>
+<tr><td>Land</td><td class="n">55,000</td><td class="n">30,000</td><td class="n">25,000</td></tr>
+<tr><td>Equipment</td><td class="n">210,000</td><td class="n">180,000</td><td class="n">30,000</td></tr>
+<tr><td>Accumulated depreciation</td><td class="n">(96,000)</td><td class="n">(90,000)</td><td class="n">(6,000)</td></tr>
+<tr><td>Patent</td><td class="n">15,000</td><td class="n">18,000</td><td class="n">(3,000)</td></tr>
+<tr class="tot"><td>Total assets</td><td class="n">452,500</td><td class="n">357,000</td><td class="n">95,500</td></tr>
+<tr><td>Accounts payable (for inventory)</td><td class="n">38,000</td><td class="n">44,000</td><td class="n">(6,000)</td></tr>
+<tr><td>Accrued liabilities (for operating expenses)</td><td class="n">13,000</td><td class="n">9,000</td><td class="n">4,000</td></tr>
+<tr><td>Income taxes payable</td><td class="n">5,000</td><td class="n">3,000</td><td class="n">2,000</td></tr>
+<tr><td>Dividends payable</td><td class="n">6,000</td><td class="n">4,000</td><td class="n">2,000</td></tr>
+<tr><td>Long-term bank loan</td><td class="n">80,000</td><td class="n">60,000</td><td class="n">20,000</td></tr>
+<tr><td>Deferred tax liability</td><td class="n">12,000</td><td class="n">10,500</td><td class="n">1,500</td></tr>
+<tr><td>Common stock, par $5</td><td class="n">68,000</td><td class="n">60,000</td><td class="n">8,000</td></tr>
+<tr><td>Additional paid-in capital</td><td class="n">92,000</td><td class="n">60,000</td><td class="n">32,000</td></tr>
+<tr><td>Retained earnings</td><td class="n">138,500</td><td class="n">106,500</td><td class="n">32,000</td></tr>
+<tr class="tot"><td>Total liabilities and equity</td><td class="n">452,500</td><td class="n">357,000</td><td class="n">95,500</td></tr>
+</tbody></table></div>
+<div class="tscroll" tabindex="0" role="region" aria-label="Income statement, 2028"><table class="data"><caption>Income statement, 2028</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Sales revenue</td><td class="n">480,000</td></tr>
+<tr><td>Cost of goods sold</td><td class="n">(290,000)</td></tr>
+<tr><td>Operating expenses (with depreciation and patent amortization)</td><td class="n">(123,000)</td></tr>
+<tr><td>Equity in earnings of Tarn Clay Co.</td><td class="n">9,000</td></tr>
+<tr><td>Loss on sale of equipment</td><td class="n">(5,000)</td></tr>
+<tr><td>Interest expense</td><td class="n">(4,000)</td></tr>
+<tr><td>Income tax expense</td><td class="n">(15,000)</td></tr>
+<tr class="tot"><td>Net income</td><td class="n">52,000</td></tr>
+</tbody></table></div>
+<p><strong>The facts of the year</strong></p>
+<ul>
+  <li>Equipment with a cost of $40,000 and accumulated depreciation of $28,000 was sold for cash. New equipment was bought for cash.</li>
+  <li>Quillan issued 1,000 of its shares to buy land. On that day, the shares had a fair value of $25 each. It issued another 600 shares for $25 each in cash.</li>
+  <li>It borrowed $35,000 from the bank and paid back $15,000 of principal.</li>
+  <li>It owns 25% of Tarn Clay and uses the equity method. Tarn Clay paid Quillan an ordinary cash dividend of $3,000.</li>
+  <li>Quillan declared dividends of $20,000.</li>
+  <li>There were no bad debts, no purchases of patents, and no other transactions in the long-term accounts. The whole change in the deferred tax liability went through income tax expense.</li>
+</ul>
+</div>
+<p>Look at cash first: 87,500 − 48,000 = <strong>39,500</strong>. We know the answer before we start. We only have to find the way.</p>
+<p><strong>Step 1, investing.</strong> Mark everything that has to do with long-term assets: the land, the equipment, the accumulated depreciation, the patent, Tarn Clay, and the loss. Then write the entry for the sale and draw the T-account for the equipment. Keep a pencil in your hand.</p>
+<div class="callout quick-check" id="qc-1-16" data-min="4">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 16</div>
+<p class="qc-q">What is Quillan’s net cash used in investing activities?</p>
+<ul class="choices two">
+  <li><b>A.</b> $23,000</li>
+  <li><b>B.</b> $58,000</li>
+  <li class="correct"><b>C.</b> $63,000</li>
+  <li><b>D.</b> $88,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $63,000.</b> Sold: book value 12,000 − loss 5,000 = 7,000 in cash. Bought: 180,000 − 40,000 + ? = 210,000, so 70,000. Net: 70,000 − 7,000 = 63,000. The land was bought with shares: noncash.</p>
+<ul class="why">
+  <li><b>A.</b> This uses the change in the account, 30,000, as the purchases.</li>
+  <li><b>B.</b> This uses the book value of 12,000 as the cash from the sale. But the equipment was sold at a loss.</li>
+  <li><b>D.</b> This includes the land of 25,000. Quillan paid for it with shares, not with cash.</li>
+</ul></div>
+</div>
+<p>While you are there, find the depreciation: 90,000 − 28,000 + <strong>?</strong> = 96,000, so <strong>$34,000</strong>. The patent account went down by 3,000, and nothing was bought or sold: amortization of <strong>$3,000</strong>. Keep both for step 3.</p>
+<p>And Tarn Clay? The investment rose by 6,000, but did Quillan pay anything for it? No. This is its share of the income, 9,000, less the dividend, 3,000. So there is no line in investing.</p>
+<p><strong>Step 2, financing.</strong> The bank loan, the shares, and the dividends. Draw the T-account for dividends payable.</p>
+<div class="callout quick-check" id="qc-1-17" data-min="4">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 17</div>
+<p class="qc-q">What is Quillan’s net cash provided by financing activities?</p>
+<ul class="choices two">
+  <li><b>A.</b> $5,000</li>
+  <li><b>B.</b> $15,000</li>
+  <li class="correct"><b>C.</b> $17,000</li>
+  <li><b>D.</b> $42,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $17,000.</b> Loan +35,000 and −15,000. Shares for cash: 600 × 25 = +15,000. Dividends paid: 4,000 + 20,000 − 6,000 = 18,000, an outflow. Together: 35,000 − 15,000 + 15,000 − 18,000 = 17,000.</p>
+<ul class="why">
+  <li><b>A.</b> This counts only the par value of the 600 shares, 3,000. Quillan received the whole 15,000.</li>
+  <li><b>B.</b> This uses the dividends declared, 20,000. Only 18,000 was paid.</li>
+  <li><b>D.</b> This counts the 1,000 shares for the land as 25,000 of cash. No cash came in.</li>
+</ul></div>
+</div>
+<p><strong>Step 3, operating.</strong> Start with net income and use the equation. Which accounts are left? Receivables, inventory, accounts payable, accrued liabilities, income taxes payable, and the deferred tax liability.</p>
+<div class="callout quick-check" id="qc-1-18" data-min="4">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 18</div>
+<p class="qc-q">What is Quillan’s net cash provided by operating activities?</p>
+<ul class="choices two">
+  <li><b>A.</b> $57,500</li>
+  <li><b>B.</b> $75,500</li>
+  <li><b>C.</b> $82,500</li>
+  <li class="correct"><b>D.</b> $85,500</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. $85,500.</b> 52,000 + 34,000 + 3,000 + 5,000 − 9,000 + 3,000 − 12,000 + 8,000 − 6,000 + 4,000 + 2,000 + 1,500 = 85,500.</p>
+<ul class="why">
+  <li><b>A.</b> This uses the change in accumulated depreciation, 6,000. The expense is 34,000.</li>
+  <li><b>B.</b> This subtracts the loss of 5,000. A loss is added back.</li>
+  <li><b>C.</b> This takes out the equity in earnings of 9,000, but it forgets to put in the dividend of 3,000.</li>
+</ul></div>
+</div>
+<p>Here is the whole statement on one page. Cover it, work from the top to the bottom, and compare.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Quillan Ceramics, statement of cash flows for 2028"><table class="data"><caption>Quillan Ceramics, statement of cash flows for 2028</caption>
+<thead><tr><th scope="col"></th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Net income</td><td class="n">52,000</td></tr>
+<tr><td>Depreciation</td><td class="n">34,000</td></tr>
+<tr><td>Amortization of the patent</td><td class="n">3,000</td></tr>
+<tr><td>Loss on sale of equipment</td><td class="n">5,000</td></tr>
+<tr><td>Equity in earnings of Tarn Clay</td><td class="n">(9,000)</td></tr>
+<tr><td>Dividend received from Tarn Clay</td><td class="n">3,000</td></tr>
+<tr><td>Accounts receivable</td><td class="n">(12,000)</td></tr>
+<tr><td>Inventory</td><td class="n">8,000</td></tr>
+<tr><td>Accounts payable</td><td class="n">(6,000)</td></tr>
+<tr><td>Accrued liabilities</td><td class="n">4,000</td></tr>
+<tr><td>Income taxes payable</td><td class="n">2,000</td></tr>
+<tr><td>Deferred tax liability</td><td class="n">1,500</td></tr>
+<tr class="hi"><td>Net cash provided by operating activities</td><td class="n">85,500</td></tr>
+<tr><td>Purchase of equipment</td><td class="n">(70,000)</td></tr>
+<tr><td>Sale of equipment</td><td class="n">7,000</td></tr>
+<tr class="hi"><td>Net cash used in investing activities</td><td class="n">(63,000)</td></tr>
+<tr><td>Borrowed from a bank</td><td class="n">35,000</td></tr>
+<tr><td>Principal paid on the bank loan</td><td class="n">(15,000)</td></tr>
+<tr><td>Shares issued for cash</td><td class="n">15,000</td></tr>
+<tr><td>Dividends paid</td><td class="n">(18,000)</td></tr>
+<tr class="hi"><td>Net cash provided by financing activities</td><td class="n">17,000</td></tr>
+<tr class="tot"><td>Net increase in cash</td><td class="n">39,500</td></tr>
+<tr><td>Cash, January 1</td><td class="n">48,000</td></tr>
+<tr class="tot"><td>Cash, December 31</td><td class="n">87,500</td></tr>
+</tbody></table></div>
+<p>Below the statement, Quillan discloses the <strong>noncash activities</strong> (land of $25,000 bought with shares, and, if it is important, the $6,000 of dividends that are not paid yet), the <strong>interest paid</strong> ($4,000, because there is no interest payable and no discount), and the <strong>income taxes paid</strong> with their parts. The problem does not give the parts, only the total: 15,000 − 2,000 − 1,500 = $11,500.</p>
+<p>With the direct method, the operating section has these lines. The total must be the same.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Quillan Ceramics, operating activities, direct method"><table class="data"><caption>Quillan Ceramics, operating activities, direct method</caption>
+<thead><tr><th scope="col"></th><th scope="col">How</th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Collected from customers</td><td>480,000 − 12,000</td><td class="n">468,000</td></tr>
+<tr><td>Dividend received</td><td>From Tarn Clay</td><td class="n">3,000</td></tr>
+<tr><td>Paid to suppliers</td><td>290,000 − 8,000 + 6,000</td><td class="n">(288,000)</td></tr>
+<tr><td>Paid for operating expenses</td><td>123,000 − 34,000 − 3,000 − 4,000</td><td class="n">(82,000)</td></tr>
+<tr><td>Interest paid</td><td>4,000</td><td class="n">(4,000)</td></tr>
+<tr><td>Income taxes paid</td><td>15,000 − 2,000 − 1,500</td><td class="n">(11,500)</td></tr>
+<tr class="tot"><td>Net cash provided by operating activities</td><td></td><td class="n">85,500</td></tr>
+</tbody></table></div>
+<h3 class="subsection-title">9.4 What the Proof Does Not Find<span class="vlinks"><a class="slink" href="../lectures/l04.html#28" target="_blank" rel="noopener" title="Lecture 4, slide 28: The proof">Slides: Lecture 4</a></span></h3>
+<p>The three sections add up to 39,500, the change in cash from the balance sheet. So is everything right? Not always. The proof finds a wrong amount. It does not find an item in the wrong <em>section</em>, and it does not find two mistakes that cancel each other.</p>
+<div class="tryit" id="try-err">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Make a mistake on purpose</div>
+<p>Quillan’s statement with one wrong step. Does the proof find it? Δ cash on the balance sheet is 39,500.</p>
+<div class="ctl"><label for="er-m">The mistake</label><select id="er-m"></select></div>
+<table><thead><tr><th scope="col">Section</th><th class="n" scope="col">Correct</th><th class="n" scope="col">With the mistake</th></tr></thead>
+<tbody><tr><td>Operating</td><td class="n">85,500</td><td class="n" id="er-o">85,500</td></tr>
+<tr><td>Investing</td><td class="n">(63,000)</td><td class="n" id="er-i">(63,000)</td></tr>
+<tr><td>Financing</td><td class="n">17,000</td><td class="n" id="er-f">17,000</td></tr>
+<tr class="tot"><td>Change in cash</td><td class="n">39,500</td><td class="n" id="er-t">39,500</td></tr></tbody></table>
+<p class="say" id="er-s" aria-live="polite">No mistake. The three sections add up to the change in cash.</p>
+</div>
+<h3 class="subsection-title">9.5 Eight Traps<span class="vlinks"><a class="slink" href="../lectures/l05.html#5" target="_blank" rel="noopener" title="Lecture 5, slide 5: Where does it go?">Slides: Lecture 5</a></span></h3>
+<p>Almost every wrong answer in this chapter comes from one of these.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Eight traps"><table class="data"><caption>Eight traps</caption>
+<thead><tr><th scope="col">The trap</th><th scope="col">The right way</th></tr></thead><tbody>
+<tr><td>1. The gain in the investing section</td><td>Investing shows the <strong>cash received</strong>. If the whole price is paid in cash, this is book value plus gain, or minus loss</td></tr>
+<tr><td>2. The change in accumulated depreciation as the expense</td><td>If an asset was sold, use the T-account. The <strong>plug</strong> is the expense</td></tr>
+<tr><td>3. The book value of a sold asset in the asset account</td><td>What leaves the asset account is the <strong>cost</strong></td></tr>
+<tr><td>4. Dividends declared</td><td>Financing shows the dividends <strong>paid</strong></td></tr>
+<tr><td>5. A short-term bank loan in the operating section</td><td>It is current, but it is <strong>financing</strong>. The same holds for the current portion of long-term debt</td></tr>
+<tr><td>6. A noncash purchase in the three sections</td><td>Only the <strong>cash part</strong> goes into a section. The rest is disclosed</td></tr>
+<tr><td>7. Buying a cash equivalent as investing</td><td>It is not reported. Cash only changes its form</td></tr>
+<tr><td>8. Bad debt expense added back, and the <em>net</em> change in receivables subtracted</td><td>Use <strong>one way</strong>: only the net change, or the expense and the change before bad debts</td></tr>
+</tbody></table></div>
+
+<h2 class="section-title" id="sec-practice">10. Practice Problems in the Lecture Slides</h2>
+<p>The slides of Lectures 1 to 5 contain more practice questions, and these longer problems with full solutions:</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Longer problems"><table class="data"><caption>Longer problems</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Problem</th></tr></thead><tbody>
+<tr><td>Sort the cash flows of a year, and build a short statement</td><td><a href="../lectures/l01.html#36" target="_blank" rel="noopener" title="Lecture 1, slide 36: Exercise: Riverwalk Company">Riverwalk Company (Lecture 1)</a></td></tr>
+<tr><td>A whole operating section with the indirect method</td><td><a href="../lectures/l02.html#28" target="_blank" rel="noopener" title="Lecture 2, slide 28: Cox Retail: the facts">Cox Retail (Lecture 2)</a></td></tr>
+<tr><td>Find the depreciation, the loss, and the equity method adjustment</td><td><a href="../lectures/l02.html#32" target="_blank" rel="noopener" title="Lecture 2, slide 32: Exercise: Ogeechee Company">Ogeechee Company (Lecture 2)</a></td></tr>
+<tr><td>The retail company of the second row again, with the direct method, and its investing section</td><td><a href="../lectures/l03.html#11" target="_blank" rel="noopener" title="Lecture 3, slide 11: Cox Retail: the facts">Cox Retail (Lecture 3)</a></td></tr>
+<tr><td>Direct method, check with the indirect method, investing</td><td><a href="../lectures/l03.html#33" target="_blank" rel="noopener" title="Lecture 3, slide 33: Exercise: PTE, Inc.">PTE, Inc. (Lecture 3)</a></td></tr>
+<tr><td>A whole statement from two balance sheets</td><td><a href="../lectures/l04.html#17" target="_blank" rel="noopener" title="Lecture 4, slide 17: Altamaha Company: the balance sheets">Altamaha Company (Lecture 4)</a></td></tr>
+<tr><td>A sale, a purchase, and two sections</td><td><a href="../lectures/l05.html#19" target="_blank" rel="noopener" title="Lecture 5, slide 19: Karr, Inc.: the facts">Karr, Inc. (Lecture 5)</a></td></tr>
+<tr><td>A wrong statement with seven mistakes to find</td><td><a href="../lectures/l05.html#24" target="_blank" rel="noopener" title="Lecture 5, slide 24: Ocmulgee Company: what is wrong here?">Ocmulgee Company (Lecture 5)</a></td></tr>
+</tbody></table></div>
+<div class="chapter-summary">
+<h2>Chapter Summary</h2>
+<ul>
+<li>Net income and cash are not the same. The <strong>statement of cash flows</strong> reports the cash receipts and payments of a period. It explains the change in cash and cash equivalents, and this includes restricted amounts.</li>
+<li>The <strong>balance sheet is the map</strong>: most current items are operating, noncurrent assets are investing, noncurrent liabilities and contributed capital are financing. Short-term bank loans, the current portion of long-term debt, and dividends payable are financing, although they are current. Securities that the company bought to sell them again soon are operating.</li>
+<li>A <strong>cash equivalent</strong> is a highly liquid investment that can quickly be turned into a known amount of cash, with hardly any risk from interest rates. In general, this means three months or less to maturity on the day of the purchase. The company’s policy must include it. Buying one is not reported.</li>
+<li>Under U.S. GAAP, interest received, interest paid, and ordinary dividends received are <strong>operating</strong>. Dividends paid are <strong>financing</strong>. (Capitalized interest is investing.)</li>
+<li><strong>Noncash</strong> investing and financing activities are disclosed. They never stand in the three sections.</li>
+<li><strong>Indirect method:</strong> start with net income. Add back depreciation. Take out gains and losses if their cash is investing or financing. Correct the other differences between net income and operating cash (equity method, bond discount or premium). Then subtract Δ operating assets and add Δ operating liabilities. Count each difference only once.</li>
+<li><strong>Equity method:</strong> subtract our share of the income, and add the ordinary dividends received (a return on the investment). <strong>Bond discount</strong> on bonds payable: add the amortization. The other three cases follow from it.</li>
+<li><strong>Direct method:</strong> one worksheet entry for each cash line. Income statement accounts with their amount, balance sheet accounts with the part of their change that belongs to this line, and cash is the plug. For the allowance and accumulated depreciation, use the expense of the year, not the change.</li>
+<li>Find missing numbers with <strong>T-accounts</strong>: the depreciation expense, the capital expenditures, the dividends declared, and the dividends paid.</li>
+<li>Build a whole statement in this order: investing, financing, operating, proof. The proof does not find an item in the wrong section.</li>
+</ul>
+</div>
+
+<div class="glossary">
+<h2>Key Terms</h2>
+<dl>
+<dt>Capital expenditures</dt><dd>Payments for property, plant, and equipment. An investing outflow.</dd>
+<dt>Cash equivalent</dt><dd>A short-term, highly liquid investment that can quickly be turned into a known amount of cash, with hardly any risk from interest rates. In general, this means a maturity of three months or less on the day of the purchase. The company’s policy says which of these investments it treats as cash equivalents.</dd>
+<dt>Delta (Δ)</dt><dd>The change in an account: ending balance less beginning balance.</dd>
+<dt>Direct method</dt><dd>It reports operating activities as cash receipts and cash payments. It needs a separate schedule from net income to operating cash.</dd>
+<dt>Dividends payable</dt><dd>A liability for dividends that are declared but not paid yet. Its payment is financing.</dd>
+<dt>Effect of exchange rate changes on cash</dt><dd>A separate line for the change in the dollar value of foreign money that the company holds.</dd>
+<dt>Equity method</dt><dd>The method for an investment with significant influence, but without control. The investor records its share of the income, and dividends reduce the investment account.</dd>
+<dt>Financing activities</dt><dd>Cash flows with owners and lenders: our own shares, dividends paid, and the principal of debt.</dd>
+<dt>Indirect method</dt><dd>It reports operating activities by correcting net income until only operating cash is left.</dd>
+<dt>Investing activities</dt><dd>Cash flows from buying and selling long-term assets and investments, and from making loans and collecting their principal.</dd>
+<dt>Noncash investing and financing activities</dt><dd>Important investing and financing transactions without cash. They are disclosed outside the three sections.</dd>
+<dt>Operating activities</dt><dd>The cash flows behind net income, and all cash flows that are not investing or financing.</dd>
+<dt>Plug</dt><dd>An amount that is found last, as what is missing in a T-account or an entry.</dd>
+<dt>Restricted cash</dt><dd>Cash held for a special purpose, which the company cannot use freely. It is a part of the total that the statement explains.</dd>
+<dt>Statement of cash flows</dt><dd>The financial statement that reports the cash receipts and cash payments of a period, sorted into operating, investing, and financing activities.</dd>
+</dl>
+</div>
+<script>
+(function () {
+  'use strict';
+  function $(id) { return document.getElementById(id); }
+  function put(id, text) { $(id).textContent = text; }
+  function n0(x) { return Math.abs(x).toLocaleString('en-US'); }
+  function par(x) { return x < 0 ? '(' + n0(x) + ')' : n0(x); }
+  function sg(x) { return (x > 0 ? '+' : x < 0 ? '−' : '') + n0(x); }
+  function on(ids, f) { ids.forEach(function (id) { $(id).addEventListener('input', f); $(id).addEventListener('change', f); }); f(); }
+  function say(id, head, text) {
+    var box = $(id), s = document.createElement('strong');
+    s.textContent = head; box.textContent = '';
+    box.appendChild(s); box.appendChild(document.createTextNode(' ' + text));
+  }
+  function fill(id, list) {
+    list.forEach(function (r, i) { var o = document.createElement('option'); o.value = String(i); o.textContent = r[0]; $(id).appendChild(o); });
+  }
+
+  /* 1. sort a transaction */
+  var names = { O: 'operating', I: 'investing', F: 'financing', D: 'in no section, but disclosed', N: 'no cash flow to report, and no disclosure as noncash' };
+  var items = [
+    ['Buying inventory for cash', 'O', 'Inventory is the daily business, no matter how much the company buys.'],
+    ['Buying a delivery truck for cash', 'I', 'A truck is a noncurrent asset.'],
+    ['Collecting interest on bonds of another company', 'O', 'Interest revenue is a part of net income.'],
+    ['Paying back the principal of a bank loan', 'F', 'The lender gets its money back.'],
+    ['Paying interest expense on a bank loan', 'O', 'Interest expense is a part of net income. Only the principal is financing.'],
+    ['Paying a cash dividend', 'F', 'The money goes to the owners. A dividend is not an expense.'],
+    ['Receiving an ordinary cash dividend from another company', 'O', 'An ordinary dividend is a return on our investment, so it is operating. Only dividends paid are financing.'],
+    ['Buying back our own shares', 'F', 'Our own shares: the money goes back to the owners.'],
+    ['Buying shares of another company to keep them', 'I', 'Somebody else’s shares, and not bought to be sold again soon.'],
+    ['Buying a three-month Treasury bill', 'N', 'It is a cash equivalent here. Cash only changes its form.'],
+    ['Recording depreciation', 'N', 'No cash moves. The indirect method only takes this expense out of net income again.'],
+    ['Buying land by signing a note to the seller', 'D', 'An investing and financing transaction without cash.'],
+    ['Drawing cash on a line of credit at the bank', 'F', 'It is a loan from the bank, even if it must be paid back soon.'],
+    ['Collecting the principal of a loan to another company', 'I', 'We lent the money, so getting it back is investing.'],
+    ['Converting our bonds payable into common stock', 'D', 'Debt becomes equity, and no cash moves.'],
+    ['Paying income taxes', 'O', 'In this chapter, all income taxes paid are operating.']
+  ];
+  fill('so-i', items);
+  on(['so-i', 'so-a'], function () {
+    var r = items[+$('so-i').value], a = $('so-a').value;
+    if (!a) put('so-s', 'Choose an answer.');
+    else if (a === r[1]) say('so-s', 'Correct: ' + names[a] + '.', r[2]);
+    else if (a === 'N' && r[1] === 'D') say('so-s', 'Only half right.', 'No cash moved, that is true. But this is an important investing or financing transaction, so it must be disclosed.');
+    else say('so-s', 'Not ' + names[a] + '.', 'Correct is: ' + names[r[1]] + '. ' + r[2]);
+  });
+  $('so-i').addEventListener('change', function () { $('so-a').value = ''; put('so-s', 'Choose an answer.'); });
+
+  /* 2. one sale, two sections: book value 15,000 */
+  on(['sa-p'], function () {
+    var p = +$('sa-p').value, g = p - 15000;
+    put('sa-o', '$' + n0(p)); put('sa-n', par(g)); put('sa-c', par(-g)); put('sa-i', n0(p)); put('sa-t', n0(p));
+    put('sa-s', g > 0 ? 'A gain of ' + n0(g) + ': ' + n0(p) + ' is more than the book value of 15,000. Subtract the gain in operating. Investing shows the whole ' + n0(p) + '.' :
+      g < 0 ? 'A loss of ' + n0(g) + ': ' + n0(p) + ' is less than the book value of 15,000. Add the loss back in operating. Investing shows the ' + n0(p) + ' that came in.' :
+      'The price is the book value. There is no gain and no loss, so operating needs no correction. Investing still shows 15,000.');
+  });
+
+  /* 3. the worksheet entry for cash from customers */
+  on(['cu-a', 'cu-u'], function () {
+    var a = +$('cu-a').value, u = +$('cu-u').value;
+    put('cu-ao', sg(a)); put('cu-uo', sg(u));
+    put('cu-ad', a > 0 ? n0(a) : ''); put('cu-ac', a < 0 ? n0(a) : '');
+    put('cu-uc', u > 0 ? n0(u) : ''); put('cu-ud', u < 0 ? n0(u) : '');
+    put('cu-c', n0(500000 - a + u));
+    put('cu-s', 'Start with sales. ' + (a > 0 ? 'Receivables went up by ' + n0(a) + ': subtract ' + n0(a) + '. ' :
+      a < 0 ? 'Receivables went down by ' + n0(a) + '. The change is negative, so it goes to the credit side: add ' + n0(a) + '. ' :
+      'Receivables did not change. ') +
+      (u > 0 ? 'Unearned revenue went up by ' + n0(u) + ': add ' + n0(u) + '.' :
+      u < 0 ? 'Unearned revenue went down by ' + n0(u) + '. The change is negative, so it goes to the debit side: subtract ' + n0(u) + '.' :
+      'Unearned revenue did not change.'));
+  });
+
+  /* 4. Quillan: one mistake at a time [text, operating, investing, financing, words] */
+  var errs = [
+    ['No mistake', 0, 0, 0, ''],
+    ['The new bank loan of 35,000 stands in operating', 35000, 0, -35000, 'The same 35,000 is missing in financing.'],
+    ['The change in accumulated depreciation (6,000) is used as the expense', -28000, 0, 0, 'The depreciation expense is 34,000. So 28,000 is missing.'],
+    ['The loss on the equipment is subtracted', -10000, 0, 0, 'The loss of 5,000 should be added back. The difference is two times 5,000.'],
+    ['The land is shown as bought for cash, and its shares as sold for cash', 0, -25000, 25000, 'Two wrong lines cancel each other. No cash came in, and no cash went out.'],
+    ['The dividends declared (20,000) are used', 0, 0, -2000, 'Only 18,000 was paid.'],
+    ['The interest paid of 4,000 stands in financing', 4000, 0, -4000, 'Interest paid is operating, but the total does not know that.'],
+    ['Investing shows the book value of the sold equipment (12,000), and the loss is forgotten', -5000, 5000, 0, 'Two mistakes of 5,000 cancel each other.']
+  ];
+  fill('er-m', errs);
+  on(['er-m'], function () {
+    var r = errs[+$('er-m').value], o = 85500 + r[1], i = -63000 + r[2], f = 17000 + r[3], t = o + i + f;
+    put('er-o', par(o)); put('er-i', par(i)); put('er-f', par(f)); put('er-t', par(t));
+    if (r === errs[0]) put('er-s', 'No mistake. The three sections add up to the change in cash.');
+    else if (t === 39500) say('er-s', 'The proof does not find it.', 'The total is still 39,500, but two sections are wrong. ' + r[4]);
+    else say('er-s', 'The proof finds it.', 'The total is ' + par(t) + ', not 39,500. ' + r[4]);
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>

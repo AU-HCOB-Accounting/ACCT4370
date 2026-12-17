@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ACCT 4370 Advanced Accounting, Fall 2027</title>
-  <meta name="description" content="Course page of ACCT 4370 Advanced Accounting at Augusta University, with the lecture notes.">
+  <meta name="description" content="Course page of ACCT 4370 Advanced Accounting at Augusta University, with the interactive textbook and the lecture notes.">
   <style>
   :root{--ink:#10233b;--navy:#1a3a5c;--blue:#2b579a;--gold:#d9ac4c;--paper:#f5f7fa;--text:#22303f;--soft:#526272;--line:#d7dee7;
     --ui:system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;--book:Georgia,"Times New Roman",serif;}
@@ -52,13 +52,11 @@
 
   main>section.in{padding-top:52px;padding-bottom:8px;}
   .chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px;}
-  .chapters a{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;
-    text-decoration:none;color:var(--text);transition:box-shadow .16s,border-color .16s;}
-  .chapters a:hover,.notes a:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13);}
-  .chapters b{font-weight:600;color:var(--soft);}
-  .chapters a>span{font:700 1.2rem/1.35 var(--ui);color:var(--navy);margin:2px 0 10px;}
-  .chapters i,.notes i{font-style:normal;font-size:.875rem;color:var(--soft);}
-  .chapters i{margin-top:auto;}
+  .chapters li{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px 14px;}
+  .chapters h3{font:700 1.2rem/1.35 var(--ui);color:var(--navy);margin-bottom:10px;text-wrap:balance;}
+  .chapters h3 b{display:block;font:600 1rem/1.55 var(--ui);color:var(--soft);}
+  .chapters p{margin-top:auto;display:flex;flex-wrap:wrap;gap:0 22px;}
+  .chapters p a{padding:5px 0;text-underline-offset:3px;}
 
   .back{margin-bottom:10px;}
   .back a{color:#fff;font-weight:600;text-decoration:none;}
@@ -73,8 +71,15 @@
     border:1px solid var(--line);border-radius:10px;padding:15px 18px;text-decoration:none;color:var(--text);}
   .notes b{font-weight:600;color:var(--soft);}
   .notes a>span{font:700 1.08rem/1.35 var(--ui);color:var(--navy);}
-  .notes i{white-space:nowrap;}
+  .notes a:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13);}
+  .notes i{font-style:normal;font-size:.875rem;color:var(--soft);white-space:nowrap;}
   .notes em{grid-column:2/-1;font-style:normal;font-size:.925rem;color:var(--soft);}
+  .read{margin-top:8px;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 24px;}
+  .read a{padding:5px 0;text-underline-offset:3px;}
+  .ask{font:400 1.2rem/1.45 var(--book);color:var(--soft);margin-top:4px;}
+  .toc{columns:2;column-gap:40px;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 20px;}
+  .toc a{display:block;padding:6px 0;break-inside:avoid;text-decoration:none;}
+  .toc a:hover{text-decoration:underline;text-underline-offset:3px;}
   .how{display:grid;gap:10px;margin-top:16px;max-width:52rem;}
 
   footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem;}
@@ -98,12 +103,13 @@
     .entries li>*{padding:14px 0;}
     .entries li>*>span{font-size:.875rem;}
     .chapters,footer .in{grid-template-columns:1fr;}
+    .toc{columns:1;padding:10px 16px;}
     .notes a{grid-template-columns:minmax(0,1fr) auto;}
     .notes a>span,.notes em{grid-column:1/-1;}
     .notes i{grid-row:1;grid-column:2;}
   }
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.go,.chapters a{transition:none;}}
-  @media print{.hero,footer{background:#fff;color:#000;}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.go{transition:none;}}
+  @media print{.hero,.hero *,footer,footer *{background:none!important;color:#000!important;}}
 </style>
 </head>
 <body>
@@ -112,14 +118,14 @@
 <header class="hero"><div class="in">
   <div class="title"><h1>Advanced Accounting</h1><p>Fall 2027</p></div>
   <div class="t">
-    <nav class="left" aria-label="Course"><ul class="entries" role="list"><li><a href="lecture-notes.html"><b>Lecture <span class="keep">Notes<span class="go" aria-hidden="true">&rarr;</span></span></b><span>26 lectures, with practice questions and solved problems</span></a></li><li><div class="soon"><b>D2L</b><span>Not open yet</span></div></li><li><div class="soon"><b>Interactive Textbook</b><span>In preparation</span></div></li><li><div class="soon"><b>Syllabus</b><span>Not posted yet</span></div></li></ul></nav>
+    <nav class="left" aria-label="Course"><ul class="entries" role="list"><li><a href="textbook.html"><b>Interactive <span class="keep">Textbook<span class="go" aria-hidden="true">&rarr;</span></span></b><span>6 chapters, with 114 Quick Checks and tools to try</span></a></li><li><a href="lecture-notes.html"><b>Lecture <span class="keep">Notes<span class="go" aria-hidden="true">&rarr;</span></span></b><span>26 lectures, with practice questions and solved problems</span></a></li><li><div class="soon"><b>D2L</b><span>Not open yet</span></div></li><li><div class="soon"><b>Syllabus</b><span>Not posted yet</span></div></li></ul></nav>
     <section class="right" aria-labelledby="schedule-h"><h2 id="schedule-h">Schedule</h2><p>Not posted yet.</p></section>
   </div>
 </div></header>
 <main>
   <section class="in" id="chapters" aria-labelledby="chapters-h">
     <h2 id="chapters-h">The course in six chapters</h2>
-    <ol class="chapters" role="list"><li><a href="lecture-notes.html#ch1"><b>Chapter 1</b><span>Statement of Cash <span class="keep">Flows<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 1 to 5</i></a></li><li><a href="lecture-notes.html#ch2"><b>Chapter 2</b><span>Accounting Change and Error <span class="keep">Correction<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 6 and 7</i></a></li><li><a href="lecture-notes.html#ch3"><b>Chapter 3</b><span>Foreign <span class="keep">Currency<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 8 and 9</i></a></li><li><a href="lecture-notes.html#ch4"><b>Chapter 4</b><span>Revenue Recognition: Long-Term <span class="keep">Contracts<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 10 to 12</i></a></li><li><a href="lecture-notes.html#ch5"><b>Chapter 5</b><span>Business <span class="keep">Combination<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 13 to 17</i></a></li><li><a href="lecture-notes.html#ch6"><b>Chapter 6</b><span>Consolidated Financial <span class="keep">Statements<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 18 to 26</i></a></li></ol>
+    <ol class="chapters" role="list"><li><h3><b>Chapter 1</b> Statement of Cash Flows</h3><p><a href="textbook/ch01.html">Read Chapter <span class="keep">1<span class="go" aria-hidden="true">&rarr;</span></span></a><a href="lecture-notes.html#ch1">Lectures 1 to <span class="keep">5<span class="go" aria-hidden="true">&rarr;</span></span></a></p></li><li><h3><b>Chapter 2</b> Accounting Changes and Error Corrections</h3><p><a href="textbook/ch02.html">Read Chapter <span class="keep">2<span class="go" aria-hidden="true">&rarr;</span></span></a><a href="lecture-notes.html#ch2">Lectures 6 and <span class="keep">7<span class="go" aria-hidden="true">&rarr;</span></span></a></p></li><li><h3><b>Chapter 3</b> Foreign Currency</h3><p><a href="textbook/ch03.html">Read Chapter <span class="keep">3<span class="go" aria-hidden="true">&rarr;</span></span></a><a href="lecture-notes.html#ch3">Lectures 8 and <span class="keep">9<span class="go" aria-hidden="true">&rarr;</span></span></a></p></li><li><h3><b>Chapter 4</b> Revenue Recognition: Long-Term Contracts</h3><p><a href="textbook/ch04.html">Read Chapter <span class="keep">4<span class="go" aria-hidden="true">&rarr;</span></span></a><a href="lecture-notes.html#ch4">Lectures 10 to <span class="keep">12<span class="go" aria-hidden="true">&rarr;</span></span></a></p></li><li><h3><b>Chapter 5</b> Business Combinations</h3><p><a href="textbook/ch05.html">Read Chapter <span class="keep">5<span class="go" aria-hidden="true">&rarr;</span></span></a><a href="lecture-notes.html#ch5">Lectures 13 to <span class="keep">17<span class="go" aria-hidden="true">&rarr;</span></span></a></p></li><li><h3><b>Chapter 6</b> Consolidated Financial Statements</h3><p><a href="textbook/ch06.html">Read Chapter <span class="keep">6<span class="go" aria-hidden="true">&rarr;</span></span></a><a href="lecture-notes.html#ch6">Lectures 18 to <span class="keep">26<span class="go" aria-hidden="true">&rarr;</span></span></a></p></li></ol>
   </section>
 </main>
 <footer><div class="in">
