@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 4370 Lecture 22 — Sales inside the Group: Inventory</title>
+<meta name="description" content="Revenues and expenses between a parent and its subsidiary, and the profit that is still in the inventory. Two steps for every case, with problems.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 4370 · Lecture 22">
+<div id="stage">
+
+<section class="slide cover">
+  <div class="c-text">
+    <p class="kicker">ACCT 4370 · Advanced Accounting</p>
+    <h1>Sales inside the Group: <span class="soft">Inventory</span></h1>
+    <p class="c-sub">Chapter 6, part 5 — what comes in, what goes out, and the profit in between</p>
+  </div>
+  <div class="c-who">
+    <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+    <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Today</h2>
+  <p class="sub">What you will be able to do at the end of this lecture</p>
+  <ol class="steps">
+    <li>Say which sales count for the group, and which do not.</li>
+    <li>Build the elimination from a table: <b>should be</b>, <b>what is</b>, difference.</li>
+    <li>Write the same elimination faster, in <b>two steps</b>.</li>
+    <li>Find the <b>profit that is still inside</b> when a part of the goods has been sold.</li>
+    <li>Solve problems with a markup, and problems that give only totals.</li>
+  </ol>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 1</p>
+  <h2>Nobody sells to itself</h2>
+  <p class="sub">Only what comes in and what goes out counts.</p>
+  <ul>
+    <li>One group, one boundary</li>
+    <li>Services, interest, rent</li>
+    <li>Practice 1</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Nobody sells to itself</p>
+  <h2>One group, one boundary</h2>
+  <p class="sub">P buys goods for 8,000 and sells them to S for 12,000. S sells them to a customer for 14,000</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="The boundary of the group (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 236" role="img" aria-label="A supplier sells goods to P for 8,000. Inside the dashed boundary of the group, P sells them to S for 12,000. S sells them to an outside customer for 14,000.">
+      <g class="frag" data-step="1">
+      <rect class="bx" x="10" y="78" width="160" height="74"/>
+      <text class="tb m" x="90" y="122">Supplier</text>
+      <rect class="bx" x="990" y="78" width="160" height="74"/>
+      <text class="tb m" x="1070" y="122">Customer</text>
+      <path class="ln-d" d="M290 16 H870 V214 H290 Z"/>
+      <text class="ts m" x="580" y="42">the group</text>
+      <rect class="bx-n" x="330" y="78" width="160" height="74"/>
+      <text class="tw m" x="410" y="122">P</text>
+      <rect class="bx-t" x="670" y="78" width="160" height="74"/>
+      <text class="tb m" x="750" y="122">S</text>
+      </g>
+      <g class="frag" data-step="2">
+      <path class="ln" d="M170 115 H316"/><path class="hd" d="M314 107 V123 L328 115 Z"/>
+      <text class="tb m" x="230" y="102">8,000</text>
+      <text class="ts m" x="230" y="144">comes in</text>
+      <path class="ln" d="M830 115 H976"/><path class="hd" d="M974 107 V123 L988 115 Z"/>
+      <text class="tb m" x="930" y="102">14,000</text>
+      <text class="ts m" x="930" y="144">goes out</text>
+      </g>
+      <g class="frag" data-step="3">
+      <path class="ln-g" d="M490 115 H656"/><path class="hd-g" d="M654 107 V123 L668 115 Z"/>
+      <text class="tg m" x="580" y="102">12,000</text>
+      <text class="tg m" x="580" y="144">inside</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">For the group</span>Sales 14,000. Cost of goods sold 8,000. Gross profit 6,000.</div>
+  </div>
+  <div>
+  <div class="box warn frag" data-step="3"><span class="lbl">Does not count</span>The 12,000 went from one pocket to the other. But both books have recorded it. So we have to take it out.</div>
+  </div>
+  </div>
+  <p class="note">A sale between two subsidiaries of P is an inside sale, too. A company that P does not consolidate is an outsider on this worksheet.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Nobody sells to itself</p>
+  <h2>Services, interest, rent</h2>
+  <p class="sub">P bills S 10,000 for accounting services. S records an expense</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>The elimination</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Service Revenue (P)</td><td class="n">10,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Service Expense (S)</td><td class="n"></td><td class="n">10,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="1"><span class="lbl">Both go out</span>The debit takes away the revenue. The credit takes away the expense.</div>
+  </div>
+  <div>
+  <table class="sm">
+    <caption>The same entry for</caption>
+    <thead><tr><th scope="col">Revenue of one</th><th scope="col">Expense of the other</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Interest income</td><td>Interest expense</td></tr>
+      <tr class="frag" data-step="2"><td>Rent income</td><td>Rent expense</td></tr>
+      <tr class="frag" data-step="2"><td>Management fees</td><td>Administrative expense</td></tr>
+    </tbody>
+  </table>
+  </div>
+  </div>
+  <div class="box emph frag" data-step="3"><span class="lbl">Net income does not change. Why bother?</span>Without the entry, revenues <b>and</b> expenses of the group are too large by 10,000. Nobody outside has paid this money.</div>
+  <p class="note">This works when the buyer has recorded an <b>expense</b>. When the amount is in an asset, like inventory, there can be a profit in the asset. This is the rest of the lecture.</p>
+</section>
+
+<section class="slide">
+  <h2>Practice — rent between P and S</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 1</span>P owns <b>80%</b> of S. P's revenues are <b>$900,000</b>. They include <b>$30,000</b> of rent from S. S's revenues are <b>$400,000</b>, all from outsiders. How much are the consolidated revenues?</p>
+  <ul class="choices two">
+    <li><b>A.</b> $1,190,000</li>
+    <li class="correct"><b>B.</b> $1,270,000</li>
+    <li><b>C.</b> $1,276,000</li>
+    <li><b>D.</b> $1,300,000</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> 900,000 + 400,000 − 30,000 = 1,270,000. All of S's revenues come in, and all of the internal rent goes out.</p>
+    <p>A takes only 80% of S's revenues. C takes out only 80% of the rent. D forgets the rent.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 2</p>
+  <h2>One table explains it</h2>
+  <p class="sub">What should the group show, and what do the books show?</p>
+  <ul>
+    <li>P sells goods to S</li>
+    <li>Where are the 4,000?</li>
+    <li>The table, and the entry</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · One table explains it</p>
+  <h2>P sells goods to S</h2>
+  <p class="sub">The goods cost P 8,000. The price for S is 12,000, in cash. At the end of the year, S still has <b>all</b> of them</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>P's books</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Cash</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Sales</td><td class="n"></td><td class="n">12,000</td></tr>
+      <tr class="gap"><td colspan="3"></td></tr>
+      <tr class="frag" data-step="1"><td>Cost of Goods Sold</td><td class="n">8,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Inventory</td><td class="n"></td><td class="n">8,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="je compact">
+    <caption>S's books</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Inventory</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Cash</td><td class="n"></td><td class="n">12,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="2"><span class="lbl">P's price is S's cost</span>S paid 12,000. So S's inventory is at 12,000.</div>
+  </div>
+  </div>
+  <div class="box emph frag" data-step="3"><span class="lbl">Both books are right</span>Each company has recorded its own deal correctly. They are wrong only for the <b>group</b>: nothing has gone out yet.</div>
+  <p class="note">In this lecture: perpetual inventory, no goods from inside sales of earlier years, and nothing else between the two companies, if the slide does not say so.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · One table explains it</p>
+  <h2>Where are the 4,000?</h2>
+  <p class="sub">P shows a gross profit of 12,000 − 8,000 = 4,000. For the group, this profit does not exist yet</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="S&#x27;s inventory in two layers (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 200" role="img" aria-label="S&#x27;s inventory of 12,000 has two layers: 8,000 is what the group paid to the supplier, 4,000 is P&#x27;s profit. For the group, the inventory is only 8,000.">
+      <g class="frag" data-step="1">
+      <text class="tl m" x="330" y="24">In S's books: 12,000</text>
+      <rect class="bx-g" x="190" y="40" width="280" height="48"/>
+      <text class="tg m" x="330" y="71">P's profit: 4,000</text>
+      <rect class="bx-t" x="190" y="88" width="280" height="96"/>
+      <text class="tb m" x="330" y="144">cost from outside: 8,000</text>
+      </g>
+      <g class="frag" data-step="2">
+      <text class="tl m" x="830" y="24">For the group: 8,000</text>
+      <rect class="bx-t" x="690" y="88" width="280" height="96"/>
+      <text class="tb m" x="830" y="144">cost from outside: 8,000</text>
+      <path class="ln-d" d="M480 88 H680"/>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key frag" data-step="1"><span class="lbl">The profit sits in the inventory</span>When we take it out, we make the <b>inventory</b> smaller.</div>
+  </div>
+  <div>
+  <div class="box term frag" data-step="2"><span class="lbl">When is it real?</span>When S sells the goods to an outsider. Until then, it is called <b>unrealized profit</b>.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · One table explains it</p>
+  <h2>Should be, what is, difference</h2>
+  <p class="sub">P sold to S for 12,000, cost 8,000. S still has all the goods</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="For each account, three questions (scrolls sideways on a narrow screen)">
+  <table class="sm">
+    <caption>For each account, three questions</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">Should be (group)</th><th scope="col" class="n">P's books</th><th scope="col" class="n">S's books</th><th scope="col" class="n">What is (P + S)</th><th scope="col" class="n">Difference</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Sales</th><td class="n">0</td><td class="n">12,000</td><td class="n">0</td><td class="n">12,000</td><td class="n">debit 12,000</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Cost of goods sold</th><td class="n">0</td><td class="n">8,000</td><td class="n">0</td><td class="n">8,000</td><td class="n">credit 8,000</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Inventory</th><td class="n">8,000</td><td class="n">0</td><td class="n">12,000</td><td class="n">12,000</td><td class="n">credit 4,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key frag" data-step="1"><span class="lbl">Should be</span>What would <b>one company</b> show? Nothing went out: no sales and no cost of goods sold. The goods are still at their cost of 8,000.</div>
+  </div>
+  <div>
+  <div class="box term frag" data-step="1"><span class="lbl">Debit or credit?</span>Sales have a credit balance. To make them smaller, debit. Cost of goods sold and inventory have a debit balance. To make them smaller, credit.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · One table explains it</p>
+  <h2>From the table to the entry</h2>
+  <p class="sub">The difference column is the entry</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>The elimination, in one entry</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Sales</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">8,000</td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Inventory</td><td class="n"></td><td class="n">4,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box emph frag" data-step="3"><span class="lbl">Only on the worksheet</span>P's and S's own books do not change.</div>
+  </div>
+  <div>
+  <div class="taccts sm">
+    <div class="tacct">
+      <p class="tt">Sales</p>
+      <div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="2"><span class="tl">entry</span><span>12,000</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="2"><span class="tl">P's books</span><span>12,000</span></div></div>
+        <div class="tbal zero frag" data-step="2"><span class="tl">Bal.</span><span>0</span></div>
+      </div>
+    </div>
+    <div class="tacct">
+      <p class="tt">Inventory</p>
+      <div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="2"><span class="tl">S's books</span><span>12,000</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="2"><span class="tl">entry</span><span>4,000</span></div></div>
+        <div class="tbal frag" data-step="2"><span class="tl">Bal.</span><span>8,000</span></div>
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+  <div class="box key frag" data-step="3"><span class="lbl">Good, but slow</span>The table always works. But for each problem we have to fill in three lines. The next part shows a faster way.</div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 3</p>
+  <h2>Two steps</h2>
+  <p class="sub">First the sale, then the profit that is still inside.</p>
+  <ul>
+    <li>The two steps</li>
+    <li>S sells everything, or one fourth</li>
+    <li>What part is still there?</li>
+    <li>Your turn: one half</li>
+    <li>Practice 2</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Two steps</p>
+  <h2>The two steps</h2>
+  <p class="sub">The same example: price 12,000, cost 8,000, all goods still there</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>Step 1: reverse the whole sale</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Sales</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">12,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="1"><span class="lbl">Always the whole price</span>The same 12,000 on both sides. We do not ask what is sold and what is left.</div>
+  </div>
+  <div>
+  <table class="je compact">
+    <caption>Step 2: take out the profit that is still inside</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Cost of Goods Sold</td><td class="n">4,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Inventory</td><td class="n"></td><td class="n">4,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="2"><span class="lbl">Only the profit still inside</span>It is in S's inventory, so credit Inventory.</div>
+  </div>
+  </div>
+  <div class="box emph frag" data-step="3"><span class="lbl">Together</span>Debit Sales 12,000, credit Cost of Goods Sold 12,000 − 4,000 = <b>8,000</b>, credit Inventory 4,000. It is the same entry as before.</div>
+  <p class="note">These are two more entries on the year-end worksheet, next to the four steps of Lecture 19 (with an NCI: five, Lecture 21). When S is the seller, the profit that is still inside also changes the NCI's part in step 5 (next lecture).</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Two steps</p>
+  <h2>Why cost of goods sold in step 2?</h2>
+  <p class="sub">Step 1 takes out more than there is. Step 2 brings the rest back</p>
+  <div class="cols">
+  <div>
+  <div class="taccts one">
+    <div class="tacct">
+      <p class="tt">Cost of Goods Sold (P + S)</p>
+      <div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">P's books</span><span>8,000</span></div><div class="te frag" data-step="3"><span class="tl">step 2</span><span>4,000</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="2"><span class="tl">step 1</span><span>12,000</span></div></div>
+        <div class="tbal zero frag" data-step="4"><span class="tl">Bal.</span><span>0</span></div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">After step 1</span>P's books have only 8,000, but we took out 12,000. That is 4,000 too much: the profit.</div>
+  <div class="box key frag" data-step="3"><span class="lbl">After step 2</span>The 4,000 comes back, and the inventory goes down to 8,000.</div>
+  </div>
+  </div>
+  <div class="box emph frag" data-step="4"><span class="lbl">What happens to the income?</span>Step 1 does not change it. Step 2 makes it <b>4,000 smaller</b>: P's profit waits until the goods go out.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Two steps</p>
+  <h2>What if S sells everything?</h2>
+  <p class="sub">The same goods. S sells all of them to an outsider for 14,000</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="Three accounts (scrolls sideways on a narrow screen)">
+  <table class="sm">
+    <caption>Three accounts</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">Should be (group)</th><th scope="col" class="n">P's books</th><th scope="col" class="n">S's books</th><th scope="col" class="n">What is (P + S)</th><th scope="col" class="n">Difference</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Sales</th><td class="n">14,000</td><td class="n">12,000</td><td class="n">14,000</td><td class="n">26,000</td><td class="n">debit 12,000</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Cost of goods sold</th><td class="n">8,000</td><td class="n">8,000</td><td class="n">12,000</td><td class="n">20,000</td><td class="n">credit 12,000</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Inventory</th><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>Step 1</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Sales</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">12,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="2"><span class="lbl">Step 2: nothing</span>There are no goods left, so there is no profit left inside.</div>
+  </div>
+  <div>
+  <div class="box term frag" data-step="3"><span class="lbl">And the 14,000?</span>It does not matter for the entry. It is in "should be" and in "what is", so it cancels.</div>
+  <div class="box warn frag" data-step="3"><span class="lbl">Step 1 is still needed</span>Without it, the group would show sales of 26,000.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Two steps</p>
+  <h2>What if S sells only a part?</h2>
+  <p class="sub">S sells <b>one fourth</b> of the goods to an outsider for some price X. Three fourths are still there</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="Three accounts (scrolls sideways on a narrow screen)">
+  <table class="sm">
+    <caption>Three accounts</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">Should be (group)</th><th scope="col" class="n">P's books</th><th scope="col" class="n">S's books</th><th scope="col" class="n">What is (P + S)</th><th scope="col" class="n">Difference</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Sales</th><td class="n">X</td><td class="n">12,000</td><td class="n">X</td><td class="n">12,000 + X</td><td class="n">debit 12,000</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Cost of goods sold</th><td class="n">2,000</td><td class="n">8,000</td><td class="n">3,000</td><td class="n">11,000</td><td class="n">credit 9,000</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Inventory</th><td class="n">6,000</td><td class="n">0</td><td class="n">9,000</td><td class="n">9,000</td><td class="n">credit 3,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Two different costs</span>For the group, one fourth of <b>8,000</b>. In S's books, one fourth of <b>12,000</b>.</div>
+  </div>
+  <div>
+  <div class="box key frag" data-step="3"><span class="lbl">Still inside</span>S's 9,000 less the group's 6,000 = <b>3,000</b> of profit.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Two steps</p>
+  <h2>What part is still there?</h2>
+  <p class="sub">The question that decides step 2</p>
+  <div class="eqn sm">
+    <div class="eb frag" data-step="1"><span class="eh">Still there</span><span class="ev">75%</span><span class="ed"><span>9,000 ÷ 12,000</span></span></div>
+    <span class="eop frag" data-step="1">×</span>
+    <div class="eb frag" data-step="1"><span class="eh">Whole profit</span><span class="ev">4,000</span><span class="ed"><span>12,000 − 8,000</span></span></div>
+    <span class="eop frag" data-step="1">=</span>
+    <div class="eb frag" data-step="1"><span class="eh">Still inside</span><span class="ev">3,000</span><span class="ed"><span>step 2</span></span></div>
+  </div>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>Step 1</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Sales</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">12,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="je compact">
+    <caption>Step 2</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Cost of Goods Sold</td><td class="n">3,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Inventory</td><td class="n"></td><td class="n">3,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box warn frag" data-step="3"><span class="lbl">The same price above and below</span>S's 9,000 is at the <b>inside price</b>. So divide by 12,000, not by P's cost of 8,000.</div>
+  </div>
+  <div>
+  <div class="box warn frag" data-step="3"><span class="lbl">Not the percentage of the shares</span>P may own 100% or 80% of S. That does not tell us how many goods are left.</div>
+  </div>
+  </div>
+  <p class="note frag" data-step="3">This works for goods with the <b>same markup</b>. With different markups, do it for each group of goods alone.</p>
+</section>
+
+<section class="slide">
+  <h2>Practice — how much profit is still inside?</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 2</span>P's goods cost <b>$60,000</b>. P sells them to S for <b>$75,000</b>. At the end of the year, S's inventory still has <b>$30,000</b> of these goods (at the price that S paid). How much profit has to go out of the inventory?</p>
+  <ul class="choices two">
+    <li class="correct"><b>A.</b> $6,000</li>
+    <li><b>B.</b> $7,500</li>
+    <li><b>C.</b> $9,000</li>
+    <li><b>D.</b> $15,000</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>A.</b> The whole profit is 15,000. Still there: 30,000 ÷ 75,000 = 40%. 15,000 × 40% = 6,000.</p>
+    <p>B divides by P's cost: 30,000 ÷ 60,000. C is the profit on the part that S has sold. D is the whole profit.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Two steps</p>
+  <h2>Your turn: one half</h2>
+  <p class="sub">P bought goods for 8,000 and sold them to S for 12,000. S sold <b>half</b> of them to a customer for 10,000</p>
+  <div class="cols">
+  <div>
+  <h3>Find (about 4 minutes)</h3>
+  <ol class="steps">
+    <li>the consolidated sales</li>
+    <li>the consolidated cost of goods sold</li>
+    <li>the consolidated inventory</li>
+    <li>step 1 and step 2</li>
+    <li>the gross profit of the group</li>
+  </ol>
+  </div>
+  <div>
+  <div class="box key"><span class="lbl">Start here</span>What came in from outside? What went out to outsiders?</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Two steps</p>
+  <h2>One half: the solution</h2>
+  <p class="sub">Came in: 8,000. Went out: half of it, for 10,000</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>Step 1</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Sales</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">12,000</td></tr>
+    </tbody>
+  </table>
+  <table class="je compact">
+    <caption>Step 2: 4,000 × (6,000 ÷ 12,000)</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Cost of Goods Sold</td><td class="n">2,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Inventory</td><td class="n"></td><td class="n">2,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="sm">
+    <caption>Check</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">P + S</th><th scope="col" class="n">Entries</th><th scope="col" class="n">Group</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><th scope="row">Sales</th><td class="n">22,000</td><td class="n">(12,000)</td><td class="n">10,000</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Cost of goods sold</th><td class="n">14,000</td><td class="n">(10,000)</td><td class="n">4,000</td></tr>
+      <tr class="strong frag" data-step="2"><th scope="row">Gross profit</th><td class="n sum">8,000</td><td class="n sum">(2,000)</td><td class="n sum">6,000</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Inventory</th><td class="n">6,000</td><td class="n">(2,000)</td><td class="n">4,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key frag" data-step="3"><span class="lbl">Without any entry</span>The group sold half of its 8,000 for 10,000. So cost of goods sold is 4,000, and the gross profit is <b>6,000</b>.</div>
+  </div>
+  <div>
+  <div class="box term frag" data-step="3"><span class="lbl">P + S</span>Sales 12,000 + 10,000. Cost of goods sold 8,000 + 6,000.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Two steps</p>
+  <h2>Four endings of the same sale</h2>
+  <p class="sub">P's profit is 4,000 every time. How much of it is real at the end of the year?</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="The profit of 4,000 in four cases (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 262" role="img" aria-label="Nothing sold: 4,000 still inside. One fourth sold: 1,000 is real and 3,000 is still inside. One half sold: 2,000 and 2,000. Everything sold: all 4,000 is real and nothing is inside.">
+      <text class="tl m" x="500" y="24">P's profit of 4,000</text>
+      <text class="tl m" x="920" y="24">Step 1</text>
+      <text class="tl m" x="1060" y="24">Step 2</text>
+      <g class="frag" data-step="1">
+      <text class="tb e" x="232" y="66">Nothing sold</text>
+      <rect class="bx-g" x="250" y="40" width="500" height="40"/>
+      <text class="tg m" x="500" y="67">4,000 still inside</text>
+      <text class="tb m" x="920" y="66">12,000</text>
+      <text class="tb m" x="1060" y="66">4,000</text>
+      </g>
+      <g class="frag" data-step="2">
+      <text class="tb e" x="232" y="120">One fourth sold</text>
+      <rect class="bx-e" x="250" y="94" width="125" height="40"/>
+      <text class="tt m" x="312" y="121">1,000</text>
+      <rect class="bx-g" x="375" y="94" width="375" height="40"/>
+      <text class="tg m" x="562" y="121">3,000 still inside</text>
+      <text class="tb m" x="920" y="120">12,000</text>
+      <text class="tb m" x="1060" y="120">3,000</text>
+      </g>
+      <g class="frag" data-step="3">
+      <text class="tb e" x="232" y="174">One half sold</text>
+      <rect class="bx-e" x="250" y="148" width="250" height="40"/>
+      <text class="tt m" x="375" y="175">2,000 real</text>
+      <rect class="bx-g" x="500" y="148" width="250" height="40"/>
+      <text class="tg m" x="625" y="175">2,000 still inside</text>
+      <text class="tb m" x="920" y="174">12,000</text>
+      <text class="tb m" x="1060" y="174">2,000</text>
+      </g>
+      <g class="frag" data-step="4">
+      <text class="tb e" x="232" y="228">Everything sold</text>
+      <rect class="bx-e" x="250" y="202" width="500" height="40"/>
+      <text class="tt m" x="500" y="229">4,000 real</text>
+      <text class="tb m" x="920" y="228">12,000</text>
+      <text class="tb m" x="1060" y="228">0</text>
+      </g>
+    </svg>
+  </div>
+  <div class="box emph frag" data-step="4"><span class="lbl">Step 1 never moves</span>Only step 2 changes. And it needs one number: the part of the goods that is <b>still there</b>.</div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 4</p>
+  <h2>Other prices, other directions</h2>
+  <p class="sub">The two steps stay the same.</p>
+  <ul>
+    <li>One entry, three ways to write it</li>
+    <li>No profit, or a loss</li>
+    <li>When S is the seller</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 4 · Other prices, other directions</p>
+  <h2>One entry, three ways to write it</h2>
+  <p class="sub">The same example: price 12,000, cost 8,000. S has sold one half, the other half is still there</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>1. Two steps</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Sales</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">12,000</td></tr>
+      <tr class="gap"><td colspan="3"></td></tr>
+      <tr class="frag" data-step="1"><td>Cost of Goods Sold</td><td class="n">2,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Inventory</td><td class="n"></td><td class="n">2,000</td></tr>
+    </tbody>
+  </table>
+  <table class="je compact">
+    <caption>2. One entry</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Sales</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">10,000</td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Inventory</td><td class="n"></td><td class="n">2,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="je compact">
+    <caption>3. With the name of the company</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="3"><td>Sales (P)</td><td class="n">12,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td class="ind">Cost of Goods Sold (P)</td><td class="n"></td><td class="n">8,000</td></tr>
+      <tr class="frag" data-step="3"><td class="ind">Cost of Goods Sold (S)</td><td class="n"></td><td class="n">2,000</td></tr>
+      <tr class="frag" data-step="3"><td class="ind">Inventory (S)</td><td class="n"></td><td class="n">2,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="3"><span class="lbl">The seller's 8,000</span>Its cost of <b>all</b> the goods that it sold inside.</div>
+  <div class="box key frag" data-step="3"><span class="lbl">The buyer's 2,000</span>The <b>seller's</b> profit in the goods that the buyer has sold outside.</div>
+  </div>
+  </div>
+  <div class="box warn frag" data-step="4"><span class="lbl">Choose one</span>All three are the same entry. If you write two of them, you take everything out twice. We use the two steps.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 4 · Other prices, other directions</p>
+  <h2>No profit, or a loss</h2>
+  <p class="sub">The goods cost P 8,000, and S still has all of them</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>The price for S is 8,000</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Sales</td><td class="n">8,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">8,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="1"><span class="lbl">No step 2</span>There is no profit inside. But step 1 is still needed: the sale was not a sale of the group.</div>
+  </div>
+  <div>
+  <table class="je compact">
+    <caption>The price for S is 7,000</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Sales</td><td class="n">7,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">7,000</td></tr>
+      <tr class="gap"><td colspan="3"></td></tr>
+      <tr class="frag" data-step="2"><td>Inventory</td><td class="n">1,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">1,000</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="2"><span class="lbl">Step 2 turns around</span>P's <b>loss</b> of 1,000 is not real for the group either. The inventory goes back up to 8,000.</div>
+  </div>
+  </div>
+  <p class="note frag" data-step="2">This is right when the net realizable value is at least 8,000 (FIFO). If it is lower, for example 7,500, the group writes its 8,000 down to 7,500: a real loss of 500.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 4 · Other prices, other directions</p>
+  <h2>When S is the seller</h2>
+  <p class="sub">Downstream: P sells to S. Upstream: S sells to P</p>
+  <table class="sm">
+    <caption>What changes, and what does not?</caption>
+    <thead><tr><th scope="col"></th><th scope="col">Downstream: P sells</th><th scope="col">Upstream: S sells</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Who has recorded the profit?</th><td>P</td><td>S</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Who still has the goods?</th><td>S</td><td>P</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Step 1</th><td>100% of the sale</td><td>100% of the sale</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Step 2</th><td>100% of the profit still inside</td><td>100% of the profit still inside</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">In our lectures: whose income gets smaller?</th><td>P's owners' only</td><td>P's owners' <b>and</b> the NCI's</td></tr>
+    </tbody>
+  </table>
+  <div class="cols">
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Never only 80%</span>Also if P owns 80% of S, the whole sale and the whole profit go out. The group is one company.</div>
+  </div>
+  <div>
+  <div class="box term frag" data-step="3"><span class="lbl">The last line</span>We use the usual way: the owners of the seller share it. How, is the next lecture. Today, we only take it out.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 5</p>
+  <h2>Problems</h2>
+  <p class="sub">A markup, and problems with totals.</p>
+  <ul>
+    <li>Markup or margin?</li>
+    <li>Practices 3 to 6</li>
+    <li>Your turn: Pare and Shel</li>
+    <li>Your turn: Gearty and Olinto</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 5 · Problems</p>
+  <h2>Markup or margin?</h2>
+  <p class="sub">Cost 100, price 125. The profit of 25 has two percentages</p>
+  <div class="cols">
+  <div>
+  <table class="sm">
+    <caption>The same 25</caption>
+    <thead><tr><th scope="col"></th><th scope="col">Compared with</th><th scope="col" class="n">Percentage</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row"><b>Markup</b> on cost</th><td>the cost: 25 ÷ 100</td><td class="n">25%</td></tr>
+      <tr class="frag" data-step="1"><th scope="row"><b>Margin</b> on sales</th><td>the price: 25 ÷ 125</td><td class="n">20%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="sm">
+    <caption>From the price back to the cost</caption>
+    <thead><tr><th scope="col"></th><th scope="col">If the price is 800,000</th><th scope="col" class="n">Cost</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><th scope="row">Markup 25%</th><td>800,000 ÷ 1.25</td><td class="n">640,000</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Margin 20%</th><td>800,000 × (1 − 20%)</td><td class="n">640,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  </div>
+  <div class="box warn frag" data-step="2"><span class="lbl">Not 800,000 × 25%</span>The 25% belongs to the <b>cost</b>. And the cost is what we do not know yet.</div>
+  <div class="box emph frag" data-step="3"><span class="lbl">The short way</span>The buyer's inventory is at the inside price. So inventory × the seller's <b>margin on sales</b> = the profit still inside (for goods with this margin).</div>
+</section>
+
+<section class="slide">
+  <h2>Practice — Abaco and Walker</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="3">
+  <p><span class="qn">Practice 3</span>Walker owns <b>100%</b> of Abaco. During the year, Abaco sells goods to Walker at a <b>25% markup on cost</b>. The sales to Walker are <b>$800,000</b>. At the end of the year, Walker still has <b>$200,000</b> of them in its inventory. How much profit has to go out of the inventory?</p>
+  <ul class="choices two">
+    <li class="correct"><b>A.</b> $40,000</li>
+    <li><b>B.</b> $50,000</li>
+    <li><b>C.</b> $120,000</li>
+    <li><b>D.</b> $160,000</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>A.</b> Cost: 800,000 ÷ 1.25 = 640,000. Profit 160,000. Still there: 200,000 ÷ 800,000 = 25%. 160,000 × 25% = 40,000. Or: 200,000 × 20% = 40,000.</p>
+    <p>B takes 25% of the price: 200,000 × 25%. C is the profit on the goods that Walker has sold. D is the whole profit.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 5 · Problems</p>
+  <h2>Abaco and Walker: the entries</h2>
+  <p class="sub">Here, the subsidiary is the seller. The two steps are the same</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>Step 1</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Sales</td><td class="n">800,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">800,000</td></tr>
+    </tbody>
+  </table>
+  <table class="je compact">
+    <caption>Step 2</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Cost of Goods Sold</td><td class="n">40,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Inventory</td><td class="n"></td><td class="n">40,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="je compact">
+    <caption>With the name of the company</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Sales (Abaco)</td><td class="n">800,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Cost of Goods Sold (Abaco)</td><td class="n"></td><td class="n">640,000</td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Cost of Goods Sold (Walker)</td><td class="n"></td><td class="n">120,000</td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Inventory (Walker)</td><td class="n"></td><td class="n">40,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  </div>
+  <div class="box key frag" data-step="2"><span class="lbl">Seller and buyer</span>Abaco, the <b>seller</b>, had the cost of 640,000. Walker, the <b>buyer</b>, has sold 75% of the goods: 160,000 × 75% = 120,000.</div>
+</section>
+
+<section class="slide">
+  <h2>Practice — all the goods are sold</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 4</span>Parker owns <b>80%</b> of Smith. During the year, Parker sells goods to Smith for <b>$250,000</b>. Smith sells <b>all</b> of them to customers. Cost of sales in the books: Parker <b>$400,000</b>, Smith <b>$350,000</b>. How much is the consolidated cost of sales?</p>
+  <ul class="choices two">
+    <li><b>A.</b> $430,000</li>
+    <li class="correct"><b>B.</b> $500,000</li>
+    <li><b>C.</b> $550,000</li>
+    <li><b>D.</b> $750,000</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> 400,000 + 350,000 − 250,000 = 500,000. Nothing is left, so there is no step 2.</p>
+    <p>A takes only 80% of Smith's cost: 400,000 + 280,000 − 250,000. C takes out only 80% of the sale: 750,000 − 200,000. D has no elimination.</p>
+    <p>We do not know Parker's cost of these goods. We do not need it: it is in the 400,000 already, and it stays.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 5 · Problems</p>
+  <h2>Your turn: Pare and Shel</h2>
+  <p class="sub">Pare owns 100% of Shel. In Year 1, Pare sold goods to Shel for the first time, with the same markup as in all its sales</p>
+  <div class="cols w64">
+  <div>
+  <table class="sm">
+    <caption>Books and consolidated statements, Year 1</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">Pare</th><th scope="col" class="n">Shel</th><th scope="col" class="n">Consolidated</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Accounts receivable</th><td class="n">52,000</td><td class="n">38,000</td><td class="n">78,000</td></tr>
+      <tr><th scope="row">Inventory</th><td class="n">60,000</td><td class="n">50,000</td><td class="n">104,000</td></tr>
+      <tr><th scope="row">Sales</th><td class="n">400,000</td><td class="n">280,000</td><td class="n">616,000</td></tr>
+      <tr><th scope="row">Cost of goods sold</th><td class="n">300,000</td><td class="n">220,000</td><td class="n">462,000</td></tr>
+      <tr class="strong"><th scope="row">Gross profit</th><td class="n sum">100,000</td><td class="n sum">60,000</td><td class="n sum">154,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <h3>Find (about 5 minutes)</h3>
+  <ol class="steps">
+    <li>Pare's sales to Shel</li>
+    <li>the profit that went out of the inventory</li>
+    <li>how much Shel owes to Pare</li>
+    <li>the goods from Pare that Shel still has</li>
+  </ol>
+  </div>
+  </div>
+  <div class="box key"><span class="lbl">One small hint</span>The worksheet is gone, but we have both ends of it: P + S, and the group. What is the difference?</div>
+  <p class="note">These sales, and what Shel still owes for them, are the only things between the two. No fair value differences, and no other adjustment of the inventory.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 5 · Problems</p>
+  <h2>Pare and Shel: the solution</h2>
+  <p class="sub">Shel bought from Pare, and did not sell everything</p>
+  <table class="sm">
+    <caption>P + S, less the group</caption>
+    <thead><tr><th scope="col"></th><th scope="col">How?</th><th scope="col" class="n">Amount</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">1. Sales inside the group</th><td>400,000 + 280,000 − 616,000</td><td class="n">64,000</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">2. Profit still inside</th><td>Inventory: 60,000 + 50,000 − 104,000</td><td class="n">6,000</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">3. Shel owes Pare</th><td>Receivables: 52,000 + 38,000 − 78,000</td><td class="n">12,000</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">4. Goods from Pare still there</th><td>Pare's margin: 100,000 ÷ 400,000 = 25%. So 6,000 ÷ 25%</td><td class="n">24,000</td></tr>
+    </tbody>
+  </table>
+  <div class="cols">
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Why not from cost of goods sold?</span>300,000 + 220,000 − 462,000 = 58,000. Both steps are in there: 64,000 − 6,000.</div>
+  </div>
+  <div>
+  <div class="box key frag" data-step="4"><span class="lbl">Check</span>The whole profit: 64,000 × 25% = 16,000. Still there: 24,000 ÷ 64,000 = 37.5%. 16,000 × 37.5% = <b>6,000</b>.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — a home office and its branch</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 5</span>A home office sends goods with a cost of <b>$160,000</b> to its branch and bills the branch <b>$200,000</b>. The branch sells a part of them to customers for <b>$250,000</b>. Goods of <b>$20,000</b> (at the billed price) are still there. How much are the sales in the combined income statement?</p>
+  <ul class="choices two">
+    <li><b>A.</b> $180,000</li>
+    <li><b>B.</b> $200,000</li>
+    <li><b>C.</b> $230,000</li>
+    <li class="correct"><b>D.</b> $250,000</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>D.</b> Only the sales to outsiders count. A branch is not a subsidiary, but the rule is the same: nobody sells to itself.</p>
+    <p>A takes the goods that went out, at the billed price. B is the inside bill. C takes off the goods that are left: but they were never in the 250,000.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — two sisters</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 6</span>Nolan owns <b>100%</b> of Twill and <b>100%</b> of Webb. Webb sells goods with a cost of <b>$40,000</b> to Twill at <b>140%</b> of cost. Twill sells <b>all</b> of them to customers for <b>$81,200</b>. The combined income statement was made without any elimination. How much has to go out of <b>cost of goods sold</b>?</p>
+  <ul class="choices two">
+    <li><b>A.</b> $16,000</li>
+    <li><b>B.</b> $24,000</li>
+    <li><b>C.</b> $40,000</li>
+    <li class="correct"><b>D.</b> $56,000</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>D.</b> Step 1: 40,000 × 140% = 56,000, out of sales and out of cost of goods sold. No goods are left, so there is no step 2. The right cost is 40,000, and the gross profit is 41,200.</p>
+    <p>A is only Webb's profit. B subtracts the 40% from the cost instead of adding it: 40,000 × 60%. C takes out Webb's cost: then 56,000 would be left, and the group paid only 40,000.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 5 · Problems</p>
+  <h2>Your turn: Gearty and Olinto</h2>
+  <p class="sub">Gearty owns 100% of Olinto. In Year 1, they also trade goods</p>
+  <div class="cols">
+  <div>
+  <table class="sm">
+    <caption>Goods from Gearty to Olinto, Year 1</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">Amount</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Gearty's cost</th><td class="n">1,000,000</td></tr>
+      <tr><th scope="row">Price for Olinto</th><td class="n">1,100,000</td></tr>
+      <tr><th scope="row">Still in Olinto's inventory, at this price</th><td class="n">660,000</td></tr>
+      <tr><th scope="row">Olinto still owes Gearty</th><td class="n">200,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <h3>Find (about 4 minutes)</h3>
+  <ol class="steps">
+    <li>the part that is still there</li>
+    <li>the profit still inside</li>
+    <li>all entries for the worksheet</li>
+    <li>the cost of goods sold that goes out</li>
+  </ol>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 5 · Problems</p>
+  <h2>Gearty and Olinto: the solution</h2>
+  <p class="sub">660,000 ÷ 1,100,000 = 60% are still there. 100,000 × 60% = 60,000</p>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>Step 1</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Sales</td><td class="n">1,100,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Cost of Goods Sold</td><td class="n"></td><td class="n">1,100,000</td></tr>
+    </tbody>
+  </table>
+  <table class="je compact">
+    <caption>Step 2</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Cost of Goods Sold</td><td class="n">60,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Inventory</td><td class="n"></td><td class="n">60,000</td></tr>
+    </tbody>
+  </table>
+  <table class="je compact">
+    <caption>The debt between the two</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="3"><td>Accounts Payable</td><td class="n">200,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td class="ind">Accounts Receivable</td><td class="n"></td><td class="n">200,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Cost of goods sold</span>1,100,000 − 60,000 = <b>1,040,000</b> goes out: Gearty's 1,000,000, and 40,000 of Olinto.</div>
+  <div class="box term frag" data-step="2"><span class="lbl">The other 40,000 of profit</span>It is real. Olinto has sold 40% of the goods to outsiders.</div>
+  <div class="box warn frag" data-step="3"><span class="lbl">The debt is a third entry</span>It is about who has <b>paid</b>. Steps 1 and 2 are about the goods. The 200,000 does not change the profit.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Wrap-up</h2>
+  <p class="sub">Seven things to take away</p>
+  <ol class="steps">
+    <li><b>The group is one company:</b> only what comes in and what goes out counts.</li>
+    <li><b>Revenue and expense</b> between P and S both go out, also when the net income does not change.</li>
+    <li><b>Table:</b> should be, what is, difference. It always works.</li>
+    <li><b>Step 1:</b> debit Sales, credit Cost of Goods Sold, for the whole inside price.</li>
+    <li><b>Step 2:</b> debit Cost of Goods Sold, credit Inventory, for the profit that is still inside. A loss: the other way around, if the group can get its cost back. Nothing inside: no step 2.</li>
+    <li><b>Still inside</b> = whole profit × the part that is still there (both at the inside price). Different markups: each group of goods alone.</li>
+    <li><b>100% goes out</b>, whoever sells. Next lecture: these goods one year later, and the NCI when S is the seller.</li>
+  </ol>
+</section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>

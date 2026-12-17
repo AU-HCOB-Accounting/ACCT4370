@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture Notes - ACCT 4370 Advanced Accounting</title>
+  <meta name="description" content="The lecture notes of ACCT 4370 at Augusta University: the slides of all 26 lectures.">
+  <style>
+  :root{--ink:#10233b;--navy:#1a3a5c;--blue:#2b579a;--gold:#d9ac4c;--paper:#f5f7fa;--text:#22303f;--soft:#526272;--line:#d7dee7;
+    --ui:system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;--book:Georgia,"Times New Roman",serif;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{font:400 1rem/1.55 var(--ui);color:var(--text);background:var(--paper);}
+  ul,ol{list-style:none;}
+  img{display:block;max-width:100%;height:auto;}
+  a{color:var(--blue);}
+  a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px;}
+  .hero a:focus-visible,footer a:focus-visible{outline-color:var(--gold);}
+  .in{max-width:1200px;margin:0 auto;padding:0 32px;}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:.6rem 1rem;}
+  .keep{white-space:nowrap;}
+  .go{display:inline-block;margin-left:.45em;font-weight:400;transition:transform .15s;}
+  a:hover .go{transform:translateX(3px);}
+  h2,h1.plain{font:700 1.75rem/1.2 var(--book);color:var(--navy);text-wrap:balance;}
+  p{text-wrap:pretty;}
+
+  .school{background:#fff;}
+  .school .in{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:14px;padding-bottom:14px;}
+  .school img{width:282px;}
+  .school span{font:700 1.05rem/1 var(--ui);color:var(--navy);white-space:nowrap;}
+
+  /* the T-account: the course on the bar, where to go on the left, the schedule on the right */
+  .hero{color:#fff;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 34px),var(--ink);}
+  .hero .in{padding-top:26px;padding-bottom:34px;}
+  .title{display:flex;justify-content:space-between;align-items:baseline;gap:.2rem 2rem;flex-wrap:wrap;
+    margin-top:4px;padding-bottom:16px;border-bottom:4px solid var(--gold);}
+  .title h1{font:700 clamp(2.1rem,4.7vw,3.7rem)/1.05 var(--book);letter-spacing:-.01em;text-wrap:balance;}
+  .title p{font:400 clamp(1.5rem,2.9vw,2.3rem)/1.1 var(--book);color:var(--gold);white-space:nowrap;}
+  .t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .left{border-right:4px solid var(--gold);padding:10px 36px 26px 0;}
+  .right{padding:26px 0 26px 36px;min-width:0;}
+  .right h2{color:#fff;font-size:1.55rem;margin-bottom:8px;}
+  .right p{color:#dfe7f0;max-width:34rem;}
+  .entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;}
+  .entries li>*{display:block;height:100%;padding:19px 0 18px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.17);}
+  .entries b{display:block;font:700 1.22rem/1.3 var(--ui);}
+  .entries li>*>span{font-size:.95rem;color:#c3d0df;}
+  .entries a:hover b{color:var(--gold);}
+  .entries .soon b{font-weight:600;color:#c3d0df;}
+
+  main>section.in{padding-top:52px;padding-bottom:8px;}
+  .chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px;}
+  .chapters a{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;
+    text-decoration:none;color:var(--text);transition:box-shadow .16s,border-color .16s;}
+  .chapters a:hover,.notes a:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13);}
+  .chapters b{font-weight:600;color:var(--soft);}
+  .chapters a>span{font:700 1.2rem/1.35 var(--ui);color:var(--navy);margin:2px 0 10px;}
+  .chapters i,.notes i{font-style:normal;font-size:.875rem;color:var(--soft);}
+  .chapters i{margin-top:auto;}
+
+  .back{margin-bottom:10px;}
+  .back a{color:#fff;font-weight:600;text-decoration:none;}
+  .back a:hover{color:var(--gold);}
+  .small .in{padding-top:18px;padding-bottom:30px;}
+  .small .title{border-bottom:0;padding-bottom:0;}
+  .jump{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;}
+  .jump a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:3px;}
+  .ch h2 b{display:block;font:600 1rem/1.4 var(--ui);color:var(--soft);}
+  .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;margin-top:18px;}
+  .notes a{display:grid;grid-template-columns:6.2rem minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;height:100%;align-content:start;background:#fff;
+    border:1px solid var(--line);border-radius:10px;padding:15px 18px;text-decoration:none;color:var(--text);}
+  .notes b{font-weight:600;color:var(--soft);}
+  .notes a>span{font:700 1.08rem/1.35 var(--ui);color:var(--navy);}
+  .notes i{white-space:nowrap;}
+  .notes em{grid-column:2/-1;font-style:normal;font-size:.925rem;color:var(--soft);}
+  .how{display:grid;gap:10px;margin-top:16px;max-width:52rem;}
+
+  footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem;}
+  footer .in{display:grid;grid-template-columns:repeat(2,auto);justify-content:space-between;gap:20px 30px;padding-top:30px;padding-bottom:34px;}
+  footer b{color:#fff;font-size:1rem;}
+  footer a{color:#fff;text-underline-offset:3px;}
+
+  @media (max-width:960px){
+    .t{grid-template-columns:1fr;}
+    .right{padding:22px 0 0;border-top:4px solid var(--gold);}
+    .left{border-right:0;padding:4px 0 22px;}
+    .chapters{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .notes{grid-template-columns:1fr;}
+  }
+  @media (max-width:560px){
+    .in{padding:0 18px;}
+    .school .in{padding-top:11px;padding-bottom:11px;}
+    .school img{width:212px;}
+    .entries{column-gap:18px;}
+    .entries b{font-size:1.08rem;}
+    .entries li>*{padding:14px 0;}
+    .entries li>*>span{font-size:.875rem;}
+    .chapters,footer .in{grid-template-columns:1fr;}
+    .notes a{grid-template-columns:minmax(0,1fr) auto;}
+    .notes a>span,.notes em{grid-column:1/-1;}
+    .notes i{grid-row:1;grid-column:2;}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.go,.chapters a{transition:none;}}
+  @media print{.hero,footer{background:#fff;color:#000;}}
+</style>
+</head>
+<body>
+<a class="skip" href="#ch1">Skip to the lectures</a>
+<div class="school"><div class="in"><img src="images/hull-logo.png" alt="Augusta University, James M. Hull College of Business" width="923" height="170"><span>ACCT 4370</span></div></div>
+<header class="hero small"><div class="in">
+  <p class="back"><a href="index.html"><span aria-hidden="true">&larr; </span>ACCT 4370 Home</a></p>
+  <div class="title"><h1>Lecture Notes</h1><p>26 lectures</p></div>
+  <nav aria-label="Chapters"><ul class="jump" role="list"><li><a href="#ch1">Chapter 1</a></li><li><a href="#ch2">Chapter 2</a></li><li><a href="#ch3">Chapter 3</a></li><li><a href="#ch4">Chapter 4</a></li><li><a href="#ch5">Chapter 5</a></li><li><a href="#ch6">Chapter 6</a></li></ul></nav>
+</div></header>
+<main>
+  <section class="in ch" id="ch1" aria-labelledby="ch1-h">
+    <h2 id="ch1-h"><b>Chapter 1</b> Statement of Cash Flows</h2>
+    <ol class="notes" role="list"><li><a href="lectures/l01.html"><b>Lecture 1</b><span>Statement of Cash Flows: Structure and <span class="keep">Sorting<span class="go" aria-hidden="true">&rarr;</span></span></span><i>38 slides</i><em>Why a fourth statement, the bridge from beginning to ending cash, cash equivalents, restricted cash, and sorting into operating, investing, and financing.</em></a></li><li><a href="lectures/l02.html"><b>Lecture 2</b><span>Statement of Cash Flows: The Indirect <span class="keep">Method<span class="go" aria-hidden="true">&rarr;</span></span></span><i>34 slides</i><em>From net income to operating cash flow: current accounts, depreciation, gains and losses, bond discounts, the equity method, bad debts, and a full example.</em></a></li><li><a href="lectures/l03.html"><b>Lecture 3</b><span>Cash Flows: Direct Method and <span class="keep">Investing<span class="go" aria-hidden="true">&rarr;</span></span></span><i>36 slides</i><em>One entry for every cash line, with cash as the missing number; the direct method for a whole company; investing activities and capital expenditures.</em></a></li><li><a href="lectures/l04.html"><b>Lecture 4</b><span>Cash Flows: Financing and a Whole <span class="keep">Statement<span class="go" aria-hidden="true">&rarr;</span></span></span><i>31 slides</i><em>Financing activities, dividends declared and paid, transactions without cash, and one company from two balance sheets to a complete statement of cash flows.</em></a></li><li><a href="lectures/l05.html"><b>Lecture 5</b><span>Cash Flows: Problems on the Whole <span class="keep">Chapter<span class="go" aria-hidden="true">&rarr;</span></span></span><i>27 slides</i><em>Problems on the statement of cash flows: sorting, operating activities, a sale and a purchase of equipment, and a wrong statement with seven mistakes to find.</em></a></li></ol>
+  </section>
+  <section class="in ch" id="ch2" aria-labelledby="ch2-h">
+    <h2 id="ch2-h"><b>Chapter 2</b> Accounting Change and Error Correction</h2>
+    <ol class="notes" role="list"><li><a href="lectures/l06.html"><b>Lecture 6</b><span>Accounting Changes: Estimates and <span class="keep">Principles<span class="go" aria-hidden="true">&rarr;</span></span></span><i>35 slides</i><em>Three accounting changes and an error, the prospective and the retrospective approach, new estimates, and a change in principle with two cumulative effects.</em></a></li><li><a href="lectures/l07.html"><b>Lecture 7</b><span>Accounting Changes: Special Cases and <span class="keep">Errors<span class="go" aria-hidden="true">&rarr;</span></span></span><i>34 slides</i><em>When going back is impracticable, the change to LIFO, a new reporting entity, the correction of errors, errors that correct themselves, and mixed problems.</em></a></li></ol>
+  </section>
+  <section class="in ch" id="ch3" aria-labelledby="ch3-h">
+    <h2 id="ch3-h"><b>Chapter 3</b> Foreign Currency</h2>
+    <ol class="notes" role="list"><li><a href="lectures/l08.html"><b>Lecture 8</b><span>Foreign Currency: Transactions and a <span class="keep">Hedge<span class="go" aria-hidden="true">&rarr;</span></span></span><i>36 slides</i><em>Direct and indirect quotes, a purchase and a sale in a foreign currency, forward contracts and options, and a hedge of one euro from the first day to the last.</em></a></li><li><a href="lectures/l09.html"><b>Lecture 9</b><span>Foreign Currency: Remeasurement and <span class="keep">Translation<span class="go" aria-hidden="true">&rarr;</span></span></span><i>35 slides</i><em>The functional currency, one picture for remeasurement and translation, the rate for each account, Kristi Corporation worked both ways, and mixed problems.</em></a></li></ol>
+  </section>
+  <section class="in ch" id="ch4" aria-labelledby="ch4-h">
+    <h2 id="ch4-h"><b>Chapter 4</b> Revenue Recognition: Long-Term Contracts</h2>
+    <ol class="notes" role="list"><li><a href="lectures/l10.html"><b>Lecture 10</b><span>Revenue: Five Steps, and Revenue over <span class="keep">Time<span class="go" aria-hidden="true">&rarr;</span></span></span><i>36 slides</i><em>The five steps, revenue over time or at a point in time, the percentage of completion, the five entries of a construction contract, and a contract with a loss.</em></a></li><li><a href="lectures/l11.html"><b>Lecture 11</b><span>Long-Term Contracts from Start to <span class="keep">Finish<span class="go" aria-hidden="true">&rarr;</span></span></span><i>42 slides</i><em>One contract over three years: percent complete, revenue, entries, balance sheet, profit only at the end, two kinds of losses, and four solved exercises.</em></a></li><li><a href="lectures/l12.html"><b>Lecture 12</b><span>Long-Term Contracts: Two <span class="keep">Simulations<span class="go" aria-hidden="true">&rarr;</span></span></span><i>38 slides</i><em>Two long simulation problems on construction contracts, step by step: DJ Builder and Stoney Run, over time and as a completed contract, with a loss.</em></a></li></ol>
+  </section>
+  <section class="in ch" id="ch5" aria-labelledby="ch5-h">
+    <h2 id="ch5-h"><b>Chapter 5</b> Business Combination</h2>
+    <ol class="notes" role="list"><li><a href="lectures/l13.html"><b>Lecture 13</b><span>Business Combinations: Control and <span class="keep">Elimination<span class="go" aria-hidden="true">&rarr;</span></span></span><i>37 slides</i><em>What a business combination is, the three legal forms, who has control, and the picture behind every eliminating entry: 100%, 60%, and a price above book value.</em></a></li><li><a href="lectures/l14.html"><b>Lecture 14</b><span>Acquisition Method: Price, Costs, and <span class="keep">Entry<span class="go" aria-hidden="true">&rarr;</span></span></span><i>32 slides</i><em>The first three steps of the acquisition method: who the acquirer is, on which day, and for what price, with the three buckets for costs and the complete entry.</em></a></li><li><a href="lectures/l15.html"><b>Lecture 15</b><span>The Eliminating Entry: CAR IN <span class="keep">BIG<span class="go" aria-hidden="true">&rarr;</span></span></span><i>33 slides</i><em>The eliminating entry with its eight letters, equity on the acquisition date, the investment account with an earlier interest, and contingent consideration.</em></a></li><li><a href="lectures/l16.html"><b>Lecture 16</b><span>NCI, Fair Values, and <span class="keep">Goodwill<span class="go" aria-hidden="true">&rarr;</span></span></span><i>30 slides</i><em>The noncontrolling interest on the acquisition date, net assets at fair value, identifiable intangible assets, goodwill, and a complete worksheet.</em></a></li><li><a href="lectures/l17.html"><b>Lecture 17</b><span>Bargain Purchase and Measurement <span class="keep">Period<span class="go" aria-hidden="true">&rarr;</span></span></span><i>33 slides</i><em>The gain on a bargain purchase, the same deal recorded as a merger, adjustments during the measurement period, and mixed problems on business combinations.</em></a></li></ol>
+  </section>
+  <section class="in ch" id="ch6" aria-labelledby="ch6-h">
+    <h2 id="ch6-h"><b>Chapter 6</b> Consolidated Financial Statements</h2>
+    <ol class="notes" role="list"><li><a href="lectures/l18.html"><b>Lecture 18</b><span>The Worksheet, and the Group on Day <span class="keep">One<span class="go" aria-hidden="true">&rarr;</span></span></span><i>41 slides</i><em>From two trial balances to one balance sheet: the worksheet, the group&#x27;s equity, an acquisition during the year, internal balances, cost and equity method.</em></a></li><li><a href="lectures/l19.html"><b>Lecture 19</b><span>After the Acquisition: Four Steps, Every <span class="keep">Year<span class="go" aria-hidden="true">&rarr;</span></span></span><i>48 slides</i><em>Consolidation at the end of Year 1, Year 2, and later: reverse, eliminate, plug, amortize. Cost and equity method, two solved exercises.</em></a></li><li><a href="lectures/l20.html"><b>Lecture 20</b><span>Fair Value Differences and <span class="keep">Pushdown<span class="go" aria-hidden="true">&rarr;</span></span></span><i>33 slides</i><em>What happens to a machine, inventory, and bonds that came in at fair value, the end of Year 3 for P and S, pushdown accounting, and problems.</em></a></li><li><a href="lectures/l21.html"><b>Lecture 21</b><span>The Other Owners after the <span class="keep">Acquisition<span class="go" aria-hidden="true">&rarr;</span></span></span><i>36 slides</i><em>The noncontrolling interest after the first day, consolidated net income and its two parts, the year-end worksheet with 80 percent, and new shares.</em></a></li><li><a href="lectures/l22.html"><b>Lecture 22</b><span>Sales inside the Group: <span class="keep">Inventory<span class="go" aria-hidden="true">&rarr;</span></span></span><i>37 slides</i><em>Revenues and expenses between a parent and its subsidiary, and the profit that is still in the inventory. Two steps for every case, with problems.</em></a></li><li><a href="lectures/l23.html"><b>Lecture 23</b><span>Last Year&#x27;s Goods, and Who Carries the <span class="keep">Profit<span class="go" aria-hidden="true">&rarr;</span></span></span><i>32 slides</i><em>The profit in the beginning inventory, three steps for every year, sales from the subsidiary to the parent, and the part of the noncontrolling interest.</em></a></li><li><a href="lectures/l24.html"><b>Lecture 24</b><span>Bonds and Land inside the <span class="keep">Group<span class="go" aria-hidden="true">&rarr;</span></span></span><i>34 slides</i><em>When one company of the group buys the bonds of the other, the gain or loss, the entries of three years, land sold inside the group, and who carries the result.</em></a></li><li><a href="lectures/l25.html"><b>Lecture 25</b><span>Equipment inside the <span class="keep">Group<span class="go" aria-hidden="true">&rarr;</span></span></span><i>31 slides</i><em>Equipment sold from one company of the group to the other: one table for every year, the gain that comes back with the depreciation, and the part of the NCI.</em></a></li><li><a href="lectures/l26.html"><b>Lecture 26</b><span>A Whole Year of a <span class="keep">Group<span class="go" aria-hidden="true">&rarr;</span></span></span><i>34 slides</i><em>Every entry of Chapter 6 on one worksheet, the finished consolidated statements, the cash flows of a group, and mixed problems.</em></a></li></ol>
+  </section>
+  <section class="in" aria-labelledby="how-h">
+    <h2 id="how-h">How to use the notes</h2>
+    <ul class="how" role="list">
+      <li><b>Go on:</b> click the slide or press the right arrow key. On a narrow screen the notes open in Document view: one long page to scroll.</li>
+      <li><b>Practice:</b> try each question first, then press <b>Show answer</b>. Document view shows the answers from the start.</li>
+      <li><b>Solve the problems on paper.</b> The solution appears in steps on the problem slide or on the slides that follow.</li>
+    </ul>
+  </section>
+</main>
+<footer><div class="in"><p><a href="index.html">ACCT 4370 Home</a></p></div></footer>
+</body>
+</html>

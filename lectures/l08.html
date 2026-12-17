@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 4370 Lecture 8 — Foreign Currency: Transactions and a Hedge</title>
+<meta name="description" content="Direct and indirect quotes, a purchase and a sale in a foreign currency, forward contracts and options, and a hedge of one euro from the first day to the last.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 4370 · Lecture 8">
+<div id="stage">
+
+<section class="slide cover">
+  <div class="c-text">
+    <p class="kicker">ACCT 4370 · Advanced Accounting</p>
+    <h1>Foreign Currency: <span class="soft">Transactions and a Hedge</span></h1>
+    <p class="c-sub">Chapter 3, part 1 — we buy and sell in another currency, and the exchange rate moves before the money does</p>
+  </div>
+  <div class="c-who">
+    <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+    <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Today</h2>
+  <p class="sub">What you will be able to do at the end of this lecture</p>
+  <ol class="steps">
+    <li>Read a <b>direct</b> and an <b>indirect</b> quote, and say which way the dollar moved.</li>
+    <li>Decide whether a payable or a receivable in a foreign currency brings a <b>gain or a loss</b>.</li>
+    <li>Record a purchase and a sale at <b>three dates</b>: transaction, year-end, settlement.</li>
+    <li>Explain a <b>forward contract</b> and an <b>option</b>, and say what they are worth.</li>
+    <li>Follow a <b>hedge</b> of one euro, and compute the gain or loss that is left.</li>
+  </ol>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 1</p>
+  <h2>Reading an exchange rate</h2>
+  <p class="sub">Which currency is the one that we count?</p>
+  <ul>
+    <li>Two different problems in this chapter</li>
+    <li>Direct and indirect quotes</li>
+    <li>Is the dollar stronger or weaker? Practices 1 and 2</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Reading an exchange rate</p>
+  <h2>Two problems, one chapter</h2>
+  <p class="sub">Transaction today, translation in Lecture 9</p>
+  <div class="cols">
+  <div>
+  <h3>Foreign currency transaction</h3>
+  <div class="box key"><span class="lbl">One purchase or one sale</span>We are a U.S. company and do our business in dollars. We sell goods to a customer in Mexico, and the price is in <b>pesos</b>. We record the sale in dollars, at the rate of that day.</div>
+  <div class="box term"><span class="lbl">When?</span>Each time we have such a transaction, and as long as it is <b>not paid</b>.</div>
+  </div>
+  <div>
+  <h3>Foreign currency translation</h3>
+  <div class="box key"><span class="lbl">A whole set of statements</span>Our subsidiary in Mexico does its business in <b>pesos</b> and keeps its books in pesos. At the end of the period, we turn its statements into dollars, to put them together with ours.</div>
+  <div class="box term"><span class="lbl">When?</span>At the end of the period.</div>
+  </div>
+  </div>
+  <div class="box emph"><span class="lbl">And a department or a branch in Mexico?</span>It depends on the currency in which it really does business (its <b>functional currency</b>, Lecture 9). If this is the dollar, its sale in pesos is a transaction like the one on the left. If it is the peso, a sale in pesos is not a foreign one for this branch.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Reading an exchange rate</p>
+  <h2>Direct and indirect quote</h2>
+  <p class="sub">Remember one thing: a direct quote is the price of ONE foreign unit</p>
+  <div class="cols">
+  <div>
+  <h3>Direct quote</h3>
+  <div class="formula frag" data-step="1">$1.25 = 1 €</div>
+  <div class="box key frag" data-step="1"><span class="lbl">Dollars for one euro</span>Foreign currency → dollars: <b>multiply</b>.<br>100 € × 1.25 = <b>$125</b></div>
+  </div>
+  <div>
+  <h3>Indirect quote</h3>
+  <div class="formula frag" data-step="2">$1 = 0.80 €</div>
+  <div class="box term frag" data-step="2"><span class="lbl">Euros for one dollar</span>Foreign currency → dollars: <b>divide</b>.<br>100 € ÷ 0.80 = <b>$125</b></div>
+  </div>
+  </div>
+  <div class="box emph frag" data-step="3"><span class="lbl">One is the reciprocal of the other</span>1 ÷ 1.25 = 0.80, and 1 ÷ 0.80 = 1.25. If you get an indirect quote, turn it into a direct quote first.</div>
+  <div class="box warn frag" data-step="3"><span class="lbl">Direct for whom?</span>"Direct" means: in <b>my own</b> currency. A quote that is direct for a U.S. company is indirect for a company in Germany, which counts in euros.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Reading an exchange rate</p>
+  <h2>Is the dollar stronger or weaker?</h2>
+  <p class="sub">Look at the direct quote: how many dollars for one euro?</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="Two examples, both start at $1.25 = 1 € (scrolls sideways on a narrow screen)">
+  <table class="sm">
+    <caption>Two examples, both start at $1.25 = 1 €</caption>
+    <thead><tr><th scope="col"></th><th scope="col">Direct quote</th><th scope="col">Indirect quote</th><th scope="col">One euro costs</th><th scope="col">The dollar is</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>The direct quote goes <b>up</b></td><td>1.25 → 1.60</td><td>0.80 → 0.625</td><td>more dollars</td><td><b>weaker</b> (it depreciates)</td></tr>
+      <tr class="frag" data-step="2"><td>The direct quote goes <b>down</b></td><td>1.25 → 1.10</td><td>0.80 → 0.909</td><td>fewer dollars</td><td><b>stronger</b> (it appreciates)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key"><span class="lbl">A weaker dollar</span>European goods, priced in euros, cost us more. Our goods, priced in dollars, become cheaper for buyers in Europe.</div>
+  </div>
+  <div>
+  <div class="box term"><span class="lbl">The indirect quote</span>It always moves the other way. This is one more reason to turn it into a direct quote.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — the Turkish lira</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 1</span>Today, 1 U.S. dollar is worth <b>1,525 Turkish lira</b>. Which rate is a <b>direct</b> quote for a U.S. company and shows a <b>depreciation of the U.S. dollar</b>?</p>
+  <ul class="choices">
+    <li><b>A.</b> 1,430 lira = 1 U.S. dollar</li>
+    <li><b>B.</b> 1,665 lira = 1 U.S. dollar</li>
+    <li class="correct"><b>C.</b> 0.00070 U.S. dollars = 1 lira</li>
+    <li><b>D.</b> 0.00060 U.S. dollars = 1 lira</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>C.</b> Today's direct quote: 1 ÷ 1,525 = $0.00066. A weaker dollar means more dollars for one lira, so the quote has to be higher than 0.00066.</p>
+    <p>D is lower: a stronger dollar. A shows a weaker dollar, too, but it is an indirect quote. B is an indirect quote and shows a stronger dollar.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — the same from the other side of the ocean</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 2</span>Today, <b>1 euro = 1.27 U.S. dollars</b>. Which rate is an <b>indirect</b> quote for a <b>German</b> company, which counts in euros, and shows an <b>appreciation of the U.S. dollar</b>?</p>
+  <ul class="choices">
+    <li><b>A.</b> 0.74 euro = 1 U.S. dollar</li>
+    <li><b>B.</b> 0.87 euro = 1 U.S. dollar</li>
+    <li class="correct"><b>C.</b> 1.15 U.S. dollars = 1 euro</li>
+    <li><b>D.</b> 1.35 U.S. dollars = 1 euro</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>C.</b> The own currency is the euro now. An indirect quote is the price of one own unit: dollars for 1 euro. A stronger dollar means fewer dollars for one euro: 1.27 → 1.15.</p>
+    <p>D needs more dollars: a weaker dollar. A and B are direct quotes for this company (today: 1 ÷ 1.27 = 0.79 euro). A also shows a weaker dollar, and B a stronger one.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 2</p>
+  <h2>A purchase and a sale in a foreign currency</h2>
+  <p class="sub">The price is fixed in euros. In dollars, it moves.</p>
+  <ul>
+    <li>Who has the problem? Practice 3</li>
+    <li>Gain or loss: one small table</li>
+    <li>Three dates: import, export, practices 4 and 5</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · A purchase and a sale in a foreign currency</p>
+  <h2>Who has the problem?</h2>
+  <p class="sub">The company that has to pay or to receive a foreign currency</p>
+  <div class="cols">
+  <div>
+  <h3>Import: we buy</h3>
+  <div class="box key"><span class="lbl">Accounts payable in euros</span>We have to pay euros later. Nobody knows today how many dollars we need for them.</div>
+  </div>
+  <div>
+  <h3>Export: we sell</h3>
+  <div class="box key"><span class="lbl">Accounts receivable in euros</span>We receive euros later. Nobody knows today how many dollars we get for them.</div>
+  </div>
+  </div>
+  <div class="box emph"><span class="lbl">Two conditions</span>We do our business in dollars. We have an exchange risk if the price is fixed in <b>another</b> currency and is <b>not paid yet</b>. Then each change of the rate brings a gain or a loss. If the price is in dollars, only a company for which the dollar is foreign has this risk.</div>
+  <div class="box term"><span class="lbl">Spot rate</span>The exchange rate for an exchange of currencies <b>now</b>. We use the spot rate of each date.</div>
+</section>
+
+<section class="slide">
+  <h2>Practice — the price is in dollars</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 3</span>A U.S. company sells goods to a Spanish company for <b>$50,000</b>, to be paid in 60 days. The U.S. company does business in dollars, the Spanish company in euros. The <b>euro falls</b> before the payment. Who has a foreign currency transaction gain or loss?</p>
+  <ul class="choices">
+    <li><b>A.</b> The U.S. company has a loss</li>
+    <li><b>B.</b> The U.S. company has a gain</li>
+    <li class="correct"><b>C.</b> Only the Spanish company: it has a loss</li>
+    <li><b>D.</b> Both companies</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>C.</b> The U.S. company receives 50,000 dollars, as recorded. The Spanish company has to pay a foreign currency. The euro fell, so it needs more euros for the same dollars.</p>
+    <p>A and B: the U.S. company has no foreign currency here. (With a price in euros, a falling euro would bring it a loss.) D forgets that the price is foreign for only one of the two.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · A purchase and a sale in a foreign currency</p>
+  <h2>Gain or loss? One small table</h2>
+  <p class="sub">We record at $1.20 = 1 FC. Then the direct quote moves</p>
+  <table class="sm compact">
+    <caption>FC = foreign currency. The direct quote moves before we pay or receive</caption>
+    <thead><tr><th scope="col">The direct quote goes</th><th scope="col">Receivable in FC (+)</th><th scope="col">Payable in FC (−)</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row"><b>up (+)</b>, to $1.40</th><td>we receive more dollars: <b>gain (+)</b></td><td>we pay more dollars: <b>loss (−)</b></td></tr>
+      <tr class="frag" data-step="2"><th scope="row"><b>down (−)</b>, to $1.00</th><td>we receive fewer dollars: <b>loss (−)</b></td><td>we pay fewer dollars: <b>gain (+)</b></td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="3"><span class="lbl">It works like the signs when you multiply</span>Up is plus, down is minus. An asset is plus, a liability is minus. <b>Plus × minus = minus</b>: the quote goes up and we have a payable, so it is a loss.</div>
+  <div class="box warn frag" data-step="3"><span class="lbl">The table is for the direct quote</span>And the receivable or payable has to be in the foreign currency.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · A purchase and a sale in a foreign currency</p>
+  <h2>Three dates</h2>
+  <p class="sub">The year may end before the money moves</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="Transaction, year-end, settlement (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 235" role="img" aria-label="A time line with three dates. On the transaction date we record the purchase or sale at the spot rate. On each balance sheet date, if it is not paid, we adjust the receivable or payable to the spot rate and record a gain or loss. On the settlement date we adjust once more, from the last rate that we used, and then pay or receive.">
+      <path class="ax" d="M60 60 H1100"/>
+      <g class="frag" data-step="1">
+      <circle class="pt" cx="200" cy="60" r="10"/>
+      <text class="tb m" x="200" y="36">Transaction</text>
+      <rect class="bx" x="50" y="90" width="300" height="130"/>
+      <text class="m" x="200" y="125">foreign currency × spot rate</text>
+      <text class="m" x="200" y="160">Record the purchase</text>
+      <text class="m" x="200" y="190">or the sale</text>
+      </g>
+      <g class="frag" data-step="2">
+      <circle class="pt" cx="580" cy="60" r="10"/>
+      <text class="tb m" x="580" y="36">Balance sheet date (if not paid)</text>
+      <rect class="bx-g" x="430" y="90" width="300" height="130"/>
+      <text class="m" x="580" y="125">foreign currency × new rate</text>
+      <text class="m" x="580" y="160">Adjust the receivable or payable</text>
+      <text class="tg m" x="580" y="190">gain or loss of this period</text>
+      </g>
+      <g class="frag" data-step="3">
+      <circle class="pt" cx="960" cy="60" r="10"/>
+      <text class="tb m" x="960" y="36">Settlement</text>
+      <rect class="bx-t" x="810" y="90" width="300" height="130"/>
+      <text class="m" x="960" y="125">foreign currency × new rate</text>
+      <text class="tt m" x="960" y="160">gain or loss since the last rate</text>
+      <text class="m" x="960" y="190">Then pay or receive</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key"><span class="lbl">Two rules</span>The amount in foreign currency <b>never</b> changes. Only the receivable or payable moves, not the goods or the sale.</div>
+  </div>
+  <div>
+  <div class="box warn"><span class="lbl">Where does it go?</span>Into <b>net income</b> of the year in which the rate moves. Gains, too, and before the money comes.</div>
+  </div>
+  </div>
+  <p class="note">One exception: a balance within a group that nobody plans <b>or expects</b> to pay in the foreseeable future. In the consolidated statements, its gain or loss goes to other comprehensive income. We do not need it here.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · A purchase and a sale in a foreign currency</p>
+  <h2>An import of 1 FC</h2>
+  <p class="sub">October 1: we buy goods for 1 FC, to be paid on January 31</p>
+  <div class="cols w64">
+  <div>
+  <table class="je compact">
+    <caption>Our entries</caption>
+    <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Oct 1</td><td>Inventory</td><td class="n">2.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td></td><td class="ind">Accounts Payable (FC)</td><td class="n"></td><td class="n">2.00</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="2"><td>Dec 31</td><td>Accounts Payable (FC)</td><td class="n">1.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td></td><td class="ind">Transaction Gain</td><td class="n"></td><td class="n">1.00</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="3"><td>Jan 31</td><td>Transaction Loss</td><td class="n">0.50</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td></td><td class="ind">Accounts Payable (FC)</td><td class="n"></td><td class="n">0.50</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="4"><td></td><td>Foreign Currency (1 FC)</td><td class="n">1.50</td><td class="n"></td></tr>
+      <tr class="frag" data-step="4"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">1.50</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="5"><td></td><td>Accounts Payable (FC)</td><td class="n">1.50</td><td class="n"></td></tr>
+      <tr class="frag" data-step="5"><td></td><td class="ind">Foreign Currency (1 FC)</td><td class="n"></td><td class="n">1.50</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="sm">
+    <caption>Spot rates</caption>
+    <thead><tr><th scope="col">Date</th><th scope="col" class="n">1 FC costs</th></tr></thead>
+    <tbody>
+      <tr><td>October 1</td><td class="n">$2.00</td></tr>
+      <tr><td>December 31</td><td class="n">$1.00</td></tr>
+      <tr><td>January 31</td><td class="n">$1.50</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="4"><span class="lbl">Why one more entry?</span>The seller wants foreign currency. So we first go to the bank and <b>buy 1 FC</b>. Then we pay with it.</div>
+  </div>
+  </div>
+  <p class="result frag" data-step="5">Recorded 2.00, paid 1.50. Together a gain of 0.50 = gain 1.00 − loss 0.50</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · A purchase and a sale in a foreign currency</p>
+  <h2>An export of 1 FC</h2>
+  <p class="sub">October 1: we sell goods for 1 FC, to be received on February 1</p>
+  <div class="cols w64">
+  <div>
+  <table class="je compact">
+    <caption>Our entries</caption>
+    <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Oct 1</td><td>Accounts Receivable (FC)</td><td class="n">2.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td></td><td class="ind">Sales</td><td class="n"></td><td class="n">2.00</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="2"><td>Dec 31</td><td>Transaction Loss</td><td class="n">1.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td></td><td class="ind">Accounts Receivable (FC)</td><td class="n"></td><td class="n">1.00</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="3"><td>Feb 1</td><td>Accounts Receivable (FC)</td><td class="n">2.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td></td><td class="ind">Transaction Gain</td><td class="n"></td><td class="n">2.00</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="4"><td></td><td>Foreign Currency (1 FC)</td><td class="n">3.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="4"><td></td><td class="ind">Accounts Receivable (FC)</td><td class="n"></td><td class="n">3.00</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="5"><td></td><td>Cash</td><td class="n">3.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="5"><td></td><td class="ind">Foreign Currency (1 FC)</td><td class="n"></td><td class="n">3.00</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="sm">
+    <caption>Spot rates</caption>
+    <thead><tr><th scope="col">Date</th><th scope="col" class="n">1 FC costs</th></tr></thead>
+    <tbody>
+      <tr><td>October 1</td><td class="n">$2.00</td></tr>
+      <tr><td>December 31</td><td class="n">$1.00</td></tr>
+      <tr><td>February 1</td><td class="n">$3.00</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="4"><span class="lbl">The other way around</span>First we receive the foreign currency. Then the bank changes it into dollars.</div>
+  </div>
+  </div>
+  <p class="result frag" data-step="5">Recorded 2.00, received 3.00. Together a gain of 1.00 = gain 2.00 − loss 1.00</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · A purchase and a sale in a foreign currency</p>
+  <h2>Equipment for 500,000 FC: the facts</h2>
+  <p class="sub">Bought on November 15, to be paid on January 31</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="What the payable is worth in dollars (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 265" role="img" aria-label="Three dates. November 15: the rate is 0.75 and the payable is 375,000 dollars. December 31: the rate is 0.74 and the payable is 370,000 dollars, a gain of 5,000. January 31: the rate is 0.76 and the payable is 380,000 dollars, a loss of 10,000.">
+      <g class="frag" data-step="1">
+      <text class="tb m" x="170" y="34">November 15</text>
+      <rect class="bx" x="40" y="50" width="260" height="110"/>
+      <text class="m" x="170" y="90">500,000 × $0.75</text>
+      <text class="tl m" x="170" y="132">$375,000</text>
+      </g>
+      <g class="frag" data-step="2">
+      <text class="tb m" x="580" y="34">December 31</text>
+      <rect class="bx" x="450" y="50" width="260" height="110"/>
+      <text class="m" x="580" y="90">500,000 × $0.74</text>
+      <text class="tl m" x="580" y="132">$370,000</text>
+      <path class="ln-t" d="M305 105 H430"/>
+      <path class="hd-t" d="M430 95 L446 105 L430 115 Z"/>
+      <text class="tt m" x="375" y="200">the quote goes down</text>
+      <text class="tt m" x="375" y="230">payable: gain of 5,000</text>
+      </g>
+      <g class="frag" data-step="3">
+      <text class="tb m" x="990" y="34">January 31</text>
+      <rect class="bx" x="860" y="50" width="260" height="110"/>
+      <text class="m" x="990" y="90">500,000 × $0.76</text>
+      <text class="tl m" x="990" y="132">$380,000</text>
+      <path class="ln-g" d="M715 105 H840"/>
+      <path class="hd-g" d="M840 95 L856 105 L840 115 Z"/>
+      <text class="tr m" x="785" y="200">the quote goes up</text>
+      <text class="tr m" x="785" y="230">payable: loss of 10,000</text>
+      </g>
+    </svg>
+  </div>
+  <div class="box key"><span class="lbl">One question at each date</span>How many dollars do we need now for the same 500,000 FC?</div>
+  <div class="box warn"><span class="lbl">The equipment stays at 375,000</span>We bought it once, on one day, at one price. Only the payable moves.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · A purchase and a sale in a foreign currency</p>
+  <h2>Equipment for 500,000 FC: the entries</h2>
+  <p class="sub">The same five entries as for 1 FC</p>
+  <div class="cols w64">
+  <div>
+  <table class="je compact">
+    <caption>Our entries</caption>
+    <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Nov 15</td><td>Equipment</td><td class="n">375,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td></td><td class="ind">Accounts Payable (FC)</td><td class="n"></td><td class="n">375,000</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="2"><td>Dec 31</td><td>Accounts Payable (FC)</td><td class="n">5,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td></td><td class="ind">Transaction Gain</td><td class="n"></td><td class="n">5,000</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="3"><td>Jan 31</td><td>Transaction Loss</td><td class="n">10,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td></td><td class="ind">Accounts Payable (FC)</td><td class="n"></td><td class="n">10,000</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="4"><td></td><td>Foreign Currency</td><td class="n">380,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="4"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">380,000</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="5"><td></td><td>Accounts Payable (FC)</td><td class="n">380,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="5"><td></td><td class="ind">Foreign Currency</td><td class="n"></td><td class="n">380,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="taccts sm one">
+    <div class="tacct">
+      <p class="tt">Accounts Payable (FC)</p>
+      <div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="2"><span class="tl">Dec 31</span><span>5,000</span></div><div class="te frag" data-step="5"><span class="tl">paid</span><span>380,000</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="1"><span class="tl">Nov 15</span><span>375,000</span></div><div class="te frag" data-step="3"><span class="tl">Jan 31</span><span>10,000</span></div></div>
+        <div class="tbal zero frag" data-step="5"><span class="tl">Bal.</span><span>0</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="box key frag" data-step="5"><span class="lbl">Check</span>Net loss 5,000. Cash paid 380,000 − recorded 375,000 = 5,000. (Each side of the account adds up to 385,000. This is not what we paid.)</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · A purchase and a sale in a foreign currency</p>
+  <h2>The same purchase with indirect quotes</h2>
+  <p class="sub">Divide, and nothing else changes</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="500,000 FC in dollars (scrolls sideways on a narrow screen)">
+  <table class="sm compact">
+    <caption>500,000 FC in dollars</caption>
+    <thead><tr><th scope="col">Date</th><th scope="col">Indirect quote: $1 =</th><th scope="col" class="n">500,000 ÷ quote</th><th scope="col">Direct quote: 1 FC =</th><th scope="col" class="n">500,000 × quote</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">November 15</th><td>1.333333 FC</td><td class="n">375,000</td><td>$0.75</td><td class="n">375,000</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">December 31</th><td>1.351351 FC</td><td class="n">370,000</td><td>$0.74</td><td class="n">370,000</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">January 31</th><td>1.315789 FC</td><td class="n">380,000</td><td>$0.76</td><td class="n">380,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box key"><span class="lbl">The same dollars</span>So the entries are the same, too. Use the quote that the problem gives you, or turn it around first.</div>
+  <div class="box emph"><span class="lbl">Look at the direction</span>From November to December, the indirect quote goes <b>up</b> and the direct quote goes <b>down</b>. Both say: the dollar is stronger.</div>
+  <p class="note">The indirect quotes are rounded to six decimals, and the dollars to whole dollars.</p>
+</section>
+
+<section class="slide">
+  <h2>Practice — an export of 500,000 FC</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="4">
+  <p><span class="qn">Practice 4</span>On December 15, we sell goods for <b>500,000 FC</b>, to be received on January 15. The spot rate is <b>$0.75</b> on December 15, <b>$0.72</b> on December 31, and <b>$0.74</b> on January 15. What do we report?</p>
+  <ul class="choices two">
+    <li><b>A.</b> Year 1: nothing. Year 2: a loss of $5,000</li>
+    <li><b>B.</b> Year 1: a gain of $15,000. Year 2: a loss of $10,000</li>
+    <li class="correct"><b>C.</b> Year 1: a loss of $15,000. Year 2: a gain of $10,000</li>
+    <li><b>D.</b> Year 1: a loss of $15,000. Year 2: a loss of $5,000</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>C.</b> A receivable, and the quote goes down: 500,000 × 0.03 = 15,000 loss. Then up: 500,000 × 0.02 = 10,000 gain.</p>
+    <table class="sm">
+      <caption>The receivable</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col" class="n">500,000 × spot rate</th><th scope="col" class="n">Gain or (loss)</th></tr></thead>
+      <tbody>
+        <tr><td>December 15</td><td class="n">375,000</td><td class="n"></td></tr>
+        <tr><td>December 31</td><td class="n">360,000</td><td class="n">(15,000)</td></tr>
+        <tr><td>January 15</td><td class="n">370,000</td><td class="n">10,000</td></tr>
+      </tbody>
+    </table>
+    <p>A waits for the money. B has the signs of a payable. D compares January 15 with December 15.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — not paid at year-end</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 5</span>In Year 1, a company sells goods on account, and the price is in a foreign currency. At year-end, the customer has not paid yet, and the exchange rate has changed. What does the company do with this <b>change</b>?</p>
+  <ul class="choices">
+    <li><b>A.</b> It uses the weighted average rate of the year, and reports the difference in the income statement</li>
+    <li><b>B.</b> It reports a loss in Year 1, but a gain only when the money comes</li>
+    <li class="correct"><b>C.</b> Foreign currency amount × change of the spot rate: a gain or a loss in the income statement of Year 1</li>
+    <li><b>D.</b> Nothing, until the customer pays</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>C.</b> The receivable or payable is adjusted to the spot rate at year-end. Gain or loss, it belongs to the net income of Year 1.</p>
+    <p>A uses an average, a shortcut for the translation of income statements (Lecture 9). Here we need the spot rate at year-end. B treats gains and losses differently, but the rule does not. D waits for the settlement.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 3</p>
+  <h2>A hedge</h2>
+  <p class="sub">We do not want to wait and hope.</p>
+  <ul>
+    <li>A forward contract and an option</li>
+    <li>A hedge of one euro, step by step</li>
+    <li>What the hedge does, and what it costs</li>
+    <li>Pumped Up Company, practices 6 and 7</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>Forward contract and option</h2>
+  <p class="sub">Both fix an exchange rate today for an exchange later</p>
+  <table class="sm">
+    <caption>Two derivatives</caption>
+    <thead><tr><th scope="col"></th><th scope="col">Forward contract</th><th scope="col">Option</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">What is it?</th><td>Both sides <b>agree</b> to exchange a fixed amount, at a fixed rate, on a fixed date</td><td>One side buys the <b>right</b> to buy (call) or to sell (put) a fixed amount at a fixed rate</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Can we leave it?</th><td><b>No.</b> We have to do it</td><td><b>Yes.</b> If the rate is not good for us, we do not use it</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">What do we pay at the start?</th><td>Normally nothing</td><td>A <b>premium</b>. The seller keeps it, whether we use the option or not. For us, the option is first an asset</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">What can we lose?</th><td>The rate can move far against us</td><td>As the buyer, only the premium</td></tr>
+    </tbody>
+  </table>
+  <div class="box term"><span class="lbl">Derivative</span>Its value comes from something else. Here, it comes from an exchange rate.</div>
+  <div class="box key"><span class="lbl">In our books</span>Both are reported at <b>fair value</b> on the balance sheet. Without special hedge accounting, the change in fair value goes to net income.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>What is a forward contract worth?</h2>
+  <p class="sub">On November 2, Usco agrees to sell 10,000 € on January 31 at $1.25</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="Compare our rate with the forward rate of the market for January 31 (scrolls sideways on a narrow screen)">
+  <table class="sm">
+    <caption>Compare our rate with the forward rate of the market for January 31</caption>
+    <thead><tr><th scope="col">Date</th><th scope="col">Our rate</th><th scope="col">Forward rate now</th><th scope="col" class="n">10,000 × difference</th><th scope="col" class="n">Fair value</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">November 2</th><td>1.25</td><td>1.25</td><td class="n">0</td><td class="n"><b>0</b></td></tr>
+      <tr class="frag" data-step="2"><th scope="row">December 31</th><td>1.25</td><td>1.23</td><td class="n">200</td><td class="n"><b>198</b></td></tr>
+      <tr class="frag" data-step="3"><th scope="row">January 31</th><td>1.25</td><td>1.24</td><td class="n">100</td><td class="n"><b>100</b></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Why is it worth something?</span>We sell at 1.25. With a new contract, we could <b>buy</b> the euros at 1.23. The two contracts together would bring 200 on January 31, whatever happens. At 1% for the month: 200 ÷ 1.01 = <b>198</b>.</div>
+  <div class="box term frag" data-step="3"><span class="lbl">On the last day</span>The forward rate is equal to the <b>spot rate</b>. The future is now.</div>
+  </div>
+  <div>
+  <table class="je compact">
+    <caption>In our books</caption>
+    <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Dec 31</td><td>Forward Contract</td><td class="n">198</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td></td><td class="ind">Gain on Forward Contract</td><td class="n"></td><td class="n">198</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="3"><td>Jan 31</td><td>Loss on Forward Contract</td><td class="n">98</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td></td><td class="ind">Forward Contract</td><td class="n"></td><td class="n">98</td></tr>
+    </tbody>
+  </table>
+  </div>
+  </div>
+  <p class="note">November 2: the fair value is 0, so there is no entry. Without special hedge accounting, the gain or loss goes to net income, whether the contract protects us against a risk or is a bet (speculation).</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>What does an option bring?</h2>
+  <p class="sub">Another example, with its own rates. We buy a call: the right to buy 10,000 € at $1.21 on January 31. The premium is $200</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="On January 31, one euro costs ... (scrolls sideways on a narrow screen)">
+  <table class="sm">
+    <caption>On January 31, one euro costs ...</caption>
+    <thead><tr><th scope="col" class="n">Spot rate</th><th scope="col">Do we use the right to buy at 1.21?</th><th scope="col" class="n">What we save</th><th scope="col" class="n">Less the premium</th><th scope="col" class="n">Result</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td class="n">1.15</td><td>No. We buy at 1.15</td><td class="n">0</td><td class="n">(200)</td><td class="n"><b>(200)</b></td></tr>
+      <tr class="frag" data-step="2"><td class="n">1.22</td><td>Yes</td><td class="n">100</td><td class="n">(200)</td><td class="n"><b>(100)</b></td></tr>
+      <tr class="frag" data-step="3"><td class="n">1.23</td><td>Yes</td><td class="n">200</td><td class="n">(200)</td><td class="n"><b>0</b></td></tr>
+      <tr class="frag" data-step="4"><td class="n">1.24</td><td>Yes</td><td class="n">300</td><td class="n">(200)</td><td class="n"><b>100</b></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box key"><span class="lbl">Two different questions</span>On January 31, we <b>use</b> the option if the spot rate is above 1.21. We <b>earn</b> something only if we save more than the premium: above 1.23.</div>
+  <div class="box term"><span class="lbl">In the books (last row)</span>The option is an asset. Its fair value is 200 on the first day, 350 at year-end (given by the market), and 10,000 × (1.24 − 1.21) = 300 on January 31. So a gain of 150 in Year 1 and a loss of 50 in Year 2: together + 100.</div>
+  <p class="note">Before the last day, the value has two parts: what the option would save now (intrinsic value), and the chance that it will save more (time value). On the last day, only the first part is left.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>What is a hedge?</h2>
+  <p class="sub">A second position that moves the other way</p>
+  <div class="cols">
+  <div>
+  <h3>We import</h3>
+  <div class="box warn"><span class="lbl">We have</span>A <b>payable</b> in euros. If the euro goes up, we lose.</div>
+  <div class="box term"><span class="lbl">We add</span>A contract to <b>buy</b> euros. This is a <b>receivable</b> in euros from the broker. If the forward rate goes up, we win.</div>
+  </div>
+  <div>
+  <h3>We export</h3>
+  <div class="box warn"><span class="lbl">We have</span>A <b>receivable</b> in euros. If the euro goes down, we lose.</div>
+  <div class="box term"><span class="lbl">We add</span>A contract to <b>sell</b> euros. This is a <b>payable</b> in euros to the broker. If the forward rate goes down, we win.</div>
+  </div>
+  </div>
+  <div class="box key"><span class="lbl">Two names</span>The payable to the supplier is the <b>hedged item</b>. The contract with the broker is the <b>hedging instrument</b>. The first follows the spot rate, the second the forward rate. So, before the last day, they may not cancel exactly.</div>
+  <div class="box emph"><span class="lbl">The purpose</span>Not to earn money. We want to make a possible loss small, and to know our price today.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>One euro: two exchange rates</h2>
+  <p class="sub">We buy goods for 1 € from Spain Co. On the same day, we agree with a broker to buy 1 € at $2.10</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="Spot rate and forward rate on three dates (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 300" role="img" aria-label="Two lines. The spot rate is 2.00 on November 2, 3.00 on December 31, and 2.80 on January 31. The market forward rate for January 31 is 2.10, then 3.20, then 2.80. On January 31 both are the same. The rate in our own contract stays at 2.10.">
+      <path class="ax" d="M90 262 H1080"/>
+      <text class="ts m" x="200" y="290">November 2</text>
+      <text class="ts m" x="580" y="290">December 31</text>
+      <text class="ts m" x="960" y="290">January 31</text>
+      <g class="frag" data-step="1">
+      <path class="ln" d="M200 236 L580 106 L960 132"/>
+      <circle class="pt" cx="200" cy="236" r="8"/>
+      <circle class="pt" cx="580" cy="106" r="8"/>
+      <circle class="pt" cx="960" cy="132" r="8"/>
+      <text class="tb e" x="185" y="243">2.00</text>
+      <text class="tb m" x="580" y="138">3.00</text>
+      <text class="tb" x="985" y="139">2.80</text>
+      <text class="tb" x="660" y="158">spot rate: our payable</text>
+      </g>
+      <g class="frag" data-step="2">
+      <path class="ln-g" d="M200 223 L580 80 L960 132"/>
+      <text class="tg m" x="200" y="205">2.10</text>
+      <text class="tg m" x="580" y="64">3.20</text>
+      <text class="tg" x="640" y="64">market forward rate for January 31</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key"><span class="lbl">Hedged item: spot rate</span>What do we need for one euro <b>now</b>?</div>
+  </div>
+  <div>
+  <div class="box emph"><span class="lbl">Hedging instrument: forward rate</span>What does a <b>new</b> contract for January 31 cost now? The rate in our own contract stays at <b>2.10</b>.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>One euro: the payable to Spain Co.</h2>
+  <p class="sub">The hedged item, measured at the spot rate: 2.00, 3.00, 2.80</p>
+  <div class="cols w64">
+  <div>
+  <table class="je compact">
+    <caption>Hedged item</caption>
+    <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Nov 2</td><td>Inventory</td><td class="n">2.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td></td><td class="ind">Accounts Payable, Spain Co. (€)</td><td class="n"></td><td class="n">2.00</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="2"><td>Dec 31</td><td>Transaction Loss</td><td class="n">1.00</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td></td><td class="ind">Accounts Payable, Spain Co. (€)</td><td class="n"></td><td class="n">1.00</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="3"><td>Jan 31</td><td>Accounts Payable, Spain Co. (€)</td><td class="n">0.20</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td></td><td class="ind">Transaction Gain</td><td class="n"></td><td class="n">0.20</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="taccts sm one">
+    <div class="tacct">
+      <p class="tt">Accounts Payable, Spain Co. (€)</p>
+      <div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="3"><span class="tl">Jan 31</span><span>0.20</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="1"><span class="tl">Nov 2</span><span>2.00</span></div><div class="te frag" data-step="2"><span class="tl">Dec 31</span><span>1.00</span></div></div>
+        <div class="tbal cr frag" data-step="3"><span class="tl">Bal.</span><span>2.80</span></div>
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+  <div class="box key frag" data-step="1"><span class="lbl">This you know already</span>It is a normal import.</div>
+  <p class="result frag" data-step="3">Loss 1.00 − gain 0.20 = a loss of 0.80</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>One euro: the contract with the broker</h2>
+  <p class="sub">The hedging instrument, measured at the forward rate: 2.10, 3.20, 2.80</p>
+  <div class="cols w64">
+  <div>
+  <table class="je compact">
+    <caption>The two sides of one contract, to see how it works</caption>
+    <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Nov 2</td><td>Receivable from Broker (€)</td><td class="n">2.10</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td></td><td class="ind">Payable to Broker ($)</td><td class="n"></td><td class="n">2.10</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="2"><td>Dec 31</td><td>Receivable from Broker (€)</td><td class="n">1.10</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td></td><td class="ind">Transaction Gain</td><td class="n"></td><td class="n">1.10</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="3"><td>Jan 31</td><td>Transaction Loss</td><td class="n">0.40</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td></td><td class="ind">Receivable from Broker (€)</td><td class="n"></td><td class="n">0.40</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="taccts sm one">
+    <div class="tacct">
+      <p class="tt">Receivable from Broker (€)</p>
+      <div class="tb">
+        <div class="ts"><span class="tsl">Debit</span><div class="te frag" data-step="1"><span class="tl">Nov 2</span><span>2.10</span></div><div class="te frag" data-step="2"><span class="tl">Dec 31</span><span>1.10</span></div></div>
+        <div class="ts"><span class="tsl">Credit</span><div class="te frag" data-step="3"><span class="tl">Jan 31</span><span>0.40</span></div></div>
+        <div class="tbal frag" data-step="3"><span class="tl">Bal.</span><span>2.80</span></div>
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+  <div class="box key frag" data-step="1"><span class="lbl">Only the euro side moves</span>We receive 1 €, and its value changes. We pay 2.10 dollars, and this is fixed.</div>
+  <p class="result frag" data-step="3">Gain 1.10 − loss 0.40 = a gain of 0.70</p>
+  <p class="note">The balance sheet shows one number for both sides: the fair value. On the first day it is 0 (see "What the balance sheet shows").</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>One euro: January 31</h2>
+  <p class="sub">The euro from the broker goes to Spain Co.</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="Who gives what to whom (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 175" role="img" aria-label="Three boxes in a row: the broker, our company, and Spain Co. We pay 2.10 dollars to the broker. The broker gives us one euro, worth 2.80 dollars. We give this euro to Spain Co.">
+      <rect class="bx" x="40" y="40" width="220" height="100"/>
+      <text class="tb m" x="150" y="98">Broker</text>
+      <rect class="bx-n" x="470" y="40" width="220" height="100"/>
+      <text class="tw m" x="580" y="98">We</text>
+      <rect class="bx" x="900" y="40" width="220" height="100"/>
+      <text class="tb m" x="1010" y="98">Spain Co.</text>
+      <g class="frag" data-step="1">
+      <path class="ln-g" d="M465 115 H285"/>
+      <path class="hd-g" d="M285 105 L267 115 L285 125 Z"/>
+      <text class="tg m" x="365" y="148">1. $2.10</text>
+      </g>
+      <g class="frag" data-step="2">
+      <path class="ln-t" d="M265 65 H445"/>
+      <path class="hd-t" d="M445 55 L463 65 L445 75 Z"/>
+      <text class="tt m" x="365" y="48">2. one euro (2.80)</text>
+      </g>
+      <g class="frag" data-step="3">
+      <path class="ln-t" d="M695 90 H875"/>
+      <path class="hd-t" d="M875 80 L893 90 L875 100 Z"/>
+      <text class="tt m" x="795" y="73">3. the same euro</text>
+      </g>
+    </svg>
+  </div>
+  <table class="je compact">
+    <caption>January 31, after the last adjustment</caption>
+    <thead><tr><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><td>Payable to Broker ($)</td><td class="n">2.10</td><td class="n"></td></tr>
+      <tr class="frag" data-step="1"><td class="ind">Cash</td><td class="n"></td><td class="n">2.10</td></tr>
+      <tr class="gap"><td colspan="3"></td></tr>
+      <tr class="frag" data-step="2"><td>Foreign Currency (1 €)</td><td class="n">2.80</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td class="ind">Receivable from Broker (€)</td><td class="n"></td><td class="n">2.80</td></tr>
+      <tr class="gap"><td colspan="3"></td></tr>
+      <tr class="frag" data-step="3"><td>Accounts Payable, Spain Co. (€)</td><td class="n">2.80</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td class="ind">Foreign Currency (1 €)</td><td class="n"></td><td class="n">2.80</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>One euro: the result</h2>
+  <p class="sub">The contract takes most of the loss away</p>
+  <table class="sm compact">
+    <caption>Gains and losses</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">Year 1</th><th scope="col" class="n">Year 2</th><th scope="col" class="n">Together</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Hedged item: payable to Spain Co.</th><td class="n">(1.00)</td><td class="n">0.20</td><td class="n">(0.80)</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Hedging instrument: contract with the broker</th><td class="n">1.10</td><td class="n">(0.40)</td><td class="n">0.70</td></tr>
+      <tr class="strong frag" data-step="3"><th scope="row">Net</th><td class="n sum">0.10</td><td class="n sum">(0.20)</td><td class="n sum">(0.10)</td></tr>
+    </tbody>
+  </table>
+  <div class="cols">
+  <div>
+  <div class="box warn frag" data-step="3"><span class="lbl">Without the contract</span>A loss of <b>0.80</b>. We would have paid 2.80.</div>
+  </div>
+  <div>
+  <div class="box key frag" data-step="3"><span class="lbl">With the contract</span>A loss of <b>0.10</b>. We paid 2.10 for goods that we recorded at 2.00.</div>
+  </div>
+  </div>
+  <div class="box emph frag" data-step="3"><span class="lbl">Where do the ten cents come from?</span>Forward rate 2.10 − spot rate 2.00 on the first day. We knew this loss on November 2.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>What the hedge really does</h2>
+  <p class="sub">The dollars that we pay on January 31 for 1 €</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="Dollars paid with and without the hedge (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 330" role="img" aria-label="A drawing with the spot rate of January 31 on the horizontal axis and the dollars we pay on the vertical axis. Without the hedge, we pay the spot rate, a rising line. With the hedge, we pay 2.10 at every spot rate, a flat line. Above 2.10 the hedge saves money; below 2.10 it costs money.">
+      <path class="ax" d="M180 20 V290 H1000"/>
+      <text class="ts m" x="590" y="322">spot rate on January 31</text>
+      <text class="ts e" x="165" y="30">we pay</text>
+      <g class="frag" data-step="1">
+      <path class="ln" d="M240 270 L860 50"/>
+      <text class="tb" x="875" y="55">without the hedge</text>
+      <circle class="pt" cx="730" cy="96" r="8"/>
+      <text class="tb e" x="718" y="88">2.80</text>
+      </g>
+      <g class="frag" data-step="2">
+      <path class="ln-g" d="M180 169 H860"/>
+      <text class="tg" x="875" y="165">with the hedge:</text>
+      <text class="tg" x="875" y="193">always 2.10</text>
+      </g>
+      <g class="frag" data-step="3">
+      <text class="tt m" x="760" y="145">we save</text>
+      <text class="tr m" x="330" y="205">we pay more</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key"><span class="lbl">Spot rate above 2.10</span>The contract saves us money: without it, we would pay more.</div>
+  </div>
+  <div>
+  <div class="box warn"><span class="lbl">Spot rate below 2.10</span>We still pay 2.10. With a forward contract we also give up the good case. With an option, we would keep it, and pay the premium.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>What the balance sheet shows</h2>
+  <p class="sub">One contract, one number: its fair value</p>
+  <table class="sm">
+    <caption>The contract with the broker</caption>
+    <thead><tr><th scope="col">Date</th><th scope="col" class="n">Receivable (€)</th><th scope="col" class="n">Payable ($)</th><th scope="col" class="n">Fair value</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">November 2</th><td class="n">2.10</td><td class="n">2.10</td><td class="n"><b>0</b></td></tr>
+      <tr class="frag" data-step="2"><th scope="row">December 31</th><td class="n">3.20</td><td class="n">2.10</td><td class="n"><b>1.10</b></td></tr>
+      <tr class="frag" data-step="3"><th scope="row">January 31</th><td class="n">2.80</td><td class="n">2.10</td><td class="n"><b>0.70</b></td></tr>
+    </tbody>
+  </table>
+  <div class="cols">
+  <div>
+  <table class="je compact">
+    <caption>The same contract, net</caption>
+    <thead><tr><th scope="col">When</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="2"><td>Dec 31</td><td>Forward Contract</td><td class="n">1.10</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td></td><td class="ind">Gain on Forward Contract</td><td class="n"></td><td class="n">1.10</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="3"><td>Jan 31</td><td>Loss on Forward Contract</td><td class="n">0.40</td><td class="n"></td></tr>
+      <tr class="frag" data-step="3"><td></td><td class="ind">Forward Contract</td><td class="n"></td><td class="n">0.40</td></tr>
+      <tr class="gap"><td colspan="4"></td></tr>
+      <tr class="frag" data-step="4"><td></td><td>Foreign Currency (1 €)</td><td class="n">2.80</td><td class="n"></td></tr>
+      <tr class="frag" data-step="4"><td></td><td class="ind">Cash</td><td class="n"></td><td class="n">2.10</td></tr>
+      <tr class="frag" data-step="4"><td></td><td class="ind">Forward Contract</td><td class="n"></td><td class="n">0.70</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="box key frag" data-step="1"><span class="lbl">Why did we show both sides?</span>So that you can see the receivable in euros. On the balance sheet, a forward contract is <b>one</b> derivative.</div>
+  <div class="box term frag" data-step="2"><span class="lbl">The same income</span>+ 1.10 and − 0.40, as before. For one month, we leave out the present value.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · A hedge</p>
+  <h2>Pumped Up Company: a hedge with real numbers</h2>
+  <p class="sub">December 16: equipment for 140,000 Swiss francs, to be paid on February 14, and a forward contract to buy the francs</p>
+  <table class="sm">
+    <caption>Value in dollars</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">December 16</th><th scope="col" class="n">December 31</th><th scope="col" class="n">February 14</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Spot rate</th><td class="n">0.68</td><td class="n">0.70</td><td class="n">0.69</td></tr>
+      <tr><th scope="row">Forward rate for February 14</th><td class="n">0.67</td><td class="n">0.695</td><td class="n">0.69</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Payable to the supplier (spot)</th><td class="n">95,200</td><td class="n">98,000</td><td class="n">96,600</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Receivable from the broker (forward)</th><td class="n">93,800</td><td class="n">97,300</td><td class="n">96,600</td></tr>
+    </tbody>
+  </table>
+  <table class="sm">
+    <caption>Gain or (loss)</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">Year 1</th><th scope="col" class="n">Year 2</th><th scope="col" class="n">Together</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Payable</th><td class="n">(2,800)</td><td class="n">1,400</td><td class="n">(1,400)</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Contract</th><td class="n">3,500</td><td class="n">(700)</td><td class="n">2,800</td></tr>
+      <tr class="strong frag" data-step="3"><th scope="row">Net</th><td class="n sum">700</td><td class="n sum">700</td><td class="n sum">1,400</td></tr>
+    </tbody>
+  </table>
+  <div class="box key frag" data-step="3"><span class="lbl">Check</span>Equipment 95,200 − cash to the broker 93,800 = 1,400. The forward rate was <b>below</b> the spot rate on the first day, so the hedge brings a small gain. (Again without the present value. With it, the two years would share the 1,400 a little differently.)</div>
+</section>
+
+<section class="slide">
+  <h2>Practice — which contract?</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 6</span>A U.S. company sold goods to a customer in Norway for <b>200,000 kroner</b>, to be received in 60 days. Which contract protects it, if the krone falls?</p>
+  <ul class="choices">
+    <li><b>A.</b> A forward contract to buy 200,000 kroner</li>
+    <li class="correct"><b>B.</b> A forward contract to sell 200,000 kroner</li>
+    <li><b>C.</b> A call option on 200,000 kroner</li>
+    <li><b>D.</b> None. A receivable can bring only a gain</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> The company will have 200,000 kroner and wants to know today what it gets for them. The contract is a payable in kroner, against the receivable in kroner.</p>
+    <p>A and C are for a company that has to <b>pay</b> kroner. (The right option would be a put, the right to sell.) D is wrong: a receivable brings a loss when the krone falls.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — Alman Company sells to Sweden</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="4">
+  <p><span class="qn">Practice 7</span>On April 20, Alman sells goods for <b>200,000 kronor</b> and, on the same day, sells 200,000 kronor forward at <b>$0.167</b>. The spot rate is <b>$0.170</b> on April 20. On June 19, both rates are <b>$0.165</b>, and everything is settled. What is the total effect of the two on net income, after the sale is recorded?</p>
+  <ul class="choices">
+    <li><b>A.</b> A gain of $400</li>
+    <li class="correct"><b>B.</b> A loss of $600</li>
+    <li><b>C.</b> A loss of $1,000</li>
+    <li><b>D.</b> A loss of $1,400</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> Receivable: 200,000 × (0.165 − 0.170) = (1,000). Contract: 200,000 × (0.167 − 0.165) = + 400. Net (600).</p>
+    <p>Check: sales 34,000, and cash from the broker 200,000 × 0.167 = 33,400. The difference is 600, known on April 20.</p>
+    <p>A is only the contract. C is only the receivable: without a hedge, Alman would lose 1,000. D takes the 400 as a loss.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Wrap-up</h2>
+  <p class="sub">Seven things to take away</p>
+  <ol class="steps">
+    <li>A <b>direct quote</b> is the price of one foreign unit in <b>our own</b> currency. If we count in dollars, up means: the dollar is weaker.</li>
+    <li><b>Quote up:</b> gain on a receivable, loss on a payable. <b>Quote down:</b> the other way around.</li>
+    <li><b>Three dates</b>, and each time the spot rate. The difference goes to net income, also before the money moves.</li>
+    <li>Only the receivable or payable in the <b>foreign currency</b> moves. The goods and the sale stay as recorded.</li>
+    <li>A <b>hedge</b> adds a position that moves the other way. The hedged item uses the spot rate, the forward contract the forward rate.</li>
+    <li>A matching forward contract <b>fixes the dollars</b> that we pay or receive. If the amount and the date match, we know the <b>combined</b> gain or loss on the first day. What the contract has saved, we know only at the end.</li>
+    <li><b>Next lecture:</b> a whole set of statements in a foreign currency.</li>
+  </ol>
+</section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>

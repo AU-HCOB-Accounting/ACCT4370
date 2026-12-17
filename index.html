@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACCT 4370 Advanced Accounting</title>
+  <meta name="description" content="Course page of ACCT 4370 Advanced Accounting at Augusta University, with the lecture notes.">
+  <style>
+  :root{--ink:#10233b;--navy:#1a3a5c;--blue:#2b579a;--gold:#d9ac4c;--paper:#f5f7fa;--text:#22303f;--soft:#526272;--line:#d7dee7;
+    --ui:system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;--book:Georgia,"Times New Roman",serif;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{font:400 1rem/1.55 var(--ui);color:var(--text);background:var(--paper);}
+  ul,ol{list-style:none;}
+  img{display:block;max-width:100%;height:auto;}
+  a{color:var(--blue);}
+  a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px;}
+  .hero a:focus-visible,footer a:focus-visible{outline-color:var(--gold);}
+  .in{max-width:1200px;margin:0 auto;padding:0 32px;}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:.6rem 1rem;}
+  .keep{white-space:nowrap;}
+  .go{display:inline-block;margin-left:.45em;font-weight:400;transition:transform .15s;}
+  a:hover .go{transform:translateX(3px);}
+  h2,h1.plain{font:700 1.75rem/1.2 var(--book);color:var(--navy);text-wrap:balance;}
+  p{text-wrap:pretty;}
+
+  .school{background:#fff;}
+  .school .in{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:14px;padding-bottom:14px;}
+  .school img{width:282px;}
+  .school span{font:700 1.05rem/1 var(--ui);color:var(--navy);white-space:nowrap;}
+
+  /* the T-account: the course on the bar, where to go on the left, the schedule on the right */
+  .hero{color:#fff;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 34px),var(--ink);}
+  .hero .in{padding-top:26px;padding-bottom:34px;}
+  .title{display:flex;justify-content:space-between;align-items:baseline;gap:.2rem 2rem;flex-wrap:wrap;
+    margin-top:4px;padding-bottom:16px;border-bottom:4px solid var(--gold);}
+  .title h1{font:700 clamp(2.1rem,4.7vw,3.7rem)/1.05 var(--book);letter-spacing:-.01em;text-wrap:balance;}
+  .title p{font:400 clamp(1.5rem,2.9vw,2.3rem)/1.1 var(--book);color:var(--gold);white-space:nowrap;}
+  .t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .left{border-right:4px solid var(--gold);padding:10px 36px 26px 0;}
+  .right{padding:26px 0 26px 36px;min-width:0;}
+  .right h2{color:#fff;font-size:1.55rem;margin-bottom:8px;}
+  .right p{color:#dfe7f0;max-width:34rem;}
+  .entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;}
+  .entries li>*{display:block;height:100%;padding:19px 0 18px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.17);}
+  .entries b{display:block;font:700 1.22rem/1.3 var(--ui);}
+  .entries li>*>span{font-size:.95rem;color:#c3d0df;}
+  .entries a:hover b{color:var(--gold);}
+  .entries .soon b{font-weight:600;color:#c3d0df;}
+
+  main>section.in{padding-top:52px;padding-bottom:8px;}
+  .chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px;}
+  .chapters a{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;
+    text-decoration:none;color:var(--text);transition:box-shadow .16s,border-color .16s;}
+  .chapters a:hover,.notes a:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13);}
+  .chapters b{font-weight:600;color:var(--soft);}
+  .chapters a>span{font:700 1.2rem/1.35 var(--ui);color:var(--navy);margin:2px 0 10px;}
+  .chapters i,.notes i{font-style:normal;font-size:.875rem;color:var(--soft);}
+  .chapters i{margin-top:auto;}
+
+  .back{margin-bottom:10px;}
+  .back a{color:#fff;font-weight:600;text-decoration:none;}
+  .back a:hover{color:var(--gold);}
+  .small .in{padding-top:18px;padding-bottom:30px;}
+  .small .title{border-bottom:0;padding-bottom:0;}
+  .jump{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;}
+  .jump a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:3px;}
+  .ch h2 b{display:block;font:600 1rem/1.4 var(--ui);color:var(--soft);}
+  .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;margin-top:18px;}
+  .notes a{display:grid;grid-template-columns:6.2rem minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;height:100%;align-content:start;background:#fff;
+    border:1px solid var(--line);border-radius:10px;padding:15px 18px;text-decoration:none;color:var(--text);}
+  .notes b{font-weight:600;color:var(--soft);}
+  .notes a>span{font:700 1.08rem/1.35 var(--ui);color:var(--navy);}
+  .notes i{white-space:nowrap;}
+  .notes em{grid-column:2/-1;font-style:normal;font-size:.925rem;color:var(--soft);}
+  .how{display:grid;gap:10px;margin-top:16px;max-width:52rem;}
+
+  footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem;}
+  footer .in{display:grid;grid-template-columns:repeat(2,auto);justify-content:space-between;gap:20px 30px;padding-top:30px;padding-bottom:34px;}
+  footer b{color:#fff;font-size:1rem;}
+  footer a{color:#fff;text-underline-offset:3px;}
+
+  @media (max-width:960px){
+    .t{grid-template-columns:1fr;}
+    .right{padding:22px 0 0;border-top:4px solid var(--gold);}
+    .left{border-right:0;padding:4px 0 22px;}
+    .chapters{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .notes{grid-template-columns:1fr;}
+  }
+  @media (max-width:560px){
+    .in{padding:0 18px;}
+    .school .in{padding-top:11px;padding-bottom:11px;}
+    .school img{width:212px;}
+    .entries{column-gap:18px;}
+    .entries b{font-size:1.08rem;}
+    .entries li>*{padding:14px 0;}
+    .entries li>*>span{font-size:.875rem;}
+    .chapters,footer .in{grid-template-columns:1fr;}
+    .notes a{grid-template-columns:minmax(0,1fr) auto;}
+    .notes a>span,.notes em{grid-column:1/-1;}
+    .notes i{grid-row:1;grid-column:2;}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.go,.chapters a{transition:none;}}
+  @media print{.hero,footer{background:#fff;color:#000;}}
+</style>
+</head>
+<body>
+<a class="skip" href="#chapters">Skip to the chapters</a>
+<div class="school"><div class="in"><img src="images/hull-logo.png" alt="Augusta University, James M. Hull College of Business" width="923" height="170"><span>ACCT 4370</span></div></div>
+<header class="hero"><div class="in">
+  <div class="title"><h1>Advanced Accounting</h1></div>
+  <div class="t">
+    <nav class="left" aria-label="Course"><ul class="entries" role="list"><li><a href="lecture-notes.html"><b>Lecture <span class="keep">Notes<span class="go" aria-hidden="true">&rarr;</span></span></b><span>26 lectures, with practice questions and solved problems</span></a></li><li><div class="soon"><b>D2L</b><span>Not open yet</span></div></li><li><div class="soon"><b>Interactive Textbook</b><span>In preparation</span></div></li><li><div class="soon"><b>Syllabus</b><span>Not posted yet</span></div></li></ul></nav>
+    <section class="right" aria-labelledby="schedule-h"><h2 id="schedule-h">Schedule</h2><p>Not posted yet.</p></section>
+  </div>
+</div></header>
+<main>
+  <section class="in" id="chapters" aria-labelledby="chapters-h">
+    <h2 id="chapters-h">The course in six chapters</h2>
+    <ol class="chapters" role="list"><li><a href="lecture-notes.html#ch1"><b>Chapter 1</b><span>Statement of Cash <span class="keep">Flows<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 1 to 5</i></a></li><li><a href="lecture-notes.html#ch2"><b>Chapter 2</b><span>Accounting Change and Error <span class="keep">Correction<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 6 and 7</i></a></li><li><a href="lecture-notes.html#ch3"><b>Chapter 3</b><span>Foreign <span class="keep">Currency<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 8 and 9</i></a></li><li><a href="lecture-notes.html#ch4"><b>Chapter 4</b><span>Revenue Recognition: Long-Term <span class="keep">Contracts<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 10 to 12</i></a></li><li><a href="lecture-notes.html#ch5"><b>Chapter 5</b><span>Business <span class="keep">Combination<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 13 to 17</i></a></li><li><a href="lecture-notes.html#ch6"><b>Chapter 6</b><span>Consolidated Financial <span class="keep">Statements<span class="go" aria-hidden="true">&rarr;</span></span></span><i>Lectures 18 to 26</i></a></li></ol>
+  </section>
+</main>
+<footer><div class="in">
+  <p><b>Sang Hyun (Sam) Park, Ph.D.</b><br>Professor of Accounting, Knox School of Accountancy</p>
+  <p>Allgood Hall, E144<br>(706) 729-2172<br><a href="mailto:sapark@augusta.edu">sapark@augusta.edu</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 4370 Lecture 9 — Foreign Currency: Remeasurement and Translation</title>
+<meta name="description" content="The functional currency, one picture for remeasurement and translation, the rate for each account, Kristi Corporation worked both ways, and mixed problems.">
+<link rel="stylesheet" href="_assets/deck.css">
+</head>
+<body data-tag="ACCT 4370 · Lecture 9">
+<div id="stage">
+
+<section class="slide cover">
+  <div class="c-text">
+    <p class="kicker">ACCT 4370 · Advanced Accounting</p>
+    <h1>Foreign Currency: <span class="soft">Remeasurement and Translation</span></h1>
+    <p class="c-sub">Chapter 3, part 2 — a subsidiary keeps its books in another currency, and we need its statements in dollars</p>
+  </div>
+  <div class="c-who">
+    <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+    <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Today</h2>
+  <p class="sub">What you will be able to do at the end of this lecture</p>
+  <ol class="steps">
+    <li>Find the <b>functional currency</b> of a foreign subsidiary.</li>
+    <li>Say whether we <b>remeasure</b>, <b>translate</b>, or do both, one after the other.</li>
+    <li>Choose the <b>exchange rate</b> for each account.</li>
+    <li>Work one company both ways, and find the <b>difference</b> at the end.</li>
+    <li>Say where the difference goes: <b>net income</b> or <b>other comprehensive income</b> (OCI).</li>
+  </ol>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 1</p>
+  <h2>Which currency counts?</h2>
+  <p class="sub">Everything begins with the functional currency.</p>
+  <ul>
+    <li>Three currencies, one picture</li>
+    <li>How to find the functional currency</li>
+    <li>Four subsidiaries, practices 1 and 2</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Which currency counts?</p>
+  <h2>Why do we need this?</h2>
+  <p class="sub">Our subsidiary has a whole set of statements in another currency</p>
+  <div class="cols">
+  <div>
+  <div class="box key"><span class="lbl">We are a U.S. parent</span>Our reports are in dollars. A subsidiary in Mexico keeps its books in pesos. Before we can consolidate it, we need its numbers in dollars.</div>
+  <div class="box term"><span class="lbl">Also for the equity method</span>We own 30% of a foreign company: we need our share of its income in dollars.</div>
+  </div>
+  <div>
+  <div class="box emph"><span class="lbl">First U.S. GAAP, then the currency</span>The foreign statements have to follow U.S. GAAP first. Then we change the currency.</div>
+  <div class="box warn"><span class="lbl">One rate for everything?</span>That would be easy. But the rules use different rates for different accounts. So there is a <b>difference</b> at the end, and we have to put it somewhere.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Which currency counts?</p>
+  <h2>Three currencies</h2>
+  <p class="sub">Recording, functional, reporting</p>
+  <table class="sm">
+    <caption>Look at the subsidiary, not at the parent</caption>
+    <thead><tr><th scope="col"></th><th scope="col">What is it?</th><th scope="col">Example: our sales office in Mexico</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Recording currency</th><td>The currency of the subsidiary's <b>books</b>. Usually the local currency</td><td>peso</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Functional currency</th><td>The currency in which the subsidiary really <b>does its business</b>: it earns and spends cash in it</td><td>dollar, if its daily business and its cash depend on the U.S. parent and the dollar</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Reporting currency</th><td>The currency of the <b>consolidated statements</b></td><td>dollar</td></tr>
+    </tbody>
+  </table>
+  <div class="box key"><span class="lbl">The middle one decides</span>Is the functional currency the same as the recording currency? The same as the reporting currency? Or neither?</div>
+  <div class="box warn"><span class="lbl">It follows from the facts</span>The owner alone does not decide. A company that does its business in India in rupees has the rupee, even if its parent is American. But it can be the parent's currency, as in our sales office.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Which currency counts?</p>
+  <h2>One picture for the whole topic</h2>
+  <p class="sub">Up is remeasurement, down is translation</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="From the books to the report (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 320" role="img" aria-label="Three boxes. On the left the recording currency, at the top the functional currency, on the right the reporting currency, the dollar. An arrow from recording up to functional is called remeasurement, and its difference goes to net income. An arrow from functional down to reporting is called translation, and its difference goes to other comprehensive income.">
+      <rect class="bx-n" x="450" y="10" width="260" height="76"/>
+      <text class="tw m" x="580" y="56">Functional</text>
+      <rect class="bx" x="60" y="230" width="260" height="76"/>
+      <text class="tb m" x="190" y="262">Recording</text>
+      <text class="ts m" x="190" y="290">the books</text>
+      <rect class="bx" x="840" y="230" width="260" height="76"/>
+      <text class="tb m" x="970" y="262">Reporting</text>
+      <text class="ts m" x="970" y="290">the dollar</text>
+      <g class="frag" data-step="1">
+      <path class="ln-g" d="M210 222 L432 74"/>
+      <path class="hd-g" d="M426 66 L447 64 L437 83 Z"/>
+      <text class="tg e" x="262" y="122">Remeasurement</text>
+      <text class="tg e" x="262" y="150">to net income</text>
+      </g>
+      <g class="frag" data-step="2">
+      <path class="ln-t" d="M716 64 L938 212"/>
+      <path class="hd-t" d="M944 204 L953 223 L932 221 Z"/>
+      <text class="tt" x="898" y="122">Translation</text>
+      <text class="tt" x="898" y="150">to OCI</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box emph frag" data-step="1"><span class="lbl">Not the same on the left?</span>Remeasure. The other name is <b>temporal method</b>.</div>
+  </div>
+  <div>
+  <div class="box term frag" data-step="2"><span class="lbl">Not the same on the right?</span>Translate. The other name is <b>current rate method</b>.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Which currency counts?</p>
+  <h2>How do we find the functional currency?</h2>
+  <p class="sub">Look at all the facts together</p>
+  <table class="sm">
+    <caption>Where does the subsidiary belong?</caption>
+    <thead><tr><th scope="col">Question</th><th scope="col">Its own country: the local currency</th><th scope="col">The parent: the dollar</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Who runs the day, and where does the cash go?</th><td>It is largely on its own, with its own cash</td><td>It works as a part of the parent, and its cash goes there</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Where are the customers, and what sets the prices?</th><td>Mostly its own country, with local prices</td><td>Mostly the parent, or world prices in dollars</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Where do goods and wages come from?</th><td>Mostly local costs</td><td>Mostly from the parent's country</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">Where does the money come from?</th><td>Local loans and its own cash</td><td>The parent, or loans in dollars</td></tr>
+    </tbody>
+  </table>
+  <div class="box key"><span class="lbl">No single answer decides</span>In unclear cases, management has to judge all facts together.</div>
+  <div class="box warn"><span class="lbl">Highly inflationary: prices up by about 100% or more over three years together</span>The local money is no good measure any more. We then remeasure <b>as if</b> the dollar were the functional currency, and the difference goes to net income.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 1 · Which currency counts?</p>
+  <h2>Four subsidiaries of a U.S. parent</h2>
+  <p class="sub">Find the functional currency, then look at the picture</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="What do we do? (scrolls sideways on a narrow screen)">
+  <table class="sm">
+    <caption>What do we do?</caption>
+    <thead><tr><th scope="col">Subsidiary</th><th scope="col">Books</th><th scope="col">Functional</th><th scope="col">What we do</th><th scope="col">Difference goes to</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">In the U.K., on its own; it earns and spends in pounds</th><td>pound</td><td>pound</td><td>translate</td><td>OCI</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">A sales office in Mexico that depends on the parent and the dollar</th><td>peso</td><td>dollar</td><td>remeasure</td><td>net income</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">In the U.K., but does its business in the euro area</th><td>pound</td><td>euro</td><td>remeasure to euros, <b>then</b> translate to dollars</td><td>net income, then OCI</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">In a highly inflationary country</th><td>local money</td><td>as if: dollar</td><td>remeasure</td><td>net income</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box key"><span class="lbl">Three questions, always in this order</span>Functional currency? Method? Where does the difference go?</div>
+</section>
+
+<section class="slide">
+  <h2>Practice — four countries, one company</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 1</span>A company in the United Kingdom does its normal business in <b>British pounds</b>. It reports in the European Union in euros, and in the United States in U.S. dollars. It belongs to an investor in Japan. What is its functional currency?</p>
+  <ul class="choices">
+    <li><b>A.</b> The euro</li>
+    <li class="correct"><b>B.</b> The British pound</li>
+    <li><b>C.</b> The U.S. dollar</li>
+    <li><b>D.</b> The Japanese yen</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> It does its business in pounds.</p>
+    <p>A and C are reporting currencies. D is the currency of the owner, and the owner does not decide.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — Cpex, a sales outlet in Mexico</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 2</span>Cpex is a wholly owned subsidiary of Apex, a U.S. company. Cpex keeps its books in <b>pesos</b>. It is mainly a <b>sales outlet for Apex</b>, and its daily business depends on the <b>U.S. dollar</b>. Which statement is right?</p>
+  <ul class="choices">
+    <li><b>A.</b> The peso is the functional currency. We translate</li>
+    <li class="correct"><b>B.</b> The dollar is the functional currency. We remeasure</li>
+    <li><b>C.</b> We first translate into the functional currency, and then into the reporting currency</li>
+    <li><b>D.</b> We first remeasure into the functional currency, and then translate into the reporting currency</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> Cpex works as a part of its parent: the functional currency is the dollar. The books are in pesos, so we remeasure pesos into dollars, and we are done.</p>
+    <p>A is for a company largely on its own. D needs a functional currency that is <b>neither</b> peso nor dollar. C has the wrong first step: the way <b>into</b> the functional currency is always remeasurement.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 2</p>
+  <h2>Which rate for which account?</h2>
+  <p class="sub">Current, historical, or average.</p>
+  <ul>
+    <li>Monetary or not?</li>
+    <li>The rate table</li>
+    <li>Where the difference hides, practices 3 to 5</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · Which rate for which account?</p>
+  <h2>Monetary or not?</h2>
+  <p class="sub">We need this question only for remeasurement</p>
+  <div class="cols">
+  <div>
+  <h3>Monetary</h3>
+  <div class="box key"><span class="lbl">A fixed or determinable amount of money</span>to receive or to pay, whatever happens to the prices of goods</div>
+  <ul>
+    <li>cash</li>
+    <li>accounts and notes receivable, less the allowance, also long-term</li>
+    <li>ordinary bonds that we hold</li>
+    <li>accounts payable, wages payable</li>
+    <li>notes and bonds payable, with their discount or premium</li>
+  </ul>
+  </div>
+  <div>
+  <h3>Nonmonetary</h3>
+  <div class="box term"><span class="lbl">Everything else</span>a thing, a right, or a service</div>
+  <ul>
+    <li>inventory, prepaid expenses</li>
+    <li>property, plant, and equipment, accumulated depreciation</li>
+    <li>patents and other intangibles, goodwill</li>
+    <li>common shares of other companies, also of a subsidiary</li>
+    <li>unearned revenue: we owe goods or a service</li>
+    <li>common stock, preferred stock (at the amount of its issue), additional paid-in capital</li>
+  </ul>
+  </div>
+  </div>
+  <div class="box warn"><span class="lbl">"Easy to sell" is not the test</span>Shares are easy to sell, but they are nonmonetary: nobody promised a fixed amount. A loan that comes back in ten years is monetary.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · Which rate for which account?</p>
+  <h2>The rate table</h2>
+  <p class="sub">Current = year-end. Historical = the day when the item came in. Average = weighted average of the year</p>
+  <table class="sm">
+    <caption>Two methods</caption>
+    <thead><tr><th scope="col">Account</th><th scope="col">Remeasurement</th><th scope="col">Translation</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Monetary assets and liabilities</th><td>current</td><td>current</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Nonmonetary at <b>cost</b>: inventory, plant, intangibles; unearned revenue</th><td><b>historical</b></td><td><b>current</b></td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Nonmonetary at <b>fair value</b>: shares with a market price</th><td>current</td><td>current</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Common stock and additional paid-in capital</th><td>historical</td><td>historical</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Dividends</th><td>day of the declaration</td><td>day of the declaration</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">Revenue and most expenses</th><td>average (*)</td><td>average (*)</td></tr>
+      <tr class="frag" data-step="5"><th scope="row">Cost of goods sold, depreciation, amortization of intangibles, revenue from unearned revenue</th><td><b>historical</b></td><td><b>average</b> (*)</td></tr>
+      <tr class="frag" data-step="6"><th scope="row">The difference goes to</th><td><b>net income</b></td><td><b>OCI</b></td></tr>
+    </tbody>
+  </table>
+  <div class="box key"><span class="lbl">Only two rows have different rates</span>Nonmonetary items at cost, and what comes from them in the income statement.</div>
+  <p class="note">(*) Exactly: the rate of the day of each item. An average is allowed if it is close. One large, unusual sale gets the rate of its own day.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 2 · Which rate for which account?</p>
+  <h2>Where does the difference hide?</h2>
+  <p class="sub">Different rates, so the balance sheet does not balance by itself</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="The plug in each method (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 330" role="img" aria-label="Two balance sheets drawn as columns. Remeasurement: assets on one side; liabilities, common stock, and retained earnings on the other side. Retained earnings is the amount that is missing. Translation: assets on one side; liabilities, common stock, retained earnings rolled forward, and accumulated OCI on the other side. Accumulated OCI is the amount that is missing.">
+      <text class="tl m" x="270" y="28">Remeasurement</text>
+      <rect class="bx" x="70" y="50" width="180" height="270"/>
+      <text class="tb m" x="160" y="192">Assets</text>
+      <rect class="bx" x="290" y="50" width="180" height="90"/>
+      <text class="tb m" x="380" y="102">Liabilities</text>
+      <rect class="bx-w" x="290" y="140" width="180" height="90"/>
+      <text class="tb m" x="380" y="192">Common stock</text>
+      <g class="frag" data-step="1">
+      <rect class="bx-g" x="290" y="230" width="180" height="90"/>
+      <text class="tg m" x="380" y="270">Retained earnings</text>
+      <text class="tg m" x="380" y="298">= the plug</text>
+      </g>
+      <text class="tl m" x="850" y="28">Translation</text>
+      <rect class="bx" x="650" y="50" width="180" height="270"/>
+      <text class="tb m" x="740" y="192">Assets</text>
+      <rect class="bx" x="870" y="50" width="180" height="90"/>
+      <text class="tb m" x="960" y="102">Liabilities</text>
+      <rect class="bx-w" x="870" y="140" width="180" height="60"/>
+      <text class="tb m" x="960" y="177">Common stock</text>
+      <rect class="bx-w" x="870" y="200" width="180" height="60"/>
+      <text class="tb m" x="960" y="237">Retained earnings</text>
+      <g class="frag" data-step="2">
+      <rect class="bx-g" x="870" y="260" width="180" height="60"/>
+      <text class="tg m" x="960" y="297">AOCI = the plug</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box emph frag" data-step="1"><span class="lbl">Easiest order: balance sheet first</span>It tells us what retained earnings has to be. Then we know net income. If all other accounts are measured correctly, the <b>remeasurement gain or loss</b> is what is missing in the income statement.</div>
+  </div>
+  <div>
+  <div class="box term frag" data-step="2"><span class="lbl">Easiest order: income statement first</span>Net income goes into retained earnings: beginning + net income − dividends. What is still missing is the <b>translation adjustment</b>, in accumulated OCI.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — which one gets a historical rate?</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 3</span>We <b>remeasure</b> the statements of a subsidiary. Which item gets a historical rate?</p>
+  <ul class="choices">
+    <li class="correct"><b>A.</b> Inventory at cost</li>
+    <li><b>B.</b> Shares of other companies, reported at their market price</li>
+    <li><b>C.</b> Bonds payable</li>
+    <li><b>D.</b> Wages payable</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>A.</b> Inventory is a thing, reported at cost.</p>
+    <p>C and D are fixed amounts of money: monetary. B is nonmonetary, too, but its value is the market price <b>of today</b>, so it gets the rate of today.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — which one does not get the current rate?</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 4</span>We <b>translate</b> the statements of a subsidiary into dollars. Which item does <b>not</b> get the year-end rate?</p>
+  <ul class="choices">
+    <li><b>A.</b> Accounts receivable</li>
+    <li><b>B.</b> Plant assets</li>
+    <li><b>C.</b> Notes payable</li>
+    <li class="correct"><b>D.</b> Common stock</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>D.</b> It gets the rate of the day when the shares were issued.</p>
+    <p>A, B, and C: in a translation, all assets and all liabilities get the year-end rate. B would be right for a remeasurement.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — the same account, two methods</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 5</span>Sales and depreciation come evenly over the year. Which item of a foreign subsidiary has a <b>different rate</b> in a remeasurement and in a translation?</p>
+  <ul class="choices">
+    <li><b>A.</b> Sales revenue</li>
+    <li class="correct"><b>B.</b> Depreciation expense</li>
+    <li><b>C.</b> Cash in a foreign bank</li>
+    <li><b>D.</b> Common stock</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> Remeasurement: the historical rate of the machine. Translation: the rates of the days on which the depreciation is recognized. Here the average of the year fits.</p>
+    <p>A has the average rate in both, C the current rate, D the historical rate.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 3</p>
+  <h2>Kristi Corporation, both ways</h2>
+  <p class="sub">The same company, the same books, two different results.</p>
+  <ul>
+    <li>The facts</li>
+    <li>Translation: income statement, balance sheet, the plug</li>
+    <li>A second year with dividends</li>
+    <li>Remeasurement: balance sheet, income statement, the plug</li>
+    <li>Why the results are so different</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>Kristi Corporation: the facts</h2>
+  <p class="sub">A foreign subsidiary of a U.S. company. Its books are in local currency units (LCU)</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="The rates of Year 2 (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 225" role="img" aria-label="A time line from December 31 of Year 1 to December 31 of Year 2. At the start, 1 LCU costs 0.18 dollars; Kristi issues shares for 200,000 LCU and buys plant assets for 275,000 LCU. The weighted average of Year 2 is 0.1275 dollars. At the end, 1 LCU costs 0.10 dollars.">
+      <path class="ax" d="M100 70 H1060"/>
+      <circle class="pt" cx="180" cy="70" r="10"/>
+      <text class="tb m" x="180" y="42">December 31, Year 1</text>
+      <text class="tl m" x="180" y="118">$0.18</text>
+      <text class="m" x="180" y="152">shares issued: 200,000 LCU</text>
+      <text class="m" x="180" y="180">plant bought: 275,000 LCU</text>
+      <circle class="pt" cx="980" cy="70" r="10"/>
+      <text class="tb m" x="980" y="42">December 31, Year 2</text>
+      <text class="tl m" x="980" y="118">$0.10</text>
+      <text class="m" x="980" y="152">year-end</text>
+      <text class="tb m" x="580" y="42">Year 2</text>
+      <text class="tl m" x="580" y="118">$0.1275</text>
+      <text class="m" x="580" y="152">weighted average: sales and</text>
+      <text class="m" x="580" y="180">purchases evenly over the year</text>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box key"><span class="lbl">Three rates</span>Historical <b>0.18</b> for shares and plant. Average <b>0.1275</b>. Current <b>0.10</b>.</div>
+  </div>
+  <div>
+  <div class="box term"><span class="lbl">The first year of business</span>No beginning inventory, beginning retained earnings 0, no dividends.</div>
+  </div>
+  </div>
+  <div class="box warn"><span class="lbl">One assumption</span>We assume that 0.1275 is close to the historical rates of <b>all</b> goods: the goods that were sold and the goods that are still there.</div>
+  <div class="box emph"><span class="lbl">We do it twice</span>First as if the LCU were the functional currency (translation), then as if the dollar were (remeasurement). In real life, only one of the two is right.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>Translation, step 1: the income statement</h2>
+  <p class="sub">Every line at the average rate of 0.1275</p>
+  <div class="cols w64">
+  <div>
+  <table class="sm">
+    <caption>Kristi, Year 2</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">LCU</th><th scope="col" class="n">Rate</th><th scope="col" class="n">Dollars</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Sales</th><td class="n">525,000</td><td class="n">0.1275</td><td class="n">66,938</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Cost of goods sold</th><td class="n">(400,000)</td><td class="n">0.1275</td><td class="n">(51,000)</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Depreciation expense</th><td class="n">(22,000)</td><td class="n">0.1275</td><td class="n">(2,805)</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Selling expenses</th><td class="n">(31,000)</td><td class="n">0.1275</td><td class="n">(3,953)</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Other operating expenses</th><td class="n">(11,000)</td><td class="n">0.1275</td><td class="n">(1,403)</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Income tax expense</th><td class="n">(19,000)</td><td class="n">0.1275</td><td class="n">(2,423)</td></tr>
+      <tr class="strong frag" data-step="2"><th scope="row">Net income</th><td class="n sum">42,000</td><td class="n"></td><td class="n sum">5,354</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Into retained earnings</span>0 + 5,354 − 0 = <b>5,354</b></div>
+  <div class="box warn frag" data-step="2"><span class="lbl">Depreciation, too</span>Not 0.18, the rate of the machine. Depreciation of this year gets the rates of <b>this</b> year, and here the average is close to them.</div>
+  </div>
+  </div>
+  <p class="note">42,000 × 0.1275 = 5,355. The difference of 1 comes from rounding each line. The income tax expense is given, and we take it as it is.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>Translation, step 2: the balance sheet</h2>
+  <p class="sub">Assets and liabilities at 0.10, common stock at 0.18</p>
+  <div class="cols w64">
+  <div>
+  <table class="sm">
+    <caption>Kristi, December 31, Year 2</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">LCU</th><th scope="col">Rate</th><th scope="col" class="n">Dollars</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Cash</th><td class="n">10,000</td><td>0.10</td><td class="n">1,000</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Accounts receivable</th><td class="n">50,000</td><td>0.10</td><td class="n">5,000</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Inventory</th><td class="n">95,000</td><td>0.10</td><td class="n">9,500</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Plant assets, net (275,000 − 22,000)</th><td class="n">253,000</td><td>0.10</td><td class="n">25,300</td></tr>
+      <tr class="strong frag" data-step="1"><th scope="row">Total assets</th><td class="n sum">408,000</td><td></td><td class="n sum">40,800</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Accounts payable 34,000, long-term debt 132,000</th><td class="n">166,000</td><td>0.10</td><td class="n">16,600</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Common stock</th><td class="n">200,000</td><td>0.18</td><td class="n">36,000</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Retained earnings</th><td class="n">42,000</td><td>step 1</td><td class="n">5,354</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">Accumulated OCI</th><td class="n"></td><td><b>plug</b></td><td class="n"><b>(17,154)</b></td></tr>
+      <tr class="strong frag" data-step="4"><th scope="row">Total liabilities and equity</th><td class="n sum">408,000</td><td></td><td class="n sum">40,800</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="box key frag" data-step="3"><span class="lbl">So far</span>16,600 + 36,000 + 5,354 = <b>57,954</b>. But the assets are only 40,800.</div>
+  <div class="box warn frag" data-step="4"><span class="lbl">The plug</span>40,800 − 57,954 = <b>(17,154)</b>. It goes to OCI of the year, and stays in accumulated OCI.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>A second year: the beginning balance and dividends</h2>
+  <p class="sub">Our subsidiary in Mexico, in pesos (MP). Translation</p>
+  <div class="cols">
+  <div>
+  <table class="sm">
+    <caption>Retained earnings</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">MP</th><th scope="col">Rate</th><th scope="col" class="n">Dollars</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Beginning</th><td class="n">60,000</td><td>last year's report</td><td class="n">5,700</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Net income</th><td class="n">35,000</td><td>0.1000 average</td><td class="n">3,500</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Dividends</th><td class="n">(20,000)</td><td>0.1010 declared</td><td class="n">(2,020)</td></tr>
+      <tr class="strong frag" data-step="3"><th scope="row">Ending</th><td class="n sum">75,000</td><td></td><td class="n sum">7,180</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <table class="sm">
+    <caption>Balance sheet</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">MP</th><th scope="col">Rate</th><th scope="col" class="n">Dollars</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="4"><th scope="row">Total assets</th><td class="n">125,000</td><td>0.1020</td><td class="n">12,750</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">Liabilities</th><td class="n">20,000</td><td>0.1020</td><td class="n">2,040</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">Common stock</th><td class="n">30,000</td><td>0.0950</td><td class="n">2,850</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">Retained earnings</th><td class="n">75,000</td><td>left</td><td class="n">7,180</td></tr>
+      <tr class="frag" data-step="5"><th scope="row">Accumulated OCI</th><td class="n"></td><td><b>plug</b></td><td class="n"><b>680</b></td></tr>
+    </tbody>
+  </table>
+  </div>
+  </div>
+  <div class="box key frag" data-step="1"><span class="lbl">Beginning retained earnings</span>We do not compute them again. We take the <b>dollars</b> of last year's report.</div>
+  <div class="box term frag" data-step="5"><span class="lbl">Accumulated OCI, and OCI of this year</span>The plug is the <b>balance</b> at year-end. OCI of the year is the change. Here, last year ended with a balance of 0, at a rate of 0.0950. So OCI of this year is + 680: the peso went up to 0.1020.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>Where does accumulated OCI end?</h2>
+  <p class="sub">The adjustment waits in equity</p>
+  <div class="cols">
+  <div>
+  <div class="box key"><span class="lbl">As long as we have the subsidiary</span>Each year's adjustment goes to OCI. The balance stays in accumulated OCI, a part of equity. It can be negative, as for Kristi.</div>
+  </div>
+  <div>
+  <div class="box term"><span class="lbl">When we sell it and lose control</span><b>Its</b> balance leaves accumulated OCI and becomes a part of the <b>gain or loss on the sale</b>, in net income. The same when we close the subsidiary down completely, or almost completely.</div>
+  </div>
+  </div>
+  <div class="box warn"><span class="lbl">A few shares sold, control kept?</span>Then nothing of this balance goes to net income.</div>
+  <div class="box emph"><span class="lbl">Why not in net income each year?</span>The subsidiary did its business in its own currency, and its income there has not changed. Only the <b>dollar amount</b> of its net assets changed when we translated them.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>Remeasurement, step 1: the balance sheet</h2>
+  <p class="sub">Monetary items at 0.10, the others at their historical rate</p>
+  <div class="cols w64">
+  <div>
+  <table class="sm">
+    <caption>Kristi, December 31, Year 2</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">LCU</th><th scope="col">Rate</th><th scope="col" class="n">Dollars</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Cash</th><td class="n">10,000</td><td>0.10</td><td class="n">1,000</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Accounts receivable</th><td class="n">50,000</td><td>0.10</td><td class="n">5,000</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Inventory, at cost</th><td class="n">95,000</td><td>0.1275</td><td class="n">12,113</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Plant assets, net (275,000 − 22,000)</th><td class="n">253,000</td><td>0.18</td><td class="n">45,540</td></tr>
+      <tr class="strong frag" data-step="2"><th scope="row">Total assets</th><td class="n sum">408,000</td><td></td><td class="n sum">63,653</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Liabilities, all monetary</th><td class="n">166,000</td><td>0.10</td><td class="n">16,600</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Common stock</th><td class="n">200,000</td><td>0.18</td><td class="n">36,000</td></tr>
+      <tr class="frag" data-step="4"><th scope="row">Retained earnings</th><td class="n">42,000</td><td><b>plug</b></td><td class="n"><b>11,053</b></td></tr>
+      <tr class="strong frag" data-step="4"><th scope="row">Total liabilities and equity</th><td class="n sum">408,000</td><td></td><td class="n sum">63,653</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Inventory at 0.1275?</span>The rule: the rates of the days on which the <b>remaining</b> goods were bought. Here we assume that 0.1275 is close to them.</div>
+  <div class="box warn frag" data-step="4"><span class="lbl">The plug</span>63,653 − 16,600 − 36,000 = <b>11,053</b>. Retained earnings have to be this amount.</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>Remeasurement, step 2: the income statement</h2>
+  <p class="sub">Net income has to be 11,053</p>
+  <div class="cols w64">
+  <div>
+  <table class="sm">
+    <caption>Kristi, Year 2</caption>
+    <thead><tr><th scope="col"></th><th scope="col" class="n">LCU</th><th scope="col">Rate</th><th scope="col" class="n">Dollars</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Sales</th><td class="n">525,000</td><td>0.1275</td><td class="n">66,938</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Cost of goods sold</th><td class="n">(400,000)</td><td>0.1275</td><td class="n">(51,000)</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Depreciation expense</th><td class="n">(22,000)</td><td><b>0.18</b></td><td class="n">(3,960)</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Other expenses, with taxes</th><td class="n">(61,000)</td><td>0.1275</td><td class="n">(7,779)</td></tr>
+      <tr class="strong frag" data-step="1"><th scope="row">Before the currency gain</th><td class="n sum">42,000</td><td></td><td class="n sum">4,199</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Remeasurement gain</th><td class="n"></td><td><b>plug</b></td><td class="n"><b>6,854</b></td></tr>
+      <tr class="strong frag" data-step="2"><th scope="row">Net income</th><td class="n sum">42,000</td><td></td><td class="n sum">11,053</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Why 11,053?</span>Beginning retained earnings 0, no dividends. So the 11,053 of the balance sheet are the net income of the year.</div>
+  <div class="box warn frag" data-step="3"><span class="lbl">The plug</span>11,053 − 4,199 = <b>6,854</b>. A gain, in net income.</div>
+  </div>
+  </div>
+  <p class="note">Depreciation follows the machine: 0.18. Cost of goods sold follows the goods: 0.1275. The 7,779 are three lines, each rounded (3,953 + 1,403 + 2,423).</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>A loss here, a gain there?</h2>
+  <p class="sub">The LCU fell from 0.18 to 0.10. Why is one result negative and the other positive?</p>
+  <div class="cols">
+  <div>
+  <h3>Translation: (17,154)</h3>
+  <div class="box warn"><span class="lbl">All assets and all liabilities move</span>Kristi began with net assets of <b>200,000</b>: × (0.10 − 0.18) = (16,000). The income of the year is worth less, too: 42,000 × 0.10 − 5,354 = (1,154). Its currency fell: a <b>loss</b>.</div>
+  </div>
+  <div>
+  <h3>Remeasurement: + 6,854</h3>
+  <div class="box key"><span class="lbl">Only monetary items move</span>Kristi <b>owes</b> more money than it has. At the start: 275,000 − 200,000 = <b>75,000</b>. This debt became cheaper in dollars: 75,000 × (0.18 − 0.10) = a <b>gain</b> of 6,000. The rest depends on <b>when</b> the net debt changed during the year (at the end, it is 106,000). With our rounded figures, it is 6,854 − 6,000 = 854.</div>
+  </div>
+  </div>
+  <div class="box emph"><span class="lbl">You know this from Lecture 8</span>The quote goes down: a receivable brings a loss, a payable brings a gain.</div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 3 · Kristi Corporation, both ways</p>
+  <h2>Side by side</h2>
+  <p class="sub">Same books, different dollars</p>
+  <div class="tscroll" tabindex="0" role="region" aria-label="Kristi, Year 2 (scrolls sideways on a narrow screen)">
+  <table class="sm">
+    <caption>Kristi, Year 2</caption>
+    <thead><tr><th scope="col">In dollars</th><th scope="col" class="n">Translation</th><th scope="col" class="n">Remeasurement</th><th scope="col">Why?</th></tr></thead>
+    <tbody>
+      <tr class="frag" data-step="1"><th scope="row">Inventory</th><td class="n">9,500</td><td class="n">12,113</td><td>0.10 or 0.1275</td></tr>
+      <tr class="frag" data-step="1"><th scope="row">Plant assets, net</th><td class="n">25,300</td><td class="n">45,540</td><td>0.10 or 0.18</td></tr>
+      <tr class="strong frag" data-step="1"><th scope="row">Total assets</th><td class="n sum">40,800</td><td class="n sum">63,653</td><td></td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Depreciation expense</th><td class="n">2,805</td><td class="n">3,960</td><td>0.1275 or 0.18</td></tr>
+      <tr class="strong frag" data-step="2"><th scope="row">Net income</th><td class="n">5,354</td><td class="n">11,053</td><td>depreciation and the gain</td></tr>
+      <tr class="frag" data-step="3"><th scope="row">Difference</th><td class="n">(17,154)</td><td class="n">6,854</td><td></td></tr>
+      <tr class="frag" data-step="3"><th scope="row">It goes to</th><td class="n">OCI</td><td class="n">net income</td><td></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="box key"><span class="lbl">So the functional currency matters</span>It changes the assets, the net income, and the place of the difference.</div>
+</section>
+
+<section class="slide section">
+  <p class="kicker">Part 4</p>
+  <h2>Two steps, and mixed problems</h2>
+  <p class="sub">Pounds to euros to dollars.</p>
+  <ul>
+    <li>When we need both methods, practice 6</li>
+    <li>Practices 7 to 10</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <p class="kicker">Part 4 · Two steps, and mixed problems</p>
+  <h2>First remeasure, then translate</h2>
+  <p class="sub">A subsidiary in the U.K. keeps its books in pounds and does its business in euros</p>
+  <div class="dia tscroll" tabindex="0" role="region" aria-label="Two steps, two differences (scrolls sideways on a narrow screen)">
+    <svg viewBox="0 0 1160 205" role="img" aria-label="Three boxes in a row: pound, the books; euro, the functional currency; dollar, the report. The first arrow is the remeasurement with a loss of 40,000 dollars that goes to net income. The second arrow is the translation with a gain of 25,000 dollars that goes to OCI.">
+      <rect class="bx" x="40" y="40" width="220" height="100"/>
+      <text class="tb m" x="150" y="84">Pound</text>
+      <text class="ts m" x="150" y="114">the books</text>
+      <rect class="bx-n" x="470" y="40" width="220" height="100"/>
+      <text class="tw m" x="580" y="84">Euro</text>
+      <text class="tw m" x="580" y="114">functional</text>
+      <rect class="bx" x="900" y="40" width="220" height="100"/>
+      <text class="tb m" x="1010" y="84">Dollar</text>
+      <text class="ts m" x="1010" y="114">the report</text>
+      <g class="frag" data-step="1">
+      <path class="ln-g" d="M265 90 H445"/>
+      <path class="hd-g" d="M445 80 L463 90 L445 100 Z"/>
+      <text class="tg m" x="365" y="70">1. remeasure</text>
+      <text class="tr m" x="365" y="128">loss 40,000</text>
+      <text class="ts m" x="365" y="168">net income</text>
+      </g>
+      <g class="frag" data-step="2">
+      <path class="ln-t" d="M695 90 H875"/>
+      <path class="hd-t" d="M875 80 L893 90 L875 100 Z"/>
+      <text class="tt m" x="795" y="70">2. translate</text>
+      <text class="tt m" x="795" y="128">gain 25,000</text>
+      <text class="ts m" x="795" y="168">OCI</text>
+      </g>
+    </svg>
+  </div>
+  <div class="cols">
+  <div>
+  <div class="box warn frag" data-step="2"><span class="lbl">Do not put them together</span>Net income shows the loss of 40,000. OCI shows the gain of 25,000. Never 15,000 in one of the two.</div>
+  </div>
+  <div>
+  <div class="box key frag" data-step="2"><span class="lbl">Only comprehensive income has both</span>Net income + OCI: the two together change it by (15,000).</div>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — Park Co. and Schnell</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 6</span>Schnell, a subsidiary of Park Co. (U.S.), keeps its books in <b>euros</b>. All its offices are in Switzerland, and its functional currency is the <b>Swiss franc</b>. In Year 4, the remeasurement gives a gain of <b>$7,600</b>, and the translation a gain of <b>$8,100</b>. What foreign exchange gain is in Park's <b>income statement</b>?</p>
+  <ul class="choices">
+    <li><b>A.</b> $0</li>
+    <li class="correct"><b>B.</b> $7,600</li>
+    <li><b>C.</b> $8,100</li>
+    <li><b>D.</b> $15,700</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> Euro → franc is the remeasurement: net income. Franc → dollar is the translation: OCI.</p>
+    <p>A forgets the first step. C is the amount in OCI. D is the effect on comprehensive income, not on net income.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — Gordon Ltd.: which rate?</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="1">
+  <p><span class="qn">Practice 7</span>Gordon Ltd., a British subsidiary of a U.S. parent, works on its own, earns and spends in <b>pounds</b>, and keeps its books in pounds. Its sales and expenses come evenly over the year. Rates in dollars: year-end <b>1.50</b>, average of the year <b>1.55</b>, purchase of the inventory <b>1.60</b>, purchase of Gordon by the parent <b>1.70</b>. Which rate do we use for Gordon's <b>income statement</b>?</p>
+  <ul class="choices">
+    <li><b>A.</b> 1.50</li>
+    <li class="correct"><b>B.</b> 1.55</li>
+    <li><b>C.</b> 1.60</li>
+    <li><b>D.</b> 1.70</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> Functional currency = pound = the books. So we translate. The average is close to the rates of the single days, and it fits the whole income statement.</p>
+    <p>A is for assets and liabilities. C would be for the cost of these goods in a <b>remeasurement</b>. D is the rate of the day when the parent bought Gordon. It has nothing to do with the income of this year.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — a Mexican subsidiary: net income in dollars</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="4">
+  <p><span class="qn">Practice 8</span>A subsidiary in Mexico does its business in pesos. Its sales are <b>130,640,000</b> pesos, its cost of goods sold <b>78,384,000</b>, and its operating expenses <b>19,596,000</b>. The tax rate is <b>35%</b>. The average rate of <b>$0.076542</b> for 1 peso fits the whole year. What is its net income in dollars?</p>
+  <ul class="choices two">
+    <li><b>A.</b> $874,952</li>
+    <li class="correct"><b>B.</b> $1,624,910</li>
+    <li><b>C.</b> $2,499,862</li>
+    <li><b>D.</b> $277,350,997</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>B.</b> Income before taxes: 130,640,000 − 78,384,000 − 19,596,000 = 32,660,000. After taxes: × 65% = 21,229,000 pesos. In dollars: × 0.076542 = <b>1,624,910</b>.</p>
+    <p>We translate, and every line has the same rate. So we may compute in pesos and use the rate once, at the end.</p>
+    <p>A is the tax. C forgets the tax. D divides by a direct quote.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — Rowan, Inc.: which column?</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 9</span>A foreign subsidiary of Rowan, Inc. (U.S.) has its <b>own local currency</b> as functional currency. At year-end, three of its accounts are shown in dollars at two rates. What is their total in Rowan's consolidated balance sheet?</p>
+    <table class="sm">
+      <caption>In dollars</caption>
+      <thead><tr><th scope="col"></th><th scope="col" class="n">At the current rate</th><th scope="col" class="n">At historical rates</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Notes receivable, long-term</th><td class="n">240,000</td><td class="n">200,000</td></tr>
+        <tr><th scope="row">Prepaid rent</th><td class="n">85,000</td><td class="n">80,000</td></tr>
+        <tr><th scope="row">Patent</th><td class="n">150,000</td><td class="n">170,000</td></tr>
+      </tbody>
+    </table>
+  <ul class="choices two">
+    <li><b>A.</b> $450,000</li>
+    <li><b>B.</b> $455,000</li>
+    <li class="correct"><b>C.</b> $475,000</li>
+    <li><b>D.</b> $495,000</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>C.</b> We translate: all assets at the current rate. 240,000 + 85,000 + 150,000 = 475,000.</p>
+    <p>A takes the historical column. D takes a historical rate only for the patent. B takes it for the notes and the patent.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Practice — one sentence is wrong</h2>
+  <p class="sub">Answer first, then open the answer</p>
+  <div class="qbox" data-min="2">
+  <p><span class="qn">Practice 10</span>Which sentence about the two methods is <b>wrong</b>?</p>
+  <ul class="choices">
+    <li><b>A.</b> In a translation, the easiest order is: first the income statement, then the balance sheet</li>
+    <li><b>B.</b> In a remeasurement, the exchange gain or loss goes to net income. In our problems, we find it as the amount that is missing</li>
+    <li><b>C.</b> In a remeasurement, the rate depends mainly on whether an item is monetary or nonmonetary</li>
+    <li class="correct"><b>D.</b> In a translation, every item of the balance sheet gets the year-end rate</li>
+  </ul>
+  <button class="solbtn">Show answer</button>
+  <div class="sol">
+    <span class="lbl">Answer</span>
+    <p><b>D.</b> Assets and liabilities, yes. But common stock and additional paid-in capital have historical rates, and retained earnings are rolled forward.</p>
+    <p>A, B, and C are right. Together they are a good summary of the two methods.</p>
+  </div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Wrap-up</h2>
+  <p class="sub">Seven things to take away</p>
+  <ol class="steps">
+    <li><b>Functional currency</b> first: in which currency does the subsidiary really do its business?</li>
+    <li><b>Into</b> the functional currency: remeasure, net income. <b>Out of</b> it, into the dollar: translate, OCI.</li>
+    <li><b>Translation:</b> assets and liabilities at the year-end rate, the income statement at the rate of the day or a fitting average, common stock at the historical rate.</li>
+    <li><b>Remeasurement:</b> nonmonetary items at cost, and what comes from them in the income statement, have historical rates.</li>
+    <li><b>The plug:</b> a gain or loss in net income (remeasurement), accumulated OCI (translation).</li>
+    <li><b>Both methods in one problem:</b> two numbers, two places.</li>
+    <li><b>Next lecture:</b> a new chapter, contracts that take several years.</li>
+  </ol>
+</section>
+
+</div>
+<script src="_assets/deck.js"></script>
+</body>
+</html>
