@@ -60,7 +60,7 @@
   </table>
   <div class="cols">
   <div>
-  <div class="box warn"><span class="lbl">The sign counts</span>A gross loss is entered as a <b>negative</b> number. If nothing is recognized, enter <b>0</b>.</div>
+  <div class="box warn"><span class="lbl">The sign counts</span>If the question asks for the gross profit or loss, enter a loss as a <b>negative</b> number. If it asks for the amount of a loss, give the amount. If nothing is recognized, enter <b>0</b>.</div>
   </div>
   <div>
   <div class="box key"><span class="lbl">The sale price is different</span>It is one number for the whole contract. It is neither "to date" nor "of the year".</div>
@@ -81,7 +81,7 @@
       <tr><td>Accounts Receivable</td><td>Contracts receivable</td></tr>
       <tr><td>Construction Expenses</td><td>Construction expense, cost of construction</td></tr>
       <tr><td>Revenue from Long-Term Contracts</td><td>Construction revenue</td></tr>
-      <tr><td>Over time, cost-to-cost</td><td>Percentage-of-completion method</td></tr>
+      <tr><td>Over time, progress measured (here: cost-to-cost)</td><td>Percentage-of-completion method</td></tr>
       <tr><td>At a point in time</td><td>Completed-contract method</td></tr>
     </tbody>
   </table>
@@ -96,7 +96,7 @@
     <li><b>Over time, or at a point in time?</b> Look for the reason in the contract.</li>
     <li><b>Estimated total cost</b> = costs to date + estimated costs to complete. Use the newest estimate.</li>
     <li><b>Price − estimated total cost.</b> Is the cost higher than the price? Then the loss rule comes in: the entire expected loss is in the gross profit to date.</li>
-    <li><b>Percentage, then amounts to date, then this year.</b> Always subtract the earlier years.</li>
+    <li><b>Over time, when we can measure the progress: percentage, then amounts to date, then this year.</b> Always subtract the earlier years. If we cannot reasonably measure the outcome yet, use cost recovery, as long as we expect to recover our costs. At a point in time, the revenue waits until the customer gets control.</li>
     <li><b>The balance sheet.</b> Over time: compare the revenue to date with what the customer has paid, or already has to pay (here: the billings). An accrued loss is a line of its own. At a point in time: the costs (asset) and the contract liability stay separate.</li>
   </ol>
   <div class="box key"><span class="lbl">Why is the third move so early?</span>It decides how you do the fourth one. Look at it <b>every year</b>, before you compute the gross profit.</div>
@@ -212,7 +212,7 @@
   <div class="sol">
     <span class="lbl">Answer</span>
     <p><b>A.</b> Revenue to date: 350,000 × 46% = 161,000. Less the 70,000 of Year 1: 91,000.</p>
-    <p>D is the revenue of two years. B is the cost of Year 2 (149,500 − 50,000). C uses the old estimate: 149,500 ÷ 250,000 = 60% (rounded), and 350,000 × 60% − 70,000.</p>
+    <p>D is the revenue of two years. B is not revenue: Practice 3 shows where that amount comes from. C uses the old estimate: 149,500 ÷ 250,000 = 60% (rounded), and 350,000 × 60% − 70,000.</p>
   </div>
   </div>
 </section>
@@ -240,7 +240,7 @@
 <section class="slide">
   <p class="kicker">Part 2 · DJ Builder Co.</p>
   <h2>A loss on a profitable contract</h2>
-  <p class="sub">Why does Year 2 show a loss, if the contract still earns money?</p>
+  <p class="sub">Why does Year 2 show a loss, if DJ still expects the contract to earn money?</p>
   <div class="dia tscroll" tabindex="0" role="region" aria-label="Gross profit to date at the end of Year 1 and of Year 2 (scrolls sideways on a narrow screen)">
     <svg viewBox="0 0 1160 250" role="img" aria-label="Two bars, drawn to scale. At the end of Year 1 the gross profit to date is 20,000: 20 percent of 100,000. At the end of Year 2 it is 11,500: 46 percent of 25,000. The difference of 8,500 goes out in Year 2.">
       <path class="ax" d="M60 215 H660"/>
@@ -268,7 +268,7 @@
   </div>
   <div class="cols">
   <div>
-  <div class="box key"><span class="lbl">Is the loss rule needed?</span><b>No.</b> 350,000 − 325,000 = 25,000: the whole contract still makes a profit. Work with the normal percentage.</div>
+  <div class="box key"><span class="lbl">Is the loss rule needed?</span><b>No.</b> 350,000 − 325,000 = 25,000: DJ still expects a profit on the whole contract. Work with the normal percentage.</div>
   </div>
   <div>
   <table class="je compact">
@@ -298,7 +298,7 @@
   <button class="solbtn">Show answer</button>
   <div class="sol">
     <span class="lbl">Answer</span>
-    <p><b>C.</b> The whole contract: 350,000 − 360,000 = (10,000). Less the 11,500 of the earlier years: (10,000) − 11,500 = (21,500). The check: revenue 350,000 − 161,000 = 189,000, costs 360,000 − 149,500 = 210,500, and 189,000 − 210,500 = (21,500).</p>
+    <p><b>C.</b> The whole contract: 350,000 − 360,000 = (10,000). Less the 11,500 of the earlier years: (10,000) − 11,500 = (21,500). The check: costs through Year 2 161,000 − 11,500 = 149,500; revenue 350,000 − 161,000 = 189,000, costs 360,000 − 149,500 = 210,500, and 189,000 − 210,500 = (21,500).</p>
     <p>A is the loss of the whole contract. B only takes back the old profit. D subtracts the costs of three years from the revenue of one.</p>
   </div>
   </div>
@@ -329,7 +329,7 @@
   <div class="box key frag" data-step="4"><span class="lbl">Check the last column</span>Revenue of all years = the price. Costs of all years = the real total cost.</div>
   </div>
   <div>
-  <div class="box warn frag" data-step="4"><span class="lbl">Two losses, two reasons</span>Year 2: less profit than we thought. Year 3: the contract has lost money in the end. DJ did not expect this loss at the end of Year 2, so there was nothing to recognize earlier.</div>
+  <div class="box warn frag" data-step="4"><span class="lbl">Two losses, two reasons</span>Year 2: the expected profit went down, but DJ still expected a profit on the whole contract. Year 3: the contract has lost money in the end. DJ did not expect this loss at the end of Year 2, so there was nothing to recognize earlier.</div>
   </div>
   </div>
 </section>
@@ -369,7 +369,7 @@
   <div class="box key"><span class="lbl">Three rows are "to date"</span>For Year 2 and Year 3, subtract the column before.</div>
   </div>
   </div>
-  <div class="box term"><span class="lbl">The questions</span>For each year: the gross profit, all entries, and the balance sheet. First over time, then again as a completed contract. And what if the estimated cost goes up to 3,000,000?</div>
+  <div class="box term"><span class="lbl">The questions</span>For each year: the gross profit, all entries, and the balance sheet. First over time, then again as a completed contract. And what if the estimated total cost at the end of Year 2 is 3,000,000?</div>
   <p class="note">Each bill gives Stoney Run an unconditional right to be paid. What is not billed yet depends on more work.</p>
 </section>
 
@@ -449,7 +449,7 @@
   <div class="box key frag" data-step="4"><span class="lbl">What the words of the question mean</span>Take only CIP and billings. The receivable of 60,000 is a line of its own.</div>
   </div>
   <div>
-  <div class="box term frag" data-step="4"><span class="lbl">Why an asset?</span>Stoney Run has done work for 700,000 and billed only 250,000.</div>
+  <div class="box term frag" data-step="4"><span class="lbl">Why an asset?</span>Stoney Run has done work for 700,000 and billed only 250,000. It must do more work before it can demand the other 450,000. Stoney Run expects to collect the other 450,000 within its normal operating cycle. That makes the contract asset a current asset.</div>
   </div>
   </div>
 </section>
@@ -458,7 +458,7 @@
   <h2>Practice — Stoney Run's gross profit of Year 2</h2>
   <p class="sub">Answer first, then open the answer</p>
   <div class="qbox" data-min="3">
-  <p><span class="qn">Practice 5</span>Stoney Run's price is <b>$2,800,000</b>. At the end of Year 2, the estimated total costs are <b>$2,000,000</b>, and the costs to date are <b>$900,000</b>. Year 1 was 25% complete and showed a gross profit of <b>$300,000</b>. What is the gross profit of <b>Year 2</b>?</p>
+  <p><span class="qn">Practice 5</span>Stoney Run recognizes revenue over time, with cost-to-cost. Its price is <b>$2,800,000</b>. At the end of Year 2, the estimated total costs are <b>$2,000,000</b>, and the costs to date are <b>$900,000</b>. Year 1 was 25% complete and showed a gross profit of <b>$300,000</b>. What is the gross profit of <b>Year 2</b>?</p>
   <ul class="choices two">
     <li class="correct"><b>A.</b> $60,000</li>
     <li><b>B.</b> $160,000</li>
@@ -469,7 +469,7 @@
   <div class="sol">
     <span class="lbl">Answer</span>
     <p><b>A.</b> Total gross profit: 800,000. Percentage: 900,000 ÷ 2,000,000 = 45%. To date: 360,000. Less Year 1: 60,000.</p>
-    <p>B takes 800,000 × 20%: it forgets that the first 25% was recorded with the old total of 1,200,000. C uses this old total: 1,200,000 × 45% − 300,000. D is the gross profit of two years.</p>
+    <p>B uses the increase of 20 percentage points, from 25% to 45%: 800,000 × 20%. But the first 25% was recorded with the old total gross profit of 1,200,000. C uses this old total: 1,200,000 × 45% − 300,000. D is the gross profit of two years.</p>
   </div>
   </div>
 </section>
@@ -661,7 +661,7 @@
   </div>
   <div>
   <table class="sm">
-    <caption>The net amount in many problems</caption>
+    <caption>The net amount in older problems</caption>
     <thead><tr><th scope="col"></th><th scope="col" class="n">Year 1</th><th scope="col" class="n">Year 2</th></tr></thead>
     <tbody>
       <tr class="frag" data-step="2"><th scope="row">CIP: only the costs</th><td class="n">400,000</td><td class="n">900,000</td></tr>
@@ -699,7 +699,7 @@
   <div class="box key frag" data-step="2"><span class="lbl">Then close both</span>CIP: 2,000,000 + 800,000 = 2,800,000.</div>
   </div>
   </div>
-  <div class="box term frag" data-step="3"><span class="lbl">A shorter way (Lecture 11)</span>Billings on CIP 2,800,000 to Revenue, and Construction Expenses 2,000,000 to CIP. It skips the step with the 800,000. All accounts end with the same balances.</div>
+  <div class="box term frag" data-step="3"><span class="lbl">A shorter way (Lecture 11)</span>Instead of the two entries above: Billings on CIP 2,800,000 to Revenue, and Construction Expenses 2,000,000 to CIP. It skips the step with the 800,000. All accounts end with the same balances.</div>
 </section>
 
 <section class="slide">
@@ -733,7 +733,7 @@
       </g>
     </svg>
   </div>
-  <div class="box key"><span class="lbl">What is the same?</span>The costs, the bills, the cash, the receivable, and the total gross profit. Only the timing of revenue and expense is different.</div>
+  <div class="box key"><span class="lbl">What is the same?</span>The costs, the bills, the cash, the receivable, and the total gross profit. What changes is the timing of revenue and expense, and with it the balance sheet before the end.</div>
 </section>
 
 <section class="slide section">
@@ -752,7 +752,7 @@
   <h2>Practice — the estimate jumps</h2>
   <p class="sub">Answer first, then open the answer</p>
   <div class="qbox" data-min="3">
-  <p><span class="qn">Practice 7</span>Stoney Run, over time. At the end of Year 2, the estimated <b>total</b> costs are <b>$3,000,000</b>, not $2,000,000. All other amounts stay: price $2,800,000, costs to date $900,000, gross profit of Year 1 $300,000. What is the gross loss of <b>Year 2</b>?</p>
+  <p><span class="qn">Practice 7</span>Stoney Run, over time. At the end of Year 2, the estimated <b>total</b> costs are <b>$3,000,000</b>, not $2,000,000. The other facts through the end of Year 2 stay the same: price $2,800,000, costs to date $900,000, gross profit of Year 1 $300,000. What is the gross loss of <b>Year 2</b>?</p>
   <ul class="choices two">
     <li><b>A.</b> $60,000</li>
     <li><b>B.</b> $200,000</li>
@@ -763,7 +763,7 @@
   <div class="sol">
     <span class="lbl">Answer</span>
     <p><b>D.</b> The whole contract: 2,800,000 − 3,000,000 = (200,000), a loss. Recognize all of it: (200,000) to date. Less the 300,000 of Year 1: (500,000).</p>
-    <p>B forgets to take back the profit of Year 1. A takes only 30% of the loss, and C does this, too: 300,000 + 60,000. (900,000 ÷ 3,000,000 = 30%.)</p>
+    <p>B forgets to take back the profit of Year 1. A takes only 30% of the loss (900,000 ÷ 3,000,000 = 30%). C takes back the 300,000 but still takes only 30% of the loss: 300,000 + 60,000.</p>
   </div>
   </div>
 </section>
@@ -827,7 +827,7 @@
   </div>
   <div>
   <div class="box key frag" data-step="1"><span class="lbl">Check</span>Costs to date 900,000 − entire loss 200,000 = <b>700,000</b>. Not the revenue to date (840,000).</div>
-  <div class="box term frag" data-step="2"><span class="lbl">Balance sheet</span>Billings 1,150,000 − CIP 700,000 = 450,000 on the credit side. Two liabilities: contract liability 1,150,000 − 840,000 = <b>310,000</b>, and accrued loss <b>140,000</b>.</div>
+  <div class="box term frag" data-step="2"><span class="lbl">Balance sheet</span>Billings 1,150,000 − CIP 700,000 = 450,000 on the credit side. Two liabilities: contract liability 1,150,000 − 840,000 = <b>310,000</b>, and accrued loss <b>140,000</b>. Together, 310,000 + 140,000 = 450,000.</div>
   </div>
   </div>
   <div class="tscroll" tabindex="0" role="region" aria-label="If the new estimate is right (scrolls sideways on a narrow screen)">
@@ -960,7 +960,7 @@
   <div class="box warn frag" data-step="5"><span class="lbl">3. Year 2</span>CIP 3,600,000 − billings 3,900,000 = contract liability <b>300,000</b></div>
   </div>
   </div>
-  <div class="box term frag" data-step="6"><span class="lbl">5. The new estimate</span>Total cost 3,120,000 + 3,280,000 = 6,400,000: the whole contract loses 400,000. Recognize all of it and take back the 300,000 of Year 1: a gross loss of <b>700,000</b>.</div>
+  <div class="box term frag" data-step="6"><span class="lbl">5. The new estimate</span>Total cost 3,120,000 + 3,280,000 = 6,400,000: the whole contract loses 400,000. The result to date must be the whole loss of 400,000. Take back the 300,000 of Year 1: Year 2 shows a gross loss of <b>700,000</b>.</div>
 </section>
 
 <section class="slide">
