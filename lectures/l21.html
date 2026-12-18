@@ -51,11 +51,11 @@
   <h2>One company, two groups of owners</h2>
   <p class="sub">P owns 80% of S. The consolidated balance sheet shows 100% of S, and divides only the equity</p>
   <div class="dia tscroll" tabindex="0" role="region" aria-label="The consolidated balance sheet in blocks (scrolls sideways on a narrow screen)">
-    <svg viewBox="0 0 1160 250" role="img" aria-label="Left side: the assets of P and all assets of S. Right side: the liabilities of both, and the equity in two parts: the equity of P&#x27;s owners, and the noncontrolling interest, which belongs to the other owners of S.">
+    <svg viewBox="0 0 1160 250" role="img" aria-label="Left side: the assets of P without the investment, and all assets of S. Right side: the liabilities of both, and the equity in two parts: the equity of P&#x27;s owners, and the noncontrolling interest, which belongs to the other owners of S.">
       <g class="frag" data-step="1">
       <text class="tl m" x="300" y="26">Assets</text>
       <rect class="bx" x="120" y="40" width="360" height="110"/>
-      <text class="tb m" x="300" y="100">assets of P</text>
+      <text class="tb m" x="300" y="100">assets of P (no investment)</text>
       <rect class="bx-t" x="120" y="150" width="360" height="80"/>
       <text class="tb m" x="300" y="196">assets of S: 100%</text>
       </g>
@@ -74,7 +74,7 @@
   </div>
   <div class="cols">
   <div>
-  <div class="box key frag" data-step="2"><span class="lbl">Nobody divides the assets</span>P controls <b>all</b> of S, so all assets, liabilities, revenues, and expenses of S come in.</div>
+  <div class="box key frag" data-step="2"><span class="lbl">Nobody divides the assets</span>P controls <b>all</b> of S, so all assets and liabilities of S come in, and its revenues and expenses from the acquisition date.</div>
   </div>
   <div>
   <div class="box key frag" data-step="3"><span class="lbl">The equity is divided</span>The NCI is the part of the equity that belongs to the other owners of S. It is equity, not a debt.</div>
@@ -118,10 +118,10 @@
   <div class="box key frag" data-step="4"><span class="lbl">One income, divided once</span>6 + 4 = 10, and 1.2 + 0.8 = 2. Nothing is lost, and nothing counts twice.</div>
   </div>
   <div>
-  <div class="box warn frag" data-step="4"><span class="lbl">Not at fair value again</span>The NCI was at fair value on the <b>first day</b> only. After that, it moves with its part of the income and the dividends. (New shares or other comprehensive income can change it, too.)</div>
+  <div class="box warn frag" data-step="4"><span class="lbl">Not at fair value again</span>The NCI was at fair value on the <b>first day</b> only. After that, it moves with its part of the adjusted income or loss, and of the dividends. (New shares or other comprehensive income can change it, too.)</div>
   </div>
   </div>
-  <p class="note">Why is the income not lower? Foxy's difference of 20 million was land in this example, and land is not depreciated. If S has losses, the NCI goes down. It can even go below zero.</p>
+  <p class="note">Why is the income not lower? Foxy's difference of 20 million was land in this example, and land is not depreciated. If S has an adjusted loss, the NCI goes down. It can even go below zero.</p>
 </section>
 
 <section class="slide">
@@ -146,7 +146,7 @@
   <div class="box term frag" data-step="2"><span class="lbl">In Lectures 18 and 19</span>Passing got 100% for the same 200,000. So the goodwill was only 30,000.</div>
   </div>
   </div>
-  <div class="box warn frag" data-step="2"><span class="lbl">In every line, 20% belongs to the others</span>Also in the equipment. So the others also carry 20% of its extra <b>depreciation</b>.</div>
+  <div class="box warn frag" data-step="2"><span class="lbl">Here, 20% of every line belongs to the others</span>Every share had the same value on the first day. So the others also carry 20% of the extra <b>depreciation</b>.</div>
   <p class="note">Here, Score does not use pushdown accounting, and Passing uses the full equity method. With pushdown, Score's own books would show all 80,000 of the goodwill, not only Passing's 64,000.</p>
 </section>
 
@@ -220,7 +220,7 @@
   </div>
   </div>
   <div class="box key frag" data-step="2"><span class="lbl">236,000 + 59,000 = 295,000</span>The two balances together are everything that is left of Score's value: its book value, the rest of the difference, and the goodwill.</div>
-  <div class="box term frag" data-step="2"><span class="lbl">20% of 295,000 = 59,000</span>This short way works here because all shares had the same value on the first day. With a <b>control premium</b> it does not work. The three lines work with it, too.</div>
+  <div class="box term frag" data-step="2"><span class="lbl">20% of 295,000 = 59,000</span>This short way works here because all shares had the same value on the first day. With a <b>control premium</b> it does not work: start with the real NCI and use the three lines.</div>
 </section>
 
 <section class="slide">
@@ -331,7 +331,7 @@
   </table>
   </div>
   </div>
-  <div class="box warn frag" data-step="2"><span class="lbl">Never all three</span>200,000 + 50,000 + 36,000: Score is in there <b>twice</b>, once line by line and once as Equity in Earnings.</div>
+  <div class="box warn frag" data-step="2"><span class="lbl">Never all three</span>200,000 + 50,000 + 36,000: a part of Score is in there <b>twice</b>, once line by line and once as Equity in Earnings.</div>
   <div class="box term frag" data-step="2"><span class="lbl">The equity method again</span>With the equity method, Passing's <b>own</b> net income is already 236,000: the part of its owners (if there are no sales between the two).</div>
   <p class="note">By chance, the investment at the end of Year 1 is 236,000, too. One is a balance, the other one is the income of a year.</p>
 </section>
@@ -351,10 +351,10 @@
   </table>
   <div class="cols">
   <div>
-  <div class="box key frag" data-step="3"><span class="lbl">Dividends to the other owners</span>They go out of the group. So they make the NCI smaller, and they are in the cash flow statement (financing).</div>
+  <div class="box key frag" data-step="3"><span class="lbl">Dividends to the other owners</span>They go out of the group. So they make the NCI smaller, and when they are paid, they are in the cash flow statement (financing).</div>
   </div>
   <div>
-  <div class="box term frag" data-step="3"><span class="lbl">Earnings per share</span>It belongs to the shares of the <b>parent</b>. So we divide only the 236,000, not the 245,000.</div>
+  <div class="box term frag" data-step="3"><span class="lbl">Earnings per share</span>It belongs to the shares of the <b>parent</b>. So for basic EPS, we divide only the 236,000, not the 245,000, by the weighted average number of Passing's common shares outstanding.</div>
   </div>
   </div>
   <p class="note">If there is other comprehensive income, it is divided between the two groups, too (Lecture 26).</p>
@@ -418,19 +418,19 @@
   <h2>The four steps, and one more</h2>
   <p class="sub">The same procedure as in Lecture 19. What is new is in the last column</p>
   <table class="sm">
-    <caption>At the end of the year</caption>
+    <caption>At the end of the year · opening date: January 1, or the acquisition date in the year of the deal</caption>
     <thead><tr><th scope="col"></th><th scope="col">Step</th><th scope="col">What you do</th><th scope="col">What is new with 80%?</th></tr></thead>
     <tbody>
-      <tr><td>1</td><td><b>Reverse</b></td><td>This year's equity in earnings (or dividend income) and the dividends. The investment goes back to the beginning of the year</td><td>Only <b>P's part</b> of the dividends</td></tr>
-      <tr><td>2</td><td><b>Eliminate</b></td><td>CAR at the beginning of the year. B, I, G at 100%. Credit the investment</td><td>Also credit the <b>NCI at the beginning of the year</b></td></tr>
+      <tr><td>1</td><td><b>Reverse</b></td><td>This year's equity in earnings or loss (or dividend income) and the dividends. The investment goes back to the opening date</td><td>Only <b>P's part</b> of the dividends</td></tr>
+      <tr><td>2</td><td><b>Eliminate</b></td><td>CAR at the opening date. B, I, G at 100%. Credit the investment</td><td>Also the <b>NCI at the opening date</b> (credit; below zero: debit)</td></tr>
       <tr><td>3</td><td><b>Plug</b></td><td>What is missing goes to P's beginning retained earnings</td><td>Nothing</td></tr>
-      <tr><td>4</td><td><b>Amortize</b></td><td>This year: expense. Earlier years: P's beginning retained earnings. The asset: all years</td><td>Nothing</td></tr>
-      <tr><td>5</td><td><b>The other owners</b></td><td>Their part of this year's income and dividends</td><td><b>New.</b> The NCI moves to the end of the year</td></tr>
+      <tr><td>4</td><td><b>Amortize</b></td><td>This year: income. Earlier years: P's beginning retained earnings. The asset or the debt: all years</td><td>Nothing</td></tr>
+      <tr><td>5</td><td><b>The other owners</b></td><td>Their part of this year's adjusted income or loss, and of the dividends</td><td><b>New.</b> The NCI moves to the end of the year</td></tr>
     </tbody>
   </table>
   <div class="cols">
   <div>
-  <div class="box key"><span class="lbl">Where is the NCI in P's books?</span>Nowhere, and not in S's books either. It lives only on the worksheet. So each year we build it again: its beginning balance in step 2, this year in step 5.</div>
+  <div class="box key"><span class="lbl">Where is the NCI in P's books?</span>Nowhere, and not in S's books either. It goes from the worksheet to the consolidated statements. So each year we build it again: its beginning balance in step 2, this year in step 5.</div>
   </div>
   <div>
   <div class="box term"><span class="lbl">Is the NCI of step 2 given?</span>Yes: it is in the consolidated balance sheet of last year. For Year 1, it is the fair value on the first day.</div>
@@ -527,7 +527,7 @@
   </table>
   </div>
   </div>
-  <div class="box key frag" data-step="3"><span class="lbl">The plug</span>Debits 300,000. Investment and NCI: 295,000. Missing: <b>5,000</b>. This is the extra depreciation of Year 1. Passing's books <b>and</b> the NCI of 59,000 had it already. But step 2 brought the equipment back at the full 20,000.</div>
+  <div class="box key frag" data-step="3"><span class="lbl">The plug</span>Debits 300,000. Investment and NCI: 295,000. Missing: <b>5,000</b>. This is the extra depreciation of Year 1. Passing's investment had 80% of it already, <b>and</b> the NCI of 59,000 the other 20%. But step 2 brought the equipment back at the full 20,000.</div>
 </section>
 
 <section class="slide">
@@ -560,7 +560,7 @@
   <div class="box key frag" data-step="2"><span class="lbl">The NCI at the end</span>59,000 + 7,000 = <b>66,000</b>.</div>
   </div>
   </div>
-  <div class="box warn frag" data-step="2"><span class="lbl">The debit of 11,000 is not an expense</span>It takes the part of the other owners out of consolidated net income, so that only Passing's part goes to the retained earnings of the group.</div>
+  <div class="box warn frag" data-step="2"><span class="lbl">The debit of 11,000 is not an expense</span>Consolidated net income does not change. The debit only gives the other owners their part, so that only Passing's part goes to the retained earnings of the group.</div>
 </section>
 
 <section class="slide">
@@ -883,7 +883,7 @@
     <li><b>The NCI:</b> at fair value only on the first day. Then beginning + its part of the <b>adjusted</b> income − its part of the dividends, if nothing else changes the equity (new shares, other comprehensive income).</li>
     <li><b>Adjusted income:</b> first put in this year's full effect of the first-day differences that are not in S's books. Then divide.</li>
     <li><b>Consolidated net income</b> has 100% of S's adjusted income, from the day P gets control. Below it, two lines say who gets it. The part of the NCI is not an expense.</li>
-    <li><b>The worksheet:</b> credit the NCI at the beginning of the year in step 2. Step 5 brings it to the end of the year.</li>
+    <li><b>The worksheet:</b> bring in the NCI of the opening date in step 2 (in the year of the deal: its fair value on that day). Step 5 brings it to the end of the year.</li>
     <li><b>Dividends:</b> P's part stays inside the group and is eliminated. The part of the other owners makes the NCI smaller.</li>
     <li><b>New shares, still with control:</b> adjust the NCI to its new part. The new money less the increase of the NCI goes to P's equity, never to the income.</li>
     <li><b>In a problem:</b> S's common stock and retained earnings are not lines of the group. They are in the NCI, or gone. Next lecture: what if P and S sell to each other?</li>

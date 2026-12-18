@@ -37,7 +37,7 @@
 <section class="slide section">
   <p class="kicker">Part 1</p>
   <h2>One difference, many years</h2>
-  <p class="sub">Step 4 is the same every year. Only the earlier years grow.</p>
+  <p class="sub">The steps stay the same. This year's effect on income goes to beginning retained earnings next year.</p>
   <ul>
     <li>A machine with two numbers</li>
     <li>Six years in one table, practices 1 and 2</li>
@@ -162,14 +162,14 @@
     <thead><tr><th scope="col">The difference is in</th><th scope="col">When is it used up?</th><th scope="col">Where does it go?</th></tr></thead>
     <tbody>
       <tr class="frag" data-step="1"><td><b>Land</b></td><td>It has no depreciation</td><td>No entry, as long as the group has it without an impairment</td></tr>
-      <tr class="frag" data-step="2"><td><b>Equipment, buildings</b></td><td>A part every year</td><td>Depreciation Expense</td></tr>
-      <tr class="frag" data-step="2"><td><b>Intangible asset with a limited life</b></td><td>A part every year</td><td>Amortization Expense</td></tr>
+      <tr class="frag" data-step="2"><td><b>Equipment, buildings</b></td><td>A part every year of the remaining useful life</td><td>Depreciation Expense</td></tr>
+      <tr class="frag" data-step="2"><td><b>Intangible asset with a limited life</b></td><td>A part every year of its useful life</td><td>Amortization Expense</td></tr>
       <tr class="frag" data-step="3"><td><b>Inventory</b></td><td>As the goods are sold to outsiders. Often all in Year 1</td><td>Cost of Goods Sold</td></tr>
-      <tr class="frag" data-step="4"><td><b>Bonds payable</b></td><td>A part every year, until the bonds are due</td><td>Interest Expense: <b>lower</b>, if the fair value was higher</td></tr>
-      <tr class="frag" data-step="5"><td><b>Goodwill</b>, and intangibles without a limit</td><td>It is not used up. We test it for impairment</td><td>No entry, or a loss</td></tr>
+      <tr class="frag" data-step="4"><td><b>Bonds payable</b> (held by outsiders)</td><td>A part every year, until the bonds are due</td><td>Interest Expense: <b>lower</b> if the fair value was higher, <b>higher</b> if it was lower</td></tr>
+      <tr class="frag" data-step="5"><td><b>Goodwill</b>, and intangibles without a limit</td><td>It is not used up. We test it for impairment</td><td>No amortization entry (no impairment in this chapter)</td></tr>
     </tbody>
   </table>
-  <div class="box key frag" data-step="5"><span class="lbl">The same rule for all of them</span>This year goes into an expense (or into a lower one). The earlier years go to P's beginning retained earnings. The account itself moves by all years together.</div>
+  <div class="box key frag" data-step="5"><span class="lbl">The same rule for all of them</span>This year goes into an expense (or into a lower one). The earlier years go to P's beginning retained earnings. For the asset or the debt, use the total for all years.</div>
   <p class="note">Goodwill: our companies do not amortize it. Private companies and not-for-profit organizations may choose to do so (Lecture 16).</p>
 </section>
 
@@ -198,7 +198,7 @@
       <tr class="frag" data-step="2"><td class="ind">Inventory</td><td class="n"></td><td class="n">10,000</td></tr>
     </tbody>
   </table>
-  <div class="box warn frag" data-step="2"><span class="lbl">Why again in Year 2?</span>Step 2 writes the 10,000 into Inventory <b>every year</b>: it always uses the amounts of the acquisition. But the goods are gone since Year 1.</div>
+  <div class="box warn frag" data-step="2"><span class="lbl">Why again in Year 2?</span>Step 2 brings back the inventory difference of 10,000 <b>every year</b>. But the goods are gone since Year 1.</div>
   </div>
   </div>
   <div class="box term frag" data-step="2"><span class="lbl">Net income</span>Year 1: 10,000 lower. Year 2: no effect.</div>
@@ -218,7 +218,7 @@
   <button class="solbtn">Show answer</button>
   <div class="sol">
     <span class="lbl">Answer</span>
-    <p><b>C.</b> The group starts with a debt that is 20,000 larger, but it never pays these 20,000. So they reduce the interest expense: 20,000 ÷ 5 = 4,000 a year, like a premium on bonds.</p>
+    <p><b>C.</b> The group starts with a debt that is 20,000 larger, but at maturity it pays only the face amount. So the 20,000 reduce the interest expense: 20,000 ÷ 5 = 4,000 a year, like a premium on bonds.</p>
     <p>A: a liability at fair value has a difference, too. B turns the sign around. D treats the bonds like inventory.</p>
   </div>
   </div>
@@ -556,8 +556,8 @@
       <path class="ln" d="M250 86 H304"/><path class="hd" d="M302 78 V94 L316 86 Z"/>
       <rect class="bx-g" x="320" y="48" width="220" height="76"/>
       <text class="tb m" x="430" y="80">Worksheet</text>
-      <text class="ts m" x="430" y="106">new values, every year</text>
-      <text class="ts m" x="280" y="160">S's statements: as if nothing had happened</text>
+      <text class="ts m" x="430" y="106">differences + any goodwill</text>
+      <text class="ts m" x="280" y="160">S's statements: its old book values</text>
       </g>
       <g class="frag" data-step="2">
       <text class="tb m" x="880" y="28">With pushdown</text>
@@ -568,7 +568,7 @@
       <rect class="bx" x="920" y="48" width="220" height="76"/>
       <text class="tb m" x="1030" y="80">Worksheet</text>
       <text class="ts m" x="1030" y="106">a shorter entry</text>
-      <text class="ts m" x="880" y="160">S's statements: new values, and goodwill</text>
+      <text class="ts m" x="880" y="160">S's statements: new values, and any goodwill</text>
       </g>
       <g class="frag" data-step="3">
       <rect class="bx-n" x="330" y="184" width="500" height="44"/>
@@ -576,7 +576,7 @@
       </g>
     </svg>
   </div>
-  <div class="box key frag" data-step="3"><span class="lbl">Pushdown</span>The values of the buyer are "pushed down" into the books of the company that was bought. Its equipment, its land, its debts, and also the <b>goodwill</b>.</div>
+  <div class="box key frag" data-step="3"><span class="lbl">Pushdown</span>The buyer's new values for S are "pushed down" into the books of the company that was bought: its equipment, its land, its debts, and also all the <b>goodwill</b> of the acquisition, if there is any.</div>
 </section>
 
 <section class="slide">
@@ -590,9 +590,9 @@
       <tr class="frag" data-step="1"><td>Who decides?</td><td>The company that <b>was bought</b>. Each of its own subsidiaries decides for itself</td></tr>
       <tr class="frag" data-step="2"><td>When is it possible?</td><td>Each time when somebody gets <b>control</b> of the company</td></tr>
       <tr class="frag" data-step="3"><td>Until when?</td><td>Before the statements of this period are issued (SEC filers) or available to be issued (most others)</td></tr>
-      <tr class="frag" data-step="4"><td>And later?</td><td>Still possible, for the <b>last</b> change in control: as a change in accounting principle (Lecture 6)</td></tr>
+      <tr class="frag" data-step="4"><td>And later?</td><td>Still possible, for the <b>last</b> change in control: as a change in accounting principle that S shows to be preferable (Lecture 6)</td></tr>
       <tr class="frag" data-step="4"><td>From which day?</td><td>Always from the <b>acquisition date</b>, also if S decides later</td></tr>
-      <tr class="frag" data-step="5"><td>Can S go back?</td><td><b>No</b>. For this change in control, the choice is final</td></tr>
+      <tr class="frag" data-step="5"><td>Can S go back?</td><td><b>No</b>. Once S applies pushdown to this deal, it cannot undo it</td></tr>
     </tbody>
   </table>
   <div class="box warn frag" data-step="5"><span class="lbl">Not a choice of the parent's books</span>Cost method or equity method is P's choice, in P's books. Pushdown is S's choice, in S's books. The consolidated statements do not change with either of them.</div>
@@ -655,7 +655,7 @@
   </div>
   </div>
   <div class="box warn frag" data-step="3"><span class="lbl">A bargain purchase?</span>The buyer has a gain in its income. The company that was bought has <b>no</b> gain: the amount goes to its additional paid-in capital.</div>
-  <p class="note">In practice, the old retained earnings of the company are then often moved into its capital, too: it starts again with the new owner. The total equity is the same.</p>
+  <p class="note">Here, Gilmer also moves its old retained earnings into its capital, so they start again at zero. The total equity stays 400,000.</p>
 </section>
 
 <section class="slide">
@@ -682,7 +682,7 @@
     <caption>With pushdown</caption>
     <thead><tr><th scope="col">Letter</th><th scope="col">Account titles</th><th scope="col" class="n">Debit</th><th scope="col" class="n">Credit</th></tr></thead>
     <tbody>
-      <tr class="frag" data-step="2"><td>CAR</td><td>Equity (Gilmer), old part</td><td class="n">280,000</td><td class="n"></td></tr>
+      <tr class="frag" data-step="2"><td>CAR</td><td>Equity (Gilmer), before the increase</td><td class="n">280,000</td><td class="n"></td></tr>
       <tr class="frag" data-step="2"><td>CAR</td><td>Revaluation Capital (Gilmer)</td><td class="n">120,000</td><td class="n"></td></tr>
       <tr class="frag" data-step="2"><td>I</td><td class="ind">Investment in Gilmer</td><td class="n"></td><td class="n">400,000</td></tr>
     </tbody>
@@ -705,7 +705,7 @@
     <tbody>
       <tr class="frag" data-step="1"><th scope="row">Gilmer's own net income</th><td class="n">60,000</td></tr>
       <tr class="frag" data-step="1"><th scope="row">Step 4 on the worksheet: 40,000 ÷ 10</th><td class="n">(4,000)</td></tr>
-      <tr class="strong frag" data-step="1"><th scope="row">Gilmer's part of consolidated net income</th><td class="n sum">56,000</td></tr>
+      <tr class="strong frag" data-step="1"><th scope="row">Gilmer's part, before the bonds</th><td class="n sum">56,000</td></tr>
     </tbody>
   </table>
   </div>
@@ -714,22 +714,22 @@
     <caption>With pushdown</caption>
     <thead><tr><th scope="col"></th><th scope="col" class="n">Amount</th></tr></thead>
     <tbody>
-      <tr class="frag" data-step="2"><th scope="row">Gilmer's own net income: 60,000 − 4,000</th><td class="n">56,000</td></tr>
+      <tr class="frag" data-step="2"><th scope="row">Gilmer's own net income before the bonds: 60,000 − 4,000</th><td class="n">56,000</td></tr>
       <tr class="frag" data-step="2"><th scope="row">Step 4 on the worksheet</th><td class="n">0</td></tr>
-      <tr class="strong frag" data-step="2"><th scope="row">Gilmer's part of consolidated net income</th><td class="n sum">56,000</td></tr>
+      <tr class="strong frag" data-step="2"><th scope="row">Gilmer's part, before the bonds</th><td class="n sum">56,000</td></tr>
     </tbody>
   </table>
   </div>
   </div>
-  <div class="box key frag" data-step="2"><span class="lbl">Good for the group</span>The new values are written only once. There is no step 4, and no plug for the depreciation.</div>
-  <div class="box warn frag" data-step="2"><span class="lbl">Not so good for Gilmer</span>Here its own statements show a lower income, and a goodwill that it has to test for impairment. A bank may like the old numbers better.</div>
+  <div class="box key frag" data-step="2"><span class="lbl">Good for the group</span>The new values are written only once. The worksheet does not repeat the extra depreciation that is already in Gilmer's books.</div>
+  <div class="box warn frag" data-step="2"><span class="lbl">Not so good for Gilmer</span>The extra depreciation lowers Gilmer's own income, and it also has goodwill to test for impairment. A bank may like the old numbers better.</div>
 </section>
 
 <section class="slide">
   <h2>Practice — revaluation capital</h2>
   <p class="sub">Answer first, then open the answer</p>
   <div class="qbox" data-min="2">
-  <p><span class="qn">Practice 4</span>Monroe buys <b>100%</b> of Pickens for <b>$900,000</b>. Pickens has equity of <b>$600,000</b> (book value). Its building is worth <b>$110,000</b> more than its book value. All other values agree. Pickens chooses pushdown accounting. How much <b>revaluation capital</b> does Pickens record?</p>
+  <p><span class="qn">Practice 4</span>Monroe buys <b>100%</b> of Pickens for <b>$900,000</b>. Pickens has equity of <b>$600,000</b> (book value). Its building is worth <b>$110,000</b> more than its book value. All other values agree. Pickens chooses pushdown accounting. How much <b>revaluation capital</b> does Pickens record for the increase in its net assets?</p>
   <ul class="choices two">
     <li><b>A.</b> $110,000</li>
     <li><b>B.</b> $190,000</li>
@@ -759,7 +759,7 @@
   <button class="solbtn">Show answer</button>
   <div class="sol">
     <span class="lbl">Answer</span>
-    <p><b>C.</b> It is a choice for each change in control, and it is final.</p>
+    <p><b>C.</b> It is a choice for each change in control, and once S applies it to a deal, it is final.</p>
     <p>A: the company that was bought decides, and nobody has to use it. B: only its own statements change. D: the amount goes to additional paid-in capital.</p>
   </div>
   </div>
@@ -840,12 +840,12 @@
   <h2>Wrap-up</h2>
   <p class="sub">Seven things to take away</p>
   <ol class="steps">
-    <li><b>Step 4, every year:</b> this year changes an expense, up or down. The earlier years go to P's beginning retained earnings, and the account moves by all years together.</li>
+    <li><b>Step 4, every year:</b> this year changes an expense, up or down. The earlier years go to P's beginning retained earnings, and for the asset or the debt, we use the total for all years.</li>
     <li><b>Each difference has its own life:</b> equipment over its years, inventory when it is sold, bonds until they are due, land and goodwill not at all (without a sale or an impairment).</li>
     <li><b>After the last year</b>, nothing is an expense any more, but step 4 still takes out the whole difference.</li>
     <li><b>The plug:</b> equity method, it turns around the step 4 of the earlier years. Cost method, what S earned and kept since the acquisition.</li>
     <li><b>One number:</b> add P and S, and take out what is internal. For an asset or a debt, use what is <b>left</b> of the difference. For income, use <b>this year's</b> part.</li>
-    <li><b>Pushdown:</b> S writes the new values into its own books, with goodwill and revaluation capital. With 100% and no bargain purchase, its equity is then the price.</li>
+    <li><b>Pushdown:</b> S writes the new values into its own books, with goodwill and revaluation capital. With 100%, no bargain purchase, and no acquisition debt owed by S, its equity is then the price.</li>
     <li><b>The consolidated statements</b> are the same, with pushdown or without. Next lecture: what if P owns only a part of S?</li>
   </ol>
 </section>
