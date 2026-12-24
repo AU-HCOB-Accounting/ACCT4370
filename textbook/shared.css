@@ -335,7 +335,6 @@ tbody td {
 }
 
 tbody tr:nth-child(even) { background: var(--bg-light); }
-tbody tr:hover { background: #e8eef4; }
 
 .figure {
   margin: 2rem 0;
@@ -798,3 +797,55 @@ h2.section-title:focus { outline: none; }  /* the menu puts the focus on the hea
 #sidebar-home:hover { background: #22304a; color: #fff; }
 #sidebar-home:focus-visible { outline: 2px solid #4a9eff; outline-offset: -3px; }
 #sidebar-home svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.vlinks { display: inline-flex; flex-wrap: wrap; gap: .35em; vertical-align: middle; margin-left: .5em; white-space: nowrap; }
+.chapter-container a.vlink {
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .75rem; font-weight: 500; color: var(--text-secondary);
+  background: var(--bg-light); border: 1px solid var(--border-light); border-radius: 999px; padding: .1em .7em; text-decoration: none; white-space: normal;
+}
+.chapter-container a.vlink:hover, .chapter-container a.vlink:focus, .chapter-container a.vlink[aria-expanded="true"] {
+  color: #fff; background: var(--primary-light); border-color: var(--primary-light);
+}
+.vplayer {
+  margin: .9rem 0 1.4rem; background: var(--bg-white); border: 1px solid var(--border-section); border-radius: var(--radius);
+  box-shadow: var(--shadow-sm); overflow: hidden; scroll-margin-top: 1rem;
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .85rem; font-weight: 400; line-height: 1.5;
+}
+.vplayer:focus { outline: none; }
+.vplayer:focus-visible { outline: 3px solid var(--primary-light); outline-offset: 3px; }
+@media (max-width: 1099px) { .vplayer { scroll-margin-top: 3.2rem; } }
+.vplayer-head {
+  display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .5rem .8rem; color: var(--primary); font-weight: 600;
+}
+.vplayer-head button {
+  flex: none; font: inherit; font-weight: 500; color: var(--primary-light); background: var(--bg-white);
+  border: 1px solid var(--primary-light); border-radius: 999px; padding: .15em .8em; cursor: pointer;
+}
+.vplayer-head button:hover, .vplayer-head button:focus-visible { color: var(--bg-white); background: var(--primary-light); }
+.vplayer iframe { display: block; width: 100%; aspect-ratio: 16 / 10; border: 0; background: #000; }
+.vplayer .vplayer-foot { margin: 0; padding: .45rem .8rem; color: var(--text-secondary); }
+.chapter-container .signin-note {
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .88rem; line-height: 1.55; text-align: left; hyphens: manual; color: var(--text-secondary);
+  background: var(--bg-light); border-left: 4px solid var(--primary-light); border-radius: var(--radius); padding: .7rem 1rem; margin: .6rem 0 1.1rem;
+}
+.chapter-container .signin-note a { font-weight: 600; }
+.chapter-container .vproblem { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .88rem; line-height: 1.5; margin: 0 0 1.2rem; }
+.chapter-container .vproblem p { margin: 0 0 .4rem; text-align: left; }
+.chapter-container .vproblem a.vlink { font-size: .88rem; }
+.chapter-container .vproblem ul { list-style: none; margin: 0; padding: 0 0 0 .8rem; columns: 2; column-gap: 2rem; }
+.chapter-container .vproblem li { margin: 0; break-inside: avoid; }
+.chapter-container .vproblem li a { display: flex; gap: .7em; padding: .15rem 0; text-align: left; text-decoration: none; }
+.chapter-container .vproblem li a:hover, .chapter-container .vproblem li a:focus-visible { text-decoration: underline; }
+.chapter-container .vproblem li span { flex: none; width: 2.8em; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) { .chapter-container .vproblem ul { columns: 1; } .chapter-container .vproblem li a { padding: .35rem 0; } }
+.chapter-container caption a.vlink {
+  display: inline-block; font-size: .8rem; line-height: 1.5; margin-left: .5em; font-weight: 600;
+  color: var(--primary-light); background: var(--bg-white); border-color: var(--primary-light);
+}
+@media (max-width: 1099px) { #sec-practice { scroll-margin-top: 3.2rem; } }
+.chapter-container .practice-link {
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .88rem; line-height: 1.9; text-align: left; hyphens: manual;
+  border-top: 1px solid var(--border-light); padding-top: .5rem; margin: 1.2rem 0 1.6rem;
+}
+.chapter-container .practice-link a { display: inline-block; }
+.chapter-container .practice-link a.vlink { font-size: .88rem; line-height: 1.5; margin: 0 .4em 0 0; }
+@media print { .vplayer, .vlink, .chapter-container caption a.vlink, .signin-note, .vproblem, .practice-link { display: none; } }
